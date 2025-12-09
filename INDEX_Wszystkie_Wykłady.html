@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indeks: Wszystkie Wykłady - Mapy Myśli</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+        
+        :root {
+            --bg-primary: #0a0e17;
+            --bg-secondary: #111827;
+            --bg-card: #1a2332;
+            --accent-cyan: #06b6d4;
+            --accent-emerald: #10b981;
+            --accent-amber: #f59e0b;
+            --accent-rose: #f43f5e;
+            --accent-violet: #8b5cf6;
+            --accent-blue: #3b82f6;
+            --text-primary: #f1f5f9;
+            --text-secondary: #94a3b8;
+            --text-muted: #64748b;
+            --border-color: #334155;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Crimson Text', Georgia, serif;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            line-height: 1.7;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        
+        header {
+            text-align: center;
+            padding: 3rem 0;
+            background: linear-gradient(135deg, rgba(6, 182, 212, 0.1), rgba(139, 92, 246, 0.1));
+            border-bottom: 1px solid var(--border-color);
+            margin-bottom: 3rem;
+        }
+        
+        h1 {
+            font-size: 2.8rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, var(--accent-cyan), var(--accent-violet));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 0.5rem;
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            color: var(--text-secondary);
+            font-style: italic;
+        }
+        
+        .lectures-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .lecture-card {
+            background: var(--bg-card);
+            border-radius: 16px;
+            padding: 2rem;
+            border: 2px solid var(--border-color);
+            transition: all 0.3s;
+            text-decoration: none;
+            color: inherit;
+            display: block;
+        }
+        
+        .lecture-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+            border-color: var(--accent-cyan);
+        }
+        
+        .lecture-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+        
+        .lecture-title {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--accent-cyan);
+            margin-bottom: 0.5rem;
+        }
+        
+        .lecture-subtitle {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            margin-bottom: 1rem;
+        }
+        
+        .lecture-topics {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .lecture-topics li {
+            padding: 0.4rem 0;
+            padding-left: 1.25rem;
+            position: relative;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+        
+        .lecture-topics li::before {
+            content: '→';
+            position: absolute;
+            left: 0;
+            color: var(--accent-amber);
+        }
+        
+        .intro-box {
+            background: var(--bg-card);
+            border-radius: 16px;
+            padding: 2rem;
+            border: 1px solid var(--border-color);
+            margin-bottom: 3rem;
+        }
+        
+        .intro-box h2 {
+            color: var(--accent-emerald);
+            margin-bottom: 1rem;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: var(--text-muted);
+            border-top: 1px solid var(--border-color);
+            margin-top: 4rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>📚 Wszystkie Wykłady - Mapy Myśli</h1>
+            <p class="subtitle">Współczesne metody zarządzania potencjałem pracowników • Prof. Jacek Woźniak</p>
+        </div>
+    </header>
+    
+    <div class="container">
+        <div class="intro-box">
+            <h2>🎯 O Mapach Myśli</h2>
+            <p>Każda mapa myśli zawiera:</p>
+            <ul style="margin-top: 1rem; padding-left: 2rem;">
+                <li>📊 <strong>Strukturę drzewiastą</strong> wszystkich zagadnień z wykładu</li>
+                <li>🎭 <strong>Metafory</strong> ułatwiające zapamiętywanie</li>
+                <li>👶 <strong>Wyjaśnienia "jak dla 5-latka"</strong> - proste analogie</li>
+                <li>🧠 <strong>Technikę Feynmana</strong> - krok po kroku bez żargonu</li>
+                <li>🔗 <strong>Powiązania</strong> między zagadnieniami z prezentacji i transkrypcji</li>
+            </ul>
+        </div>
+        
+        <div class="lectures-grid">
+            <a href="Wykład_1_Mapa_Myśli.html" class="lecture-card">
+                <div class="lecture-icon">📋</div>
+                <div class="lecture-title">Wykład 1</div>
+                <div class="lecture-subtitle">Kompetencje i Rekrutacja Klasyczna</div>
+                <ul class="lecture-topics">
+                    <li>5 etapów doboru pracowników</li>
+                    <li>Model kompetencyjny (KSA, BARS)</li>
+                    <li>Teoria dopasowania (P-E Fit, ASA)</li>
+                    <li>Skills-first recruitment</li>
+                    <li>Employer Branding & EVP</li>
+                </ul>
+            </a>
+            
+            <a href="Wykład_2_Mapa_Myśli.html" class="lecture-card">
+                <div class="lecture-icon">🌐</div>
+                <div class="lecture-title">Wykład 2</div>
+                <div class="lecture-subtitle">Rekrutacja Internetowa</div>
+                <ul class="lecture-topics">
+                    <li>Ewolucja Web 1.0 → 4.0</li>
+                    <li>Direct search / Head-hunting</li>
+                    <li>Marketing personalny</li>
+                    <li>Grywalizacja</li>
+                    <li>Crowdsourcing & PPP</li>
+                </ul>
+            </a>
+            
+            <a href="Wykład_3_Mapa_Myśli.html" class="lecture-card">
+                <div class="lecture-icon">🔍</div>
+                <div class="lecture-title">Wykład 3</div>
+                <div class="lecture-subtitle">Selekcja Pracowników</div>
+                <ul class="lecture-topics">
+                    <li>Strategie selekcji (eliminacyjna, kompensacyjna)</li>
+                    <li>Preselekcja automatyczna</li>
+                    <li>Narzędzia selekcji</li>
+                    <li>Ocena kandydatów</li>
+                </ul>
+            </a>
+            
+            <a href="Wykład_4_Mapa_Myśli.html" class="lecture-card">
+                <div class="lecture-icon">📚</div>
+                <div class="lecture-title">Wykład 4</div>
+                <div class="lecture-subtitle">Modele i Metody Szkoleń Grupowych</div>
+                <ul class="lecture-topics">
+                    <li>3 modele procesu szkoleniowego</li>
+                    <li>Analiza potrzeb szkoleniowych</li>
+                    <li>Metody aktywne (symulacje, gry, scenki)</li>
+                    <li>Ocena efektów (Kirkpatrick)</li>
+                    <li>E-learning</li>
+                </ul>
+            </a>
+            
+            <a href="Wykład_5_Mapa_Myśli.html" class="lecture-card">
+                <div class="lecture-icon">🎯</div>
+                <div class="lecture-title">Wykład 5</div>
+                <div class="lecture-subtitle">Coaching</div>
+                <ul class="lecture-topics">
+                    <li>Definicja i założenia coachingu</li>
+                    <li>Model GROW</li>
+                    <li>Rodzaje coachingu</li>
+                    <li>Kompetencje coacha</li>
+                    <li>Efektywność coachingu</li>
+                </ul>
+            </a>
+        </div>
+    </div>
+    
+    <footer>
+        <p>Mapy myśli stworzone na podstawie wykładów Prof. Jacka Woźniaka • Uniwersytet VIZJA w Warszawie</p>
+        <p style="margin-top: 0.5rem; font-size: 0.9rem;">Psychologia przedsiębiorczości i zarządzania • 2024/2025</p>
+    </footer>
+</body>
+</html>
+

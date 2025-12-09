@@ -1,0 +1,1301 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wykład 1: Kompetencje i Rekrutacja Klasyczna - Mapa Myśli</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+        
+        :root {
+            --bg-primary: #0a0e17;
+            --bg-secondary: #111827;
+            --bg-card: #1a2332;
+            --accent-cyan: #06b6d4;
+            --accent-emerald: #10b981;
+            --accent-amber: #f59e0b;
+            --accent-rose: #f43f5e;
+            --accent-violet: #8b5cf6;
+            --accent-blue: #3b82f6;
+            --text-primary: #f1f5f9;
+            --text-secondary: #94a3b8;
+            --text-muted: #64748b;
+            --border-color: #334155;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Crimson Text', Georgia, serif;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            line-height: 1.7;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        
+        header {
+            text-align: center;
+            padding: 3rem 0;
+            background: linear-gradient(135deg, rgba(6, 182, 212, 0.1), rgba(139, 92, 246, 0.1));
+            border-bottom: 1px solid var(--border-color);
+            margin-bottom: 3rem;
+        }
+        
+        h1 {
+            font-size: 2.8rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, var(--accent-cyan), var(--accent-violet));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 0.5rem;
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            color: var(--text-secondary);
+            font-style: italic;
+        }
+        
+        .mind-map-section {
+            background: var(--bg-card);
+            border-radius: 16px;
+            padding: 2rem;
+            border: 1px solid var(--border-color);
+            position: relative;
+            overflow: hidden;
+            margin-bottom: 2rem;
+        }
+        
+        .mind-map-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 4px;
+            height: 100%;
+            background: linear-gradient(180deg, var(--accent-cyan), var(--accent-emerald));
+        }
+        
+        .section-title {
+            font-size: 1.6rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+        
+        .section-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.3rem;
+            background: rgba(6, 182, 212, 0.2);
+        }
+        
+        .tree {
+            padding-left: 1rem;
+        }
+        
+        .branch {
+            position: relative;
+            padding-left: 2rem;
+            margin-bottom: 1rem;
+        }
+        
+        .branch::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 1.5rem;
+            height: 100%;
+            border-left: 2px solid var(--border-color);
+            border-bottom: 2px solid var(--border-color);
+            border-radius: 0 0 0 8px;
+        }
+        
+        .branch:last-child::before {
+            height: 1rem;
+        }
+        
+        .branch-title {
+            font-weight: 600;
+            font-size: 1.1rem;
+            color: var(--accent-cyan);
+            margin-bottom: 0.5rem;
+        }
+        
+        .branch-content {
+            color: var(--text-secondary);
+            font-size: 1rem;
+        }
+        
+        .sub-branches {
+            margin-top: 0.75rem;
+            padding-left: 1rem;
+        }
+        
+        .sub-branch {
+            position: relative;
+            padding-left: 1.5rem;
+            margin-bottom: 0.5rem;
+            color: var(--text-secondary);
+        }
+        
+        .sub-branch::before {
+            content: '◆';
+            position: absolute;
+            left: 0;
+            color: var(--accent-amber);
+            font-size: 0.6rem;
+        }
+        
+        .explanation-card {
+            background: var(--bg-card);
+            border-radius: 16px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border: 1px solid var(--border-color);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .explanation-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+        }
+        
+        .card-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid var(--border-color);
+        }
+        
+        .card-number {
+            width: 50px;
+            height: 50px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'JetBrains Mono', monospace;
+            font-weight: 700;
+            font-size: 1.3rem;
+        }
+        
+        .card-title {
+            font-size: 1.4rem;
+            font-weight: 700;
+        }
+        
+        .technique-badge {
+            display: inline-block;
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-family: 'JetBrains Mono', monospace;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-left: auto;
+        }
+        
+        .badge-feynman { background: rgba(16, 185, 129, 0.2); color: var(--accent-emerald); }
+        .badge-metaphor { background: rgba(245, 158, 11, 0.2); color: var(--accent-amber); }
+        .badge-5yo { background: rgba(244, 63, 94, 0.2); color: var(--accent-rose); }
+        
+        .explanation-content {
+            font-size: 1.15rem;
+        }
+        
+        .metaphor-box {
+            background: rgba(245, 158, 11, 0.1);
+            border-left: 4px solid var(--accent-amber);
+            padding: 1.25rem;
+            margin: 1.5rem 0;
+            border-radius: 0 12px 12px 0;
+        }
+        
+        .metaphor-box h4 {
+            color: var(--accent-amber);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-bottom: 0.5rem;
+        }
+        
+        .five-yo-box {
+            background: rgba(244, 63, 94, 0.1);
+            border-left: 4px solid var(--accent-rose);
+            padding: 1.25rem;
+            margin: 1.5rem 0;
+            border-radius: 0 12px 12px 0;
+        }
+        
+        .five-yo-box h4 {
+            color: var(--accent-rose);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-bottom: 0.5rem;
+        }
+        
+        .key-points {
+            background: rgba(6, 182, 212, 0.1);
+            border-radius: 12px;
+            padding: 1.25rem;
+            margin-top: 1.5rem;
+        }
+        
+        .key-points h4 {
+            color: var(--accent-cyan);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-bottom: 0.75rem;
+        }
+        
+        .key-points ul {
+            list-style: none;
+        }
+        
+        .key-points li {
+            position: relative;
+            padding-left: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .key-points li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--accent-emerald);
+        }
+        
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: var(--text-muted);
+            border-top: 1px solid var(--border-color);
+            margin-top: 4rem;
+        }
+        
+        @media (max-width: 768px) {
+            h1 { font-size: 2rem; }
+            .container { padding: 1rem; }
+            .explanation-card { padding: 1.5rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>📋 Wykład 1: Kompetencje i Rekrutacja Klasyczna</h1>
+            <p class="subtitle">Modele kompetencyjne i metody rekrutacji • Prof. Jacek Woźniak</p>
+        </div>
+    </header>
+    
+    <div class="container">
+        <!-- Centralna Mapa Myśli -->
+        <div class="mind-map-section">
+            <h2 class="section-title">
+                <span class="section-icon">🧠</span>
+                STRUKTURA WYKŁADU 1
+            </h2>
+            
+            <div class="tree">
+                <div class="branch">
+                    <div class="branch-title">1. 🎯 5 Etapów Doboru Pracowników</div>
+                    <div class="sub-branches">
+                        <div class="sub-branch">Określenie wymogów (potrzeby kadrowe)</div>
+                        <div class="sub-branch">Rekrutacja (przyciągnięcie kandydatów)</div>
+                        <div class="sub-branch">Selekcja kandydatów</div>
+                        <div class="sub-branch">Zatrudnienie</div>
+                        <div class="sub-branch">Adaptacja nowych pracowników</div>
+                    </div>
+                </div>
+                
+                <div class="branch">
+                    <div class="branch-title">2. 🧩 Model Kompetencyjny</div>
+                    <div class="sub-branches">
+                        <div class="sub-branch">Definicja: potencjał → zachowanie → wyniki (Boyatzis 1982)</div>
+                        <div class="sub-branch">KSA: Wiedza + Umiejętności + Postawy</div>
+                        <div class="sub-branch">BARS: Skale behawioralne z kotwicami</div>
+                        <div class="sub-branch">4 elementy: Kategoria, Nazwa, Definicja, Zachowania</div>
+                        <div class="sub-branch">Poziomy 1-5: od braku do doskonałości</div>
+                        <div class="sub-branch">Kompetencje korporacyjne (Hamel & Prahalad 1990)</div>
+                        <div class="sub-branch">Kwalifikacje ≠ Kompetencje (przeszłość vs przyszłość)</div>
+                    </div>
+                </div>
+                
+                <div class="branch">
+                    <div class="branch-title">3. 🎯 Teoria Dopasowania (P-E Fit)</div>
+                    <div class="sub-branches">
+                        <div class="sub-branch">Model ASA: Attraction → Selection → Attrition (Schneider 1987)</div>
+                        <div class="sub-branch">3 hipotezy: homogeniczność, zróżnicowanie, starzenie</div>
+                        <div class="sub-branch">P-V Fit: dopasowanie do zawodu (Holland)</div>
+                        <div class="sub-branch">P-J Fit: dopasowanie do stanowiska</div>
+                        <div class="sub-branch">P-O Fit: dopasowanie do organizacji</div>
+                        <div class="sub-branch">P-G Fit: dopasowanie do zespołu</div>
+                        <div class="sub-branch">P-S Fit: dopasowanie do przełożonego</div>
+                        <div class="sub-branch">Supplementary vs Complementary fit</div>
+                        <div class="sub-branch">Skills-first: dopasowanie do mikro-umiejętności (P-S*)</div>
+                    </div>
+                </div>
+                
+                <div class="branch">
+                    <div class="branch-title">4. 📝 Profil Rekrutacyjny</div>
+                    <div class="sub-branches">
+                        <div class="sub-branch">Tradycyjne: 7-punktowy plan Rodgera, 5-stopniowy Munro-Frasera</div>
+                        <div class="sub-branch">Wymagania osobowe: wykształcenie, doświadczenie</div>
+                        <div class="sub-branch">Kwalifikacje i certyfikaty</div>
+                        <div class="sub-branch">Wymagania psychofizyczne</div>
+                        <div class="sub-branch">Dopasowanie organizacyjne (P-O Fit)</div>
+                        <div class="sub-branch">Skills-first recruitment (10x USA, 6x UE, +24% kobiet)</div>
+                    </div>
+                </div>
+                
+                <div class="branch">
+                    <div class="branch-title">5. 📋 Plan Rekrutacji</div>
+                    <div class="sub-branches">
+                        <div class="sub-branch">Analiza SWOT firmy jako pracodawcy</div>
+                        <div class="sub-branch">Analiza odbiorcy (segmentacja)</div>
+                        <div class="sub-branch">Komunikat rekrutacyjny (dotrzeć do właściwych, zniechęcić niepożądanych)</div>
+                        <div class="sub-branch">Piramida procesu doboru (z poprzednich rekrutacji)</div>
+                        <div class="sub-branch">Cel: większa liczba właściwych kandydatów niż potrzeby</div>
+                    </div>
+                </div>
+                
+                <div class="branch">
+                    <div class="branch-title">6. 🔄 Rekrutacja Wewnętrzna vs Zewnętrzna</div>
+                    <div class="sub-branches">
+                        <div class="sub-branch">Wewnętrzna: awans, przesunięcia, degradacja</div>
+                        <div class="sub-branch">+ Znajomość kultury, motywacja, niższe koszty</div>
+                        <div class="sub-branch">- Ograniczony wybór, konflikty, "efekt Piotra"</div>
+                        <div class="sub-branch">Zewnętrzna: większy wybór, nowe pomysły</div>
+                        <div class="sub-branch">- Wyższe koszty, dłuższa adaptacja, ryzyko błędu</div>
+                        <div class="sub-branch">Boomerang employment: 35% w 2025 (USA)</div>
+                    </div>
+                </div>
+                
+                <div class="branch">
+                    <div class="branch-title">7. 👁️ Realistyczny Obraz Pracy (ROP)</div>
+                    <div class="sub-branches">
+                        <div class="sub-branch">Realistic Job Preview = prawdziwe info o pracy</div>
+                        <div class="sub-branch">Kandydaci z ROP są stabilniejsi (mniejsza rotacja)</div>
+                        <div class="sub-branch">Sposoby: ulotki, filmy, wizyty, symulacje, rozmowy</div>
+                        <div class="sub-branch">Uwaga: zbyt negatywny obraz odpycha (ok. 10%)</div>
+                        <div class="sub-branch">Polecenia pracownicze naturalnie dają wysoki ROP</div>
+                    </div>
+                </div>
+                
+                <div class="branch">
+                    <div class="branch-title">8. 🏢 Employer Branding & EVP</div>
+                    <div class="sub-branches">
+                        <div class="sub-branch">Employer Brand: wizerunek firmy jako pracodawcy (1990)</div>
+                        <div class="sub-branch">EVP: Employee Value Proposition (unikalna obietnica wartości)</div>
+                        <div class="sub-branch">EVP musi być: unikalne, odpowiednie, przekonywające</div>
+                        <div class="sub-branch">Tożsamość → Wizerunek → Wizerunek pożądany</div>
+                        <div class="sub-branch">Marketing personalny: pracownik = klient</div>
+                    </div>
+                </div>
+                
+                <div class="branch">
+                    <div class="branch-title">9. 📢 Funkcje Rekrutacji</div>
+                    <div class="sub-branches">
+                        <div class="sub-branch">Informacyjna: przekazanie info o stanowisku</div>
+                        <div class="sub-branch">Motywacyjna: zachęcenie do aplikowania</div>
+                        <div class="sub-branch">Selekcyjna: wstępna preselekcja kandydatów</div>
+                        <div class="sub-branch">Marketingowa: kształtuje obraz firmy (kandydaci = klienci!)</div>
+                    </div>
+                </div>
+                
+                <div class="branch">
+                    <div class="branch-title">10. 🏭 Outsourcing Rekrutacji</div>
+                    <div class="sub-branches">
+                        <div class="sub-branch">3 modele: Search & Selection, Direct & Executive Search, Select Try & Hire</div>
+                        <div class="sub-branch">Poziomy outsourcingu: od profilu do negocjacji</div>
+                        <div class="sub-branch">Zalety: redukcja kosztów, lepsza jakość, dostęp do technologii</div>
+                        <div class="sub-branch">Wady: utrata kontroli, ryzyko poufności, spadek candidate experience</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Szczegółowe Wyjaśnienia -->
+        <section>
+            <h2 style="text-align: center; font-size: 2rem; margin-bottom: 3rem; color: var(--accent-emerald);">
+                📚 Wyjaśnienia Kluczowych Pojęć
+            </h2>
+            
+            <!-- Card 1: Dobór vs Pozyskiwanie -->
+            <div class="explanation-card">
+                <div class="card-header">
+                    <div class="card-number" style="background: rgba(6, 182, 212, 0.2); color: var(--accent-cyan);">01</div>
+                    <h3 class="card-title">Dobór vs Pozyskiwanie Pracowników</h3>
+                    <span class="technique-badge badge-5yo">Jak dla 5-latka</span>
+                </div>
+                
+                <div class="explanation-content">
+                    <p><strong>Dobór i pozyskiwanie to te same 5 etapów, ale z różnym rozkładem siły!</strong> W doborze siła jest po stronie firmy, w pozyskiwaniu - po stronie pracownika.</p>
+                    
+                    <div class="metaphor-box">
+                        <h4>🎭 Metafora: Kolejka przed sklepem</h4>
+                        <p><strong>Dobór:</strong> Wyobraź sobie sklep z długą kolejką. Ty jesteś sprzedawcą - masz władzę! Możesz wybrać, kogo obsłużysz, a kogo odrzucisz. Klienci muszą się starać, żeby dostać to, czego chcą.<br><br>
+                        <strong>Pozyskiwanie:</strong> Teraz wyobraź sobie, że jesteś małym sklepikiem, a obok jest wielkie centrum handlowe. Musisz walczyć o klientów! Dajesz promocje, reklamujesz się, robisz wszystko, żeby klienci przyszli do Ciebie, a nie do konkurencji.</p>
+                    </div>
+                    
+                    <div class="five-yo-box">
+                        <h4>👶 Jak dla 5-latka</h4>
+                        <p><strong>Dobór:</strong> W przedszkolu jest dużo dzieci, a tylko jedno miejsce. Pani wybiera, które dziecko przyjmie - ma władzę! 👑<br><br>
+                        <strong>Pozyskiwanie:</strong> Przedszkole jest puste i szuka dzieci. Musi być super fajne, żeby rodzice chcieli tam posłać swoje dzieci! 🎈</p>
+                    </div>
+                    
+                    <div class="key-points">
+                        <h4>🎯 Kluczowe punkty do zapamiętania</h4>
+                        <ul>
+                            <li>Dobór: siła po stronie firmy, kolejka kandydatów</li>
+                            <li>Pozyskiwanie: siła po stronie pracownika, firma walczy o talent</li>
+                            <li>Zależy od rynku pracy: popyt i podaż</li>
+                            <li>Różne branże = różny rozkład siły</li>
+                            <li>Rekrutacja = zawsze 3 funkcje: informacyjna, motywacyjna, selekcyjna</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Card 2: Kompetencje - szczegółowe -->
+            <div class="explanation-card">
+                <div class="card-header">
+                    <div class="card-number" style="background: rgba(139, 92, 246, 0.2); color: var(--accent-violet);">02</div>
+                    <h3 class="card-title">Kompetencje - Kompletne Wyjaśnienie</h3>
+                    <span class="technique-badge badge-feynman">Technika Feynmana</span>
+                </div>
+                
+                <div class="explanation-content">
+                    <p><strong>Kompetencje to wszystko, co sprawia, że ktoś dobrze wykonuje swoją pracę</strong> - mierzalne atrybuty jednostki w związku przyczynowym z efektami pracy.</p>
+                    
+                    <div class="metaphor-box">
+                        <h4>🎭 Metafora: Kompetencje jak przepis na ciasto</h4>
+                        <p>Wyobraź sobie, że robisz ciasto. <strong>Wiedza</strong> to znajomość przepisu (co, ile, kiedy). <strong>Umiejętności</strong> to zdolność wymieszania składników i obsługi piekarnika. <strong>Postawa</strong> to cierpliwość i dbałość o szczegóły.<br><br>
+                        <strong>BARS (kotwice behawioralne)</strong> to jak zdjęcia pokazujące, jak wygląda "dobrze wymieszane ciasto" na każdym poziomie - od "trochę wymieszane" do "idealnie wymieszane".<br><br>
+                        <strong>4 elementy definicji:</strong> Kategoria (desery), Nazwa (ciasto czekoladowe), Definicja (co to jest), Zachowania (jak je zrobić na poziomie 1, 2, 3...).</p>
+                    </div>
+                    
+                    <div class="five-yo-box">
+                        <h4>👶 Jak dla 5-latka</h4>
+                        <p>Wiesz, jak budować z klocków? Musisz:<br>
+                        📖 <strong>Wiedzieć</strong>, jak klocki do siebie pasują<br>
+                        ✋ <strong>Umieć</strong> je złożyć paluszkami<br>
+                        ❤️ <strong>Chcieć</strong> skończyć budowanie<br><br>
+                        To wszystko razem sprawia, że jesteś dobry w budowaniu - i to właśnie są kompetencje! 🧱</p>
+                    </div>
+                    
+                    <div class="key-points">
+                        <h4>🎯 Kluczowe punkty do zapamiętania</h4>
+                        <ul>
+                            <li>Kompetencje = potencjał → zachowanie → wyniki (Boyatzis 1982)</li>
+                            <li>KSA: Wiedza + Umiejętności + Postawy</li>
+                            <li>BARS: 3-4 kotwice behawioralne na poziom</li>
+                            <li>4 elementy: Kategoria, Nazwa, Definicja, Zachowania</li>
+                            <li>Poziomy 1-5: Brak → Podstawowy → Dobry → Bardzo dobry → Doskonały</li>
+                            <li>Kompetencje korporacyjne: kluczowe umiejętności organizacji</li>
+                            <li>Kwalifikacje ≠ Kompetencje: certyfikaty z przeszłości vs zdolność do przyszłych zachowań</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Card 3: Model ASA -->
+            <div class="explanation-card">
+                <div class="card-header">
+                    <div class="card-number" style="background: rgba(16, 185, 129, 0.2); color: var(--accent-emerald);">03</div>
+                    <h3 class="card-title">Model ASA (Attraction-Selection-Attrition)</h3>
+                    <span class="technique-badge badge-metaphor">Metafora</span>
+                </div>
+                
+                <div class="explanation-content">
+                    <p><strong>Model ASA Schneidera (1987) wyjaśnia, dlaczego ludzie w organizacji są do siebie podobni</strong> - przez proces przyciągania, wybierania i odchodzenia.</p>
+                    
+                    <div class="metaphor-box">
+                        <h4>🎭 Metafora: ASA jak klub fanów</h4>
+                        <p>Wyobraź sobie klub fanów ulubionego zespołu.<br>
+                        🌟 <strong>Attraction (Przyciąganie):</strong> Fani są przyciągani przez muzykę, która im się podoba. Podobni ludzie widzą organizację jako atrakcyjną.<br>
+                        ✅ <strong>Selection (Wybór):</strong> Klub wybiera tylko prawdziwych fanów. Organizacja dobiera osoby podobne do siebie.<br>
+                        👋 <strong>Attrition (Odchodzenie):</strong> Ci, którzy przestają lubić zespół, odchodzą. Osoby "za mało podobne" z niej odchodzą.<br><br>
+                        Po czasie klub składa się tylko z ludzi, którzy naprawdę kochają ten zespół - są do siebie podobni! <strong>ASA działa tak samo w firmach.</strong></p>
+                    </div>
+                    
+                    <div class="five-yo-box">
+                        <h4>👶 Jak dla 5-latka</h4>
+                        <p>Wiesz, jak w przedszkolu wszyscy lubią się bawić razem? To dlatego, że:<br>
+                        🌟 <strong>Przyciąganie:</strong> Dzieci, które lubią te same zabawy, przychodzą do tego przedszkola<br>
+                        ✅ <strong>Wybór:</strong> Przedszkole przyjmuje tylko dzieci, które pasują<br>
+                        👋 <strong>Odchodzenie:</strong> Dzieci, które nie pasują, idą gdzie indziej<br><br>
+                        Po czasie wszystkie dzieci w przedszkolu są podobne - lubią te same rzeczy! To właśnie jest ASA!</p>
+                    </div>
+                    
+                    <div class="key-points">
+                        <h4>🎯 Kluczowe punkty do zapamiętania</h4>
+                        <ul>
+                            <li><strong>Hipoteza homogeniczności:</strong> organizacje są względnie jednorodne</li>
+                            <li><strong>Hipoteza zróżnicowania:</strong> organizacje różnią się między sobą</li>
+                            <li><strong>Hipoteza starzenia:</strong> ASA prowadzi do mniejszej innowacyjności</li>
+                            <li>Ryzyko: "klonowanie" pracowników, mniejsza różnorodność</li>
+                            <li>Misfit może być motywem rozwoju, fit może prowadzić do stagnacji</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Card 4: Skills-First -->
+            <div class="explanation-card">
+                <div class="card-header">
+                    <div class="card-number" style="background: rgba(245, 158, 11, 0.2); color: var(--accent-amber);">04</div>
+                    <h3 class="card-title">Skills-First Recruitment</h3>
+                    <span class="technique-badge badge-5yo">Jak dla 5-latka</span>
+                </div>
+                
+                <div class="explanation-content">
+                    <p><strong>Skills-first to rekrutacja oparta na umiejętnościach, a nie formalnym wykształceniu</strong>. Zamiast wymagać dyplomu, firma szuka konkretnych kompetencji (np. Python, data visualization).</p>
+                    
+                    <div class="metaphor-box">
+                        <h4>🎭 Metafora: Skills-first jak casting talentów</h4>
+                        <p>Wyobraź sobie casting do programu talentów. Nie pytają "Gdzie się uczyłeś śpiewać?", tylko <strong>"Zaśpiewaj coś!"</strong> - sprawdzają umiejętność, nie certyfikat.<br><br>
+                        <strong>Skills-first działa tak samo:</strong> zamiast pytać o dyplom, firma daje zadanie testowe. Jeśli potrafisz to zrobić - dostajesz pracę, niezależnie od tego, gdzie się uczyłeś!</p>
+                    </div>
+                    
+                    <div class="five-yo-box">
+                        <h4>👶 Jak dla 5-latka</h4>
+                        <p>Wyobraź sobie, że chcesz kogoś, kto umie rysować. 🎨<br><br>
+                        <strong>Stary sposób:</strong> "Musisz mieć dyplom ze szkoły plastycznej!" 🎓<br><br>
+                        <strong>Nowy sposób (skills-first):</strong> "Narysuj mi konika!" 🐴<br><br>
+                        Jeśli ktoś potrafi narysować konika - to wystarczy! Nie ważne, czy uczył się w szkole, czy sam w domu. <strong>To właśnie jest skills-first!</strong></p>
+                    </div>
+                    
+                    <div class="key-points">
+                        <h4>🎯 Kluczowe punkty do zapamiętania</h4>
+                        <ul>
+                            <li>Zwiększa pulę talentów 10x (USA), 6x (UE)</li>
+                            <li>+24% kobiet w męskich zawodach</li>
+                            <li>+9% więcej kandydatów bez licencjatu niż z licencjatem</li>
+                            <li>73% rekruterów wskazuje jako priorytet w 2024</li>
+                            <li>36% wzrost ofert bez wymagań formalnego wykształcenia (2019-2022)</li>
+                            <li>Największy wzrost w Gen Z, mniejszy w X i Y (10-15%)</li>
+                            <li>Dopasowanie do mikro-umiejętności (P-S*) zamiast P-O</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+    
+    <footer>
+        <p>Mapa myśli stworzona na podstawie wykładu Prof. Jacka Woźniaka • Uniwersytet VIZJA w Warszawie</p>
+        <p style="margin-top: 0.5rem; font-size: 0.9rem;">Psychologia przedsiębiorczości i zarządzania • 2024/2025</p>
+    </footer>
+
+        <!-- ============================================ -->
+        <!-- SZCZEGÓŁOWE WYJAŚNIENIA KAŻDEGO KONCEPTU -->
+        <!-- ============================================ -->
+        <section class="detailed-explanations-section">
+            <div class="mind-map-section">
+                <h2 class="section-title">
+                    <span class="section-icon">📚</span>
+                    Szczegółowe Wyjaśnienia Każdego Konceptu
+                </h2>
+                <p style="text-align: center; color: var(--text-secondary); margin-bottom: 2rem;">
+                    Każdy koncept wyjaśniony krok po kroku używając technik: Metafor, Jak dla 5-latka, Technika Feynmana
+                </p>
+
+            <div class="explanation-card">
+                <div class="card-header">
+                    <div class="card-number" style="background: rgba(6, 182, 212, 0.2); color: var(--accent-cyan);">01</div>
+                    <h3 class="card-title">5 Etapów Doboru Pracowników</h3>
+                    <span class="technique-badge badge-5yo">Jak dla 5-latka</span>
+                </div>
+                
+                <div class="explanation-content">
+                    <p class="definition-text"><strong>Proces doboru pracowników składa się z 5 etapów, które prowadzą od zidentyfikowania potrzeby do pełnej adaptacji nowego pracownika.</strong></p>
+                    
+                    <div class="metaphor-box">
+                        <h4>🎭 Metafora: Dobór jak budowanie drużyny</h4>
+                        <p>Wyobraź sobie, że jesteś trenerem i chcesz zbudować drużynę piłkarską. <strong>Etap 1:</strong> Określasz, jakich graczy potrzebujesz (bramkarz, obrońcy, napastnicy). <strong>Etap 2:</strong> Szukasz i zachęcasz graczy do dołączenia (rekrutacja). <strong>Etap 3:</strong> Sprawdzasz, kto najlepiej gra (selekcja). <strong>Etap 4:</strong> Podpisujesz kontrakty (zatrudnienie). <strong>Etap 5:</strong> Trenujesz ich, żeby grali razem (adaptacja). Dopiero po etapie 5 wiesz, czy drużyna działa!</p>
+                    </div>
+                    
+                    <div class="five-yo-box">
+                        <h4>👶 Jak dla 5-latka</h4>
+                        <p>Wyobraź sobie, że szukasz przyjaciela do zabawy! 🎮<br><br><strong>1. Określenie wymogów:</strong> Myślisz, jakiego przyjaciela chcesz (lubi te same zabawy co Ty!)<br><br><strong>2. Rekrutacja:</strong> Szukasz w przedszkolu i mówisz: 'Kto chce się ze mną bawić?'<br><br><strong>3. Selekcja:</strong> Sprawdzasz, kto najlepiej się z Tobą bawi<br><br><strong>4. Zatrudnienie:</strong> Mówisz: 'Będziesz moim przyjacielem!'<br><br><strong>5. Adaptacja:</strong> Uczycie się razem grać i bawić - dopiero wtedy wiesz, czy to dobry przyjaciel!</p>
+                    </div>
+                    
+                    <div class="feynman-box">
+                        <h4>🧠 Technika Feynmana - Krok po kroku</h4>
+                        <ol style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li><strong>Krok 1:</strong> Określenie wymogów = odpowiedź na pytanie 'Kogo potrzebujemy?' Na podstawie analizy pracy i potrzeb organizacji.</li>
+                            <li><strong>Krok 2:</strong> Rekrutacja = przyciągnięcie kandydatów. To nie tylko ogłoszenie, ale cały proces marketingowy zachęcający właściwych ludzi do aplikowania.</li>
+                            <li><strong>Krok 3:</strong> Selekcja = wybór najlepszego kandydata. Używamy narzędzi (testy, wywiady) do oceny, kto najlepiej spełnia wymagania.</li>
+                            <li><strong>Krok 4:</strong> Zatrudnienie = formalne podpisanie umowy. Ale to nie koniec!</li>
+                            <li><strong>Krok 5:</strong> Adaptacja = wdrożenie do pracy. Dopiero gdy pracownik jest sprawny i funkcjonuje, proces się udał. <strong>50% procesów kończy się niepowodzeniem w pierwszym półroczu!</strong></li>
+                        </ol>
+                    </div>
+                    
+                    <div class="key-points">
+                        <h4>🎯 Kluczowe punkty do zapamiętania</h4>
+                        <ul style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li>Adaptacja jest częścią procesu doboru (polska tradycja vs anglosaska)</li>
+                            <li>50% procesów kończy się niepowodzeniem w pierwszym półroczu</li>
+                            <li>Osoby odrzucone powinny być zadowolone (candidate experience)</li>
+                            <li>Cały proces ma znaczenie marketingowe - kandydaci = klienci!</li>
+                            <li>Dobór vs Pozyskiwanie: różny rozkład siły (kto jest silniejszy?)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="explanation-card">
+                <div class="card-header">
+                    <div class="card-number" style="background: rgba(6, 182, 212, 0.2); color: var(--accent-cyan);">02</div>
+                    <h3 class="card-title">Model Kompetencyjny - Kompletne Wyjaśnienie</h3>
+                    <span class="technique-badge badge-feynman">Technika Feynmana</span>
+                </div>
+                
+                <div class="explanation-content">
+                    <p class="definition-text"><strong>Model kompetencyjny to sposób zarządzania zasobami ludzkimi oparty na kompetencjach - mierzalnych atrybutach jednostki w związku przyczynowym z efektami pracy.</strong></p>
+                    
+                    <div class="metaphor-box">
+                        <h4>🎭 Metafora: Kompetencje jak przepis na ciasto</h4>
+                        <p>Wyobraź sobie, że robisz ciasto. <strong>Wiedza</strong> to znajomość przepisu (co, ile, kiedy). <strong>Umiejętności</strong> to zdolność wymieszania składników i obsługi piekarnika. <strong>Postawa</strong> to cierpliwość i dbałość o szczegóły.<br><br><strong>BARS (kotwice behawioralne)</strong> to jak zdjęcia pokazujące, jak wygląda 'dobrze wymieszane ciasto' na każdym poziomie - od 'trochę wymieszane' (poziom 1) do 'idealnie wymieszane' (poziom 5).<br><br><strong>4 elementy definicji:</strong> Kategoria (desery), Nazwa (ciasto czekoladowe), Definicja (co to jest), Zachowania (jak je zrobić na poziomie 1, 2, 3...).</p>
+                    </div>
+                    
+                    <div class="five-yo-box">
+                        <h4>👶 Jak dla 5-latka</h4>
+                        <p>Wiesz, jak budować z klocków? Musisz:<br>📖 <strong>Wiedzieć</strong>, jak klocki do siebie pasują (wiedza)<br>✋ <strong>Umieć</strong> je złożyć paluszkami (umiejętności)<br>❤️ <strong>Chcieć</strong> skończyć budowanie (postawa)<br><br>To wszystko razem sprawia, że jesteś dobry w budowaniu - i to właśnie są kompetencje! 🧱<br><br><strong>Poziomy:</strong> Poziom 1 = nie umiem, Poziom 2 = trochę umiem, Poziom 3 = dobrze umiem, Poziom 4 = bardzo dobrze umiem, Poziom 5 = najlepiej umiem!</p>
+                    </div>
+                    
+                    <div class="feynman-box">
+                        <h4>🧠 Technika Feynmana - Krok po kroku</h4>
+                        <ol style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li><strong>Krok 1: Definicja kompetencji</strong> - Boyatzis (1982): 'potencjał → zachowanie → wyniki'. Kompetencja to atrybut jednostki prowadzący do zachowań, które przynoszą pożądane wyniki.</li>
+                            <li><strong>Krok 2: Model KSA</strong> - Kompetencja = Wiedza (Knowledge) + Umiejętności (Skills) + Postawy (Attitudes). To trzy filary każdej kompetencji.</li>
+                            <li><strong>Krok 3: BARS (Behavioral Anchored Rating Scales)</strong> - Skale z kotwicami behawioralnymi. Każdy poziom ma 3-4 konkretne przykłady zachowań (kotwice), które pokazują, jak wygląda dany poziom.</li>
+                            <li><strong>Krok 4: 4 elementy definicji</strong> - 1) Kategoria (grupa kompetencji), 2) Nazwa (konkretna kompetencja), 3) Definicja (zdanie wyjaśniające), 4) Zachowania (kotwice behawioralne dla każdego poziomu).</li>
+                            <li><strong>Krok 5: Poziomy 1-5</strong> - Poziom 1: Brak opanowania, Poziom 2: Podstawowy (wymaga wsparcia), Poziom 3: Dobry (samodzielny), Poziom 4: Bardzo dobry (może uczyć innych), Poziom 5: Doskonały (twórcze wykorzystanie).</li>
+                            <li><strong>Krok 6: Kompetencje korporacyjne</strong> - Hamel & Prahalad (1990): kluczowe umiejętności organizacji dające przewagę konkurencyjną. To nie tylko indywidualne kompetencje, ale organizacyjne!</li>
+                            <li><strong>Krok 7: Kwalifikacje ≠ Kompetencje</strong> - Kwalifikacje to certyfikaty z przeszłości (łatwe do sprawdzenia, ale zawodne). Kompetencje to zdolność do przyszłych zachowań (mierzalne przez zachowania, w związku przyczynowym).</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="key-points">
+                        <h4>🎯 Kluczowe punkty do zapamiętania</h4>
+                        <ul style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li>Kompetencje = potencjał → zachowanie → wyniki (Boyatzis 1982)</li>
+                            <li>KSA: Wiedza + Umiejętności + Postawy</li>
+                            <li>BARS: 3-4 kotwice behawioralne na poziom</li>
+                            <li>4 elementy: Kategoria, Nazwa, Definicja, Zachowania</li>
+                            <li>Poziomy 1-5: Brak → Podstawowy → Dobry → Bardzo dobry → Doskonały</li>
+                            <li>Kompetencje korporacyjne: kluczowe umiejętności organizacji</li>
+                            <li>Kwalifikacje ≠ Kompetencje: certyfikaty z przeszłości vs zdolność do przyszłych zachowań</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="explanation-card">
+                <div class="card-header">
+                    <div class="card-number" style="background: rgba(6, 182, 212, 0.2); color: var(--accent-cyan);">03</div>
+                    <h3 class="card-title">Teoria Dopasowania (P-E Fit)</h3>
+                    <span class="technique-badge badge-metaphor">Metafora</span>
+                </div>
+                
+                <div class="explanation-content">
+                    <p class="definition-text"><strong>Teoria dopasowania Person-Environment Fit mówi, że ludzie pracują lepiej, gdy są dopasowani do swojego środowiska pracy - stanowiska, zespołu, organizacji.</strong></p>
+                    
+                    <div class="metaphor-box">
+                        <h4>🎭 Metafora: Fit jak puzzle</h4>
+                        <p>Wyobraź sobie puzzle. Każdy element ma unikalny kształt i pasuje tylko w jedno miejsce. <strong>Nie ma 'złych' elementów - są tylko źle dopasowane!</strong><br><br>Pracownik jest jak puzzel: może być świetny, ale w złym miejscu nie zadziała. Rekrutacja to szukanie puzzla, który idealnie wpasuje się w obraz organizacji.<br><br><strong>Supplementary fit:</strong> Puzzel jest podobny do innych (podobieństwo wartości).<br><br><strong>Complementary fit:</strong> Puzzel uzupełnia brakujący kawałek (dostarcza brakujących kompetencji).</p>
+                    </div>
+                    
+                    <div class="five-yo-box">
+                        <h4>👶 Jak dla 5-latka</h4>
+                        <p>Wiesz, jak niektóre buty są za duże, a inne za małe? Trzeba znaleźć takie, które są 'w sam raz'! 👟<br><br><strong>Tak samo z pracą!</strong> Jeden człowiek lubi pracować sam, drugi z innymi. Jeden lubi siedzieć, drugi biegać. Trzeba znaleźć pracę 'w sam raz' dla każdego!<br><br><strong>P-J Fit:</strong> Buty pasują do Twoich stóp (zadania pasują do umiejętności)<br><br><strong>P-O Fit:</strong> Buty są w Twoim ulubionym kolorze (wartości firmy pasują do Twoich wartości)<br><br><strong>P-G Fit:</strong> Buty pasują do reszty ubrania (zespół pasuje do Ciebie)</p>
+                    </div>
+                    
+                    <div class="feynman-box">
+                        <h4>🧠 Technika Feynmana - Krok po kroku</h4>
+                        <ol style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li><strong>Krok 1: Podstawy teoretyczne</strong> - Teoria sił Lewina: jednostka dopasowuje się do środowiska uruchamiając swoje zasoby. Lepsze wyniki = lepsze dopasowanie zasobów do środowiska.</li>
+                            <li><strong>Krok 2: Rodzaje środowisk</strong> - Pracownik działa w: Zawodzie (P-V Fit - Holland), Stanowisku (P-J Fit), Organizacji (P-O Fit), Zespole (P-G Fit), z Przełożonym (P-S Fit).</li>
+                            <li><strong>Krok 3: Model ASA</strong> - Schneider (1987): Attraction (podobni widzą organizację jako atrakcyjną) → Selection (organizacja dobiera podobnych) → Attrition (niepodobni odchodzą). Rezultat: homogeniczność organizacji.</li>
+                            <li><strong>Krok 4: 3 hipotezy ASA</strong> - 1) Homogeniczność: organizacje są względnie jednorodne, 2) Zróżnicowanie: organizacje różnią się między sobą, 3) Starzenie: ASA prowadzi do mniejszej innowacyjności.</li>
+                            <li><strong>Krok 5: Supplementary vs Complementary</strong> - Supplementary: podobieństwo wartości i celów (jak puzzle tego samego koloru). Complementary: uzupełnianie braków (jak brakujący kawałek puzzla).</li>
+                            <li><strong>Krok 6: Trudności w mierzeniu</strong> - Brak narzędzi, skrzywienia ocen, ryzyko 'klonowania' pracowników. Misfit może być motywem rozwoju, fit może prowadzić do stagnacji.</li>
+                            <li><strong>Krok 7: Skills-first</strong> - Współczesna krytyka: dopasowanie do mikro-umiejętności (P-S*) zamiast P-O. Dla gig economy i projektowej pracy fit do organizacji jest mniej istotny.</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="key-points">
+                        <h4>🎯 Kluczowe punkty do zapamiętania</h4>
+                        <ul style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li>P-V Fit: dopasowanie do zawodu (Holland)</li>
+                            <li>P-J Fit: dopasowanie do stanowiska (zadania)</li>
+                            <li>P-O Fit: dopasowanie do organizacji (kultura, wartości)</li>
+                            <li>P-G Fit: dopasowanie do zespołu</li>
+                            <li>P-S Fit: dopasowanie do przełożonego</li>
+                            <li>Supplementary fit: podobieństwo wartości</li>
+                            <li>Complementary fit: uzupełnianie braków</li>
+                            <li>Model ASA: Attraction → Selection → Attrition</li>
+                            <li>Skills-first: dopasowanie do mikro-umiejętności (P-S*)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="explanation-card">
+                <div class="card-header">
+                    <div class="card-number" style="background: rgba(6, 182, 212, 0.2); color: var(--accent-cyan);">04</div>
+                    <h3 class="card-title">Skills-First Recruitment</h3>
+                    <span class="technique-badge badge-5yo">Jak dla 5-latka</span>
+                </div>
+                
+                <div class="explanation-content">
+                    <p class="definition-text"><strong>Skills-first to rekrutacja oparta na umiejętnościach, a nie formalnym wykształceniu. Zamiast wymagać dyplomu, firma szuka konkretnych kompetencji.</strong></p>
+                    
+                    <div class="metaphor-box">
+                        <h4>🎭 Metafora: Skills-first jak casting talentów</h4>
+                        <p>Wyobraź sobie casting do programu talentów. Nie pytają 'Gdzie się uczyłeś śpiewać?', tylko <strong>'Zaśpiewaj coś!'</strong> - sprawdzają umiejętność, nie certyfikat.<br><br><strong>Skills-first działa tak samo:</strong> zamiast pytać o dyplom, firma daje zadanie testowe. Jeśli potrafisz to zrobić - dostajesz pracę, niezależnie od tego, gdzie się uczyłeś!</p>
+                    </div>
+                    
+                    <div class="five-yo-box">
+                        <h4>👶 Jak dla 5-latka</h4>
+                        <p>Wyobraź sobie, że chcesz kogoś, kto umie rysować. 🎨<br><br><strong>Stary sposób:</strong> 'Musisz mieć dyplom ze szkoły plastycznej!' 🎓<br><br><strong>Nowy sposób (skills-first):</strong> 'Narysuj mi konika!' 🐴<br><br>Jeśli ktoś potrafi narysować konika - to wystarczy! Nie ważne, czy uczył się w szkole, czy sam w domu. <strong>To właśnie jest skills-first!</strong></p>
+                    </div>
+                    
+                    <div class="feynman-box">
+                        <h4>🧠 Technika Feynmana - Krok po kroku</h4>
+                        <ol style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li><strong>Krok 1: Problem tradycyjnej rekrutacji</strong> - Wymaganie formalnego wykształcenia (dyplomu) ogranicza pulę talentów. Wiele osób ma umiejętności, ale nie ma certyfikatów.</li>
+                            <li><strong>Krok 2: Rozwiązanie</strong> - Zamiast pytać o wykształcenie, pytamy o konkretne umiejętności (np. Python, data visualization). Sprawdzamy, co kandydat potrafi, nie gdzie się uczył.</li>
+                            <li><strong>Krok 3: Statystyki</strong> - LinkedIn: zwiększa pulę talentów 10x (USA), 6x (UE). +24% kobiet w męskich zawodach. +9% więcej kandydatów bez licencjatu niż z licencjatem.</li>
+                            <li><strong>Krok 4: Trendy</strong> - 73% rekruterów wskazuje jako priorytet w 2024. 36% wzrost ofert bez wymagań formalnego wykształcenia (2019-2022). Największy wzrost w Gen Z.</li>
+                            <li><strong>Krok 5: Dopasowanie</strong> - Skills-first to dopasowanie do mikro-umiejętności (P-S*) zamiast P-O Fit. Dla gig economy i projektowej pracy to bardziej istotne niż fit do organizacji.</li>
+                            <li><strong>Krok 6: Stabilność</strong> - Kandydaci ze skills-first są bardziej stabilni (wyższa retencja) niż kandydaci z dyplomami uzyskiwanymi tradycyjnie.</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="key-points">
+                        <h4>🎯 Kluczowe punkty do zapamiętania</h4>
+                        <ul style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li>Zwiększa pulę talentów 10x (USA), 6x (UE)</li>
+                            <li>+24% kobiet w męskich zawodach</li>
+                            <li>+9% więcej kandydatów bez licencjatu niż z licencjatem</li>
+                            <li>73% rekruterów wskazuje jako priorytet w 2024</li>
+                            <li>36% wzrost ofert bez wymagań formalnego wykształcenia (2019-2022)</li>
+                            <li>Największy wzrost w Gen Z, mniejszy w X i Y (10-15%)</li>
+                            <li>Dopasowanie do mikro-umiejętności (P-S*) zamiast P-O</li>
+                            <li>Wyższa retencja niż kandydaci z tradycyjnymi dyplomami</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="explanation-card">
+                <div class="card-header">
+                    <div class="card-number" style="background: rgba(6, 182, 212, 0.2); color: var(--accent-cyan);">05</div>
+                    <h3 class="card-title">Realistyczny Obraz Pracy (ROP)</h3>
+                    <span class="technique-badge badge-feynman">Technika Feynmana</span>
+                </div>
+                
+                <div class="explanation-content">
+                    <p class="definition-text"><strong>ROP (Realistic Job Preview) to uczciwe przedstawienie kandydatowi, jak naprawdę wygląda praca - zarówno pozytywów, jak i wyzwań.</strong></p>
+                    
+                    <div class="metaphor-box">
+                        <h4>🎭 Metafora: ROP jak trailer filmu</h4>
+                        <p>Wyobraź sobie, że idziesz do kina. <strong>Zły trailer</strong> pokazuje tylko eksplozje i akcję, a film okazuje się nudnym dramatem - jesteś rozczarowany. <strong>Dobry trailer</strong> pokazuje prawdziwy klimat filmu - wiesz, czego się spodziewać.<br><br>ROP to taki <em>uczciwy trailer pracy</em> - pokazuje rzeczywistość, nie tylko 'reklamówkę'. Kandydat wie, na co się pisze, więc jest mniej rozczarowany i bardziej stabilny.</p>
+                    </div>
+                    
+                    <div class="five-yo-box">
+                        <h4>👶 Jak dla 5-latka</h4>
+                        <p>Wyobraź sobie, że mama mówi: 'Idziemy do parku, będą super zjeżdżalnie!'. Przychodzisz, a tam tylko piaskownica. Jesteś smutny, prawda? 😢<br><br>Ale gdyby mama powiedziała: 'Idziemy do parku, jest piaskownica i trochę huśtawek' - to byś wiedział, czego się spodziewać, i byłoby fajnie! 😊<br><br><strong>ROP to mówienie prawdy o pracy</strong>, żeby nowy pracownik nie był rozczarowany.</p>
+                    </div>
+                    
+                    <div class="feynman-box">
+                        <h4>🧠 Technika Feynmana - Krok po kroku</h4>
+                        <ol style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li><strong>Krok 1: Definicja</strong> - ROP to informacje pozwalające kandydatowi na adekwatną ocenę swojej zdolności do realizowania konkretnej pracy w danej organizacji. Uwzględnia sposób zorganizowania, zwyczaje i wymagania.</li>
+                            <li><strong>Krok 2: Sposoby budowania</strong> - Ulotki i broszury, filmy pokazujące pracę, wizyty w zakładzie, symulacje pracy, bezpośrednie rozmowy z wykonawcami pracy.</li>
+                            <li><strong>Krok 3: Konsekwencje</strong> - Kandydaci z ROP są stabilniejsi (mniejsza rotacja). Mają bardziej realistyczne oczekiwania, lepsze dopasowanie do wymagań.</li>
+                            <li><strong>Krok 4: Uwaga!</strong> - Zbyt negatywny obraz pracy jest przeszacowywany przez kandydatów. Dostarczanie informacji mieszanej (+ i -) zmniejsza pulę właściwych kandydatów o 10%. Stąd postuluje się reaktywne informowanie.</li>
+                            <li><strong>Krok 5: Naturalne źródła ROP</strong> - Polecenia pracownicze naturalnie dają wysoki ROP, bo polecający przekazuje realistyczny obraz pracy. Kandydaci rekomendowani przez pracowników są lepszymi kandydatami niż z ogłoszeń.</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="key-points">
+                        <h4>🎯 Kluczowe punkty do zapamiętania</h4>
+                        <ul style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li>Kandydaci z ROP są stabilniejsi (mniejsza rotacja)</li>
+                            <li>Sposoby: ulotki, filmy, wizyty, symulacje, rozmowy</li>
+                            <li>Uwaga: zbyt negatywny obraz odpycha dobrych kandydatów (ok. 10%)</li>
+                            <li>Polecenia pracownicze naturalnie dają wysoki ROP</li>
+                            <li>Kandydaci rekomendowani są lepszymi kandydatami niż z ogłoszeń</li>
+                            <li>ROP pozwala na ocenę dopasowania do pracy i kultury organizacji</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="explanation-card">
+                <div class="card-header">
+                    <div class="card-number" style="background: rgba(6, 182, 212, 0.2); color: var(--accent-cyan);">06</div>
+                    <h3 class="card-title">Dobór vs Pozyskiwanie Pracowników</h3>
+                    <span class="technique-badge badge-metaphor">Metafora</span>
+                </div>
+                
+                <div class="explanation-content">
+                    <p class="definition-text"><strong>Dobór i pozyskiwanie to dwa różne podejścia do rekrutacji, różniące się rozkładem siły między pracodawcą a kandydatem.</strong></p>
+                    
+                    <div class="metaphor-box">
+                        <h4>🎭 Metafora: Dobór vs Pozyskiwanie jak restauracja</h4>
+                        <p><strong>Dobór:</strong> Restauracja ma długą kolejkę przed drzwiami. Kelner wychodzi i wybiera najlepszych gości z kolejki. Siła jest po stronie restauracji - może być wybredna.<br><br><strong>Pozyskiwanie:</strong> Restauracja jest pusta, więc kelner wychodzi na ulicę i zachęca przechodniów: 'Mamy pyszne jedzenie, darmowy deser, super atmosferę!' Siła jest po stronie klienta - restauracja musi się starać.</p>
+                    </div>
+                    
+                    <div class="five-yo-box">
+                        <h4>👶 Jak dla 5-latka</h4>
+                        <p>Wyobraź sobie, że chcesz kogoś do zabawy! 🎮<br><br><strong>Dobór:</strong> Masz 10 kolegów, którzy chcą się z Tobą bawić. Wybierasz najlepszego! Ty jesteś silniejszy - masz wybór.<br><br><strong>Pozyskiwanie:</strong> Nikt nie chce się z Tobą bawić. Musisz zachęcić kolegów: 'Będzie super zabawa, dam Ci moje najlepsze zabawki!' Ty musisz się starać - koledzy są silniejsi.</p>
+                    </div>
+                    
+                    <div class="feynman-box">
+                        <h4>🧠 Technika Feynmana - Krok po kroku</h4>
+                        <ol style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li><strong>Krok 1: Definicja Doboru</strong> - Siła jest po stronie firmy. Stoi kolejka potencjalnych chętnych za bramą i firma z nich wybiera tego, którego uważa za właściwego. Można traktować kandydatów 'z buta' - istotni są tylko ci, którzy wejdą do środka.</li>
+                            <li><strong>Krok 2: Definicja Pozyskiwania</strong> - Siła jest po stronie pracownika. Firma robi wszystko, żeby kandydat chciał aplikować i zostać. Daje komputery, mówi jakąś firma jest fajowska - to są działania marketingowe.</li>
+                            <li><strong>Krok 3: Różnica w działaniu</strong> - Mimo że mają te same etapy (5 etapów doboru), inne jest rozkład siły i w związku z tym inne działania każdej ze stron.</li>
+                            <li><strong>Krok 4: Kiedy który model?</strong> - Łatwo psychologom o pracę = dobór (dużo kandydatów). Trudno psychologom o pracę = pozyskiwanie (mało kandydatów). Zależy od branży i rynku.</li>
+                            <li><strong>Krok 5: W praktyce</strong> - Każda firma w normalnej sytuacji jest jednocześnie w sytuacji pozyskiwania i doboru. Na pewne stanowiska mamy więcej chętnych niż potrzeba (dobór), na innych mamy mało (pozyskiwanie).</li>
+                            <li><strong>Krok 6: Trendy</strong> - W Polsce bezrobocie jest niskie, społeczeństwo się starzeje, podaż siły roboczej będzie spadać. W związku z tym perspektywy firm muszą się szykować do pozyskiwania, nie doboru.</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="key-points">
+                        <h4>🎯 Kluczowe punkty do zapamiętania</h4>
+                        <ul style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li>Dobór: siła po stronie firmy, kolejka kandydatów</li>
+                            <li>Pozyskiwanie: siła po stronie pracownika, firma się stara</li>
+                            <li>Te same 5 etapów, ale inny rozkład siły</li>
+                            <li>Zależy od branży i rynku pracy</li>
+                            <li>Każda firma jest jednocześnie w obu sytuacjach</li>
+                            <li>Trend: przejście z doboru na pozyskiwanie (starzejące się społeczeństwo)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="explanation-card">
+                <div class="card-header">
+                    <div class="card-number" style="background: rgba(6, 182, 212, 0.2); color: var(--accent-cyan);">07</div>
+                    <h3 class="card-title">Boomerang Employment</h3>
+                    <span class="technique-badge badge-5yo">Jak dla 5-latka</span>
+                </div>
+                
+                <div class="explanation-content">
+                    <p class="definition-text"><strong>Boomerang employment to ponowne zatrudnienie byłych pracowników, którzy wcześniej odeszli z organizacji.</strong></p>
+                    
+                    <div class="metaphor-box">
+                        <h4>🎭 Metafora: Boomerang jak powrót do domu</h4>
+                        <p>Wyobraź sobie, że opuszczasz dom rodzinny, żeby zobaczyć świat. Po jakimś czasie wracasz - znasz już dom, rodzinę, zwyczaje. Nie musisz się uczyć od nowa!<br><br><strong>Boomerang employment działa tak samo:</strong> pracownik odchodzi, zdobywa doświadczenie gdzie indziej, a potem wraca - już zna firmę, kulturę, ludzi. To jak powrót do domu!</p>
+                    </div>
+                    
+                    <div class="five-yo-box">
+                        <h4>👶 Jak dla 5-latka</h4>
+                        <p>Wyobraź sobie, że Twój kolega poszedł do innego przedszkola, a potem wrócił! 🎒<br><br>Już zna wszystkie zabawki, wie gdzie jest łazienka, zna dzieci. Nie musi się uczyć od nowa! <strong>To właśnie jest boomerang employment!</strong></p>
+                    </div>
+                    
+                    <div class="feynman-box">
+                        <h4>🧠 Technika Feynmana - Krok po kroku</h4>
+                        <ol style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li><strong>Krok 1: Definicja</strong> - Boomerang employment to ponowne zatrudnienie byłych pracowników, którzy wcześniej odeszli z organizacji (dobrowolnie lub nie).</li>
+                            <li><strong>Krok 2: Korzyści dla firmy</strong> - Znają już firmę, kulturę, ludzi, procedury. Szybsze wdrożenie, niższe koszty rekrutacji. Mają nowe doświadczenia z innych firm.</li>
+                            <li><strong>Krok 3: Korzyści dla pracownika</strong> - Znają już środowisko, nie muszą się uczyć od nowa. Często wracają na lepsze stanowisko lub z lepszymi warunkami.</li>
+                            <li><strong>Krok 4: Ryzyko</strong> - Mogą wrócić z negatywnymi nawykami z innych firm. Mogą mieć oczekiwania oparte na starych doświadczeniach. Mogą szybko znowu odejść.</li>
+                            <li><strong>Krok 5: Kiedy to działa?</strong> - Gdy pracownik odszedł w dobrych relacjach, zdobył wartościowe doświadczenie gdzie indziej, firma się zmieniła na lepsze, lub pracownik się zmienił.</li>
+                            <li><strong>Krok 6: Statystyki</strong> - Wzrasta popularność w erze gig economy. LinkedIn: 4.5% zatrudnień to boomerang employees. Wyższa retencja niż nowych pracowników.</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="key-points">
+                        <h4>🎯 Kluczowe punkty do zapamiętania</h4>
+                        <ul style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li>Ponowne zatrudnienie byłych pracowników</li>
+                            <li>Korzyści: znają firmę, kulturę, ludzi</li>
+                            <li>Szybsze wdrożenie, niższe koszty rekrutacji</li>
+                            <li>Ryzyko: negatywne nawyki, oczekiwania</li>
+                            <li>4.5% zatrudnień to boomerang employees (LinkedIn)</li>
+                            <li>Wyższa retencja niż nowych pracowników</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            </div>
+        </section>
+
+        <!-- ============================================ -->
+        <!-- SZCZEGÓŁOWE WYJAŚNIENIA KAŻDEGO KONCEPTU -->
+        <!-- ============================================ -->
+        <section class="detailed-explanations-section">
+            <div class="mind-map-section">
+                <h2 class="section-title">
+                    <span class="section-icon">📚</span>
+                    Szczegółowe Wyjaśnienia Każdego Konceptu
+                </h2>
+                <p style="text-align: center; color: var(--text-secondary); margin-bottom: 2rem;">
+                    Każdy koncept wyjaśniony krok po kroku używając technik: Metafor, Jak dla 5-latka, Technika Feynmana
+                </p>
+
+            <div class="explanation-card">
+                <div class="card-header">
+                    <div class="card-number" style="background: rgba(6, 182, 212, 0.2); color: var(--accent-cyan);">01</div>
+                    <h3 class="card-title">5 Etapów Doboru Pracowników</h3>
+                    <span class="technique-badge badge-5yo">Jak dla 5-latka</span>
+                </div>
+                
+                <div class="explanation-content">
+                    <p class="definition-text"><strong>Proces doboru pracowników składa się z 5 etapów, które prowadzą od zidentyfikowania potrzeby do pełnej adaptacji nowego pracownika.</strong></p>
+                    
+                    <div class="metaphor-box">
+                        <h4>🎭 Metafora: Dobór jak budowanie drużyny</h4>
+                        <p>Wyobraź sobie, że jesteś trenerem i chcesz zbudować drużynę piłkarską. <strong>Etap 1:</strong> Określasz, jakich graczy potrzebujesz (bramkarz, obrońcy, napastnicy). <strong>Etap 2:</strong> Szukasz i zachęcasz graczy do dołączenia (rekrutacja). <strong>Etap 3:</strong> Sprawdzasz, kto najlepiej gra (selekcja). <strong>Etap 4:</strong> Podpisujesz kontrakty (zatrudnienie). <strong>Etap 5:</strong> Trenujesz ich, żeby grali razem (adaptacja). Dopiero po etapie 5 wiesz, czy drużyna działa!</p>
+                    </div>
+                    
+                    <div class="five-yo-box">
+                        <h4>👶 Jak dla 5-latka</h4>
+                        <p>Wyobraź sobie, że szukasz przyjaciela do zabawy! 🎮<br><br><strong>1. Określenie wymogów:</strong> Myślisz, jakiego przyjaciela chcesz (lubi te same zabawy co Ty!)<br><br><strong>2. Rekrutacja:</strong> Szukasz w przedszkolu i mówisz: 'Kto chce się ze mną bawić?'<br><br><strong>3. Selekcja:</strong> Sprawdzasz, kto najlepiej się z Tobą bawi<br><br><strong>4. Zatrudnienie:</strong> Mówisz: 'Będziesz moim przyjacielem!'<br><br><strong>5. Adaptacja:</strong> Uczycie się razem grać i bawić - dopiero wtedy wiesz, czy to dobry przyjaciel!</p>
+                    </div>
+                    
+                    <div class="feynman-box">
+                        <h4>🧠 Technika Feynmana - Krok po kroku</h4>
+                        <ol style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li><strong>Krok 1:</strong> Określenie wymogów = odpowiedź na pytanie 'Kogo potrzebujemy?' Na podstawie analizy pracy i potrzeb organizacji.</li>
+                            <li><strong>Krok 2:</strong> Rekrutacja = przyciągnięcie kandydatów. To nie tylko ogłoszenie, ale cały proces marketingowy zachęcający właściwych ludzi do aplikowania.</li>
+                            <li><strong>Krok 3:</strong> Selekcja = wybór najlepszego kandydata. Używamy narzędzi (testy, wywiady) do oceny, kto najlepiej spełnia wymagania.</li>
+                            <li><strong>Krok 4:</strong> Zatrudnienie = formalne podpisanie umowy. Ale to nie koniec!</li>
+                            <li><strong>Krok 5:</strong> Adaptacja = wdrożenie do pracy. Dopiero gdy pracownik jest sprawny i funkcjonuje, proces się udał. <strong>50% procesów kończy się niepowodzeniem w pierwszym półroczu!</strong></li>
+                        </ol>
+                    </div>
+                    
+                    <div class="key-points">
+                        <h4>🎯 Kluczowe punkty do zapamiętania</h4>
+                        <ul style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li>Adaptacja jest częścią procesu doboru (polska tradycja vs anglosaska)</li>
+                            <li>50% procesów kończy się niepowodzeniem w pierwszym półroczu</li>
+                            <li>Osoby odrzucone powinny być zadowolone (candidate experience)</li>
+                            <li>Cały proces ma znaczenie marketingowe - kandydaci = klienci!</li>
+                            <li>Dobór vs Pozyskiwanie: różny rozkład siły (kto jest silniejszy?)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="explanation-card">
+                <div class="card-header">
+                    <div class="card-number" style="background: rgba(6, 182, 212, 0.2); color: var(--accent-cyan);">02</div>
+                    <h3 class="card-title">Model Kompetencyjny - Kompletne Wyjaśnienie</h3>
+                    <span class="technique-badge badge-feynman">Technika Feynmana</span>
+                </div>
+                
+                <div class="explanation-content">
+                    <p class="definition-text"><strong>Model kompetencyjny to sposób zarządzania zasobami ludzkimi oparty na kompetencjach - mierzalnych atrybutach jednostki w związku przyczynowym z efektami pracy.</strong></p>
+                    
+                    <div class="metaphor-box">
+                        <h4>🎭 Metafora: Kompetencje jak przepis na ciasto</h4>
+                        <p>Wyobraź sobie, że robisz ciasto. <strong>Wiedza</strong> to znajomość przepisu (co, ile, kiedy). <strong>Umiejętności</strong> to zdolność wymieszania składników i obsługi piekarnika. <strong>Postawa</strong> to cierpliwość i dbałość o szczegóły.<br><br><strong>BARS (kotwice behawioralne)</strong> to jak zdjęcia pokazujące, jak wygląda 'dobrze wymieszane ciasto' na każdym poziomie - od 'trochę wymieszane' (poziom 1) do 'idealnie wymieszane' (poziom 5).<br><br><strong>4 elementy definicji:</strong> Kategoria (desery), Nazwa (ciasto czekoladowe), Definicja (co to jest), Zachowania (jak je zrobić na poziomie 1, 2, 3...).</p>
+                    </div>
+                    
+                    <div class="five-yo-box">
+                        <h4>👶 Jak dla 5-latka</h4>
+                        <p>Wiesz, jak budować z klocków? Musisz:<br>📖 <strong>Wiedzieć</strong>, jak klocki do siebie pasują (wiedza)<br>✋ <strong>Umieć</strong> je złożyć paluszkami (umiejętności)<br>❤️ <strong>Chcieć</strong> skończyć budowanie (postawa)<br><br>To wszystko razem sprawia, że jesteś dobry w budowaniu - i to właśnie są kompetencje! 🧱<br><br><strong>Poziomy:</strong> Poziom 1 = nie umiem, Poziom 2 = trochę umiem, Poziom 3 = dobrze umiem, Poziom 4 = bardzo dobrze umiem, Poziom 5 = najlepiej umiem!</p>
+                    </div>
+                    
+                    <div class="feynman-box">
+                        <h4>🧠 Technika Feynmana - Krok po kroku</h4>
+                        <ol style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li><strong>Krok 1: Definicja kompetencji</strong> - Boyatzis (1982): 'potencjał → zachowanie → wyniki'. Kompetencja to atrybut jednostki prowadzący do zachowań, które przynoszą pożądane wyniki.</li>
+                            <li><strong>Krok 2: Model KSA</strong> - Kompetencja = Wiedza (Knowledge) + Umiejętności (Skills) + Postawy (Attitudes). To trzy filary każdej kompetencji.</li>
+                            <li><strong>Krok 3: BARS (Behavioral Anchored Rating Scales)</strong> - Skale z kotwicami behawioralnymi. Każdy poziom ma 3-4 konkretne przykłady zachowań (kotwice), które pokazują, jak wygląda dany poziom.</li>
+                            <li><strong>Krok 4: 4 elementy definicji</strong> - 1) Kategoria (grupa kompetencji), 2) Nazwa (konkretna kompetencja), 3) Definicja (zdanie wyjaśniające), 4) Zachowania (kotwice behawioralne dla każdego poziomu).</li>
+                            <li><strong>Krok 5: Poziomy 1-5</strong> - Poziom 1: Brak opanowania, Poziom 2: Podstawowy (wymaga wsparcia), Poziom 3: Dobry (samodzielny), Poziom 4: Bardzo dobry (może uczyć innych), Poziom 5: Doskonały (twórcze wykorzystanie).</li>
+                            <li><strong>Krok 6: Kompetencje korporacyjne</strong> - Hamel & Prahalad (1990): kluczowe umiejętności organizacji dające przewagę konkurencyjną. To nie tylko indywidualne kompetencje, ale organizacyjne!</li>
+                            <li><strong>Krok 7: Kwalifikacje ≠ Kompetencje</strong> - Kwalifikacje to certyfikaty z przeszłości (łatwe do sprawdzenia, ale zawodne). Kompetencje to zdolność do przyszłych zachowań (mierzalne przez zachowania, w związku przyczynowym).</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="key-points">
+                        <h4>🎯 Kluczowe punkty do zapamiętania</h4>
+                        <ul style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li>Kompetencje = potencjał → zachowanie → wyniki (Boyatzis 1982)</li>
+                            <li>KSA: Wiedza + Umiejętności + Postawy</li>
+                            <li>BARS: 3-4 kotwice behawioralne na poziom</li>
+                            <li>4 elementy: Kategoria, Nazwa, Definicja, Zachowania</li>
+                            <li>Poziomy 1-5: Brak → Podstawowy → Dobry → Bardzo dobry → Doskonały</li>
+                            <li>Kompetencje korporacyjne: kluczowe umiejętności organizacji</li>
+                            <li>Kwalifikacje ≠ Kompetencje: certyfikaty z przeszłości vs zdolność do przyszłych zachowań</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="explanation-card">
+                <div class="card-header">
+                    <div class="card-number" style="background: rgba(6, 182, 212, 0.2); color: var(--accent-cyan);">03</div>
+                    <h3 class="card-title">Teoria Dopasowania (P-E Fit)</h3>
+                    <span class="technique-badge badge-metaphor">Metafora</span>
+                </div>
+                
+                <div class="explanation-content">
+                    <p class="definition-text"><strong>Teoria dopasowania Person-Environment Fit mówi, że ludzie pracują lepiej, gdy są dopasowani do swojego środowiska pracy - stanowiska, zespołu, organizacji.</strong></p>
+                    
+                    <div class="metaphor-box">
+                        <h4>🎭 Metafora: Fit jak puzzle</h4>
+                        <p>Wyobraź sobie puzzle. Każdy element ma unikalny kształt i pasuje tylko w jedno miejsce. <strong>Nie ma 'złych' elementów - są tylko źle dopasowane!</strong><br><br>Pracownik jest jak puzzel: może być świetny, ale w złym miejscu nie zadziała. Rekrutacja to szukanie puzzla, który idealnie wpasuje się w obraz organizacji.<br><br><strong>Supplementary fit:</strong> Puzzel jest podobny do innych (podobieństwo wartości).<br><br><strong>Complementary fit:</strong> Puzzel uzupełnia brakujący kawałek (dostarcza brakujących kompetencji).</p>
+                    </div>
+                    
+                    <div class="five-yo-box">
+                        <h4>👶 Jak dla 5-latka</h4>
+                        <p>Wiesz, jak niektóre buty są za duże, a inne za małe? Trzeba znaleźć takie, które są 'w sam raz'! 👟<br><br><strong>Tak samo z pracą!</strong> Jeden człowiek lubi pracować sam, drugi z innymi. Jeden lubi siedzieć, drugi biegać. Trzeba znaleźć pracę 'w sam raz' dla każdego!<br><br><strong>P-J Fit:</strong> Buty pasują do Twoich stóp (zadania pasują do umiejętności)<br><br><strong>P-O Fit:</strong> Buty są w Twoim ulubionym kolorze (wartości firmy pasują do Twoich wartości)<br><br><strong>P-G Fit:</strong> Buty pasują do reszty ubrania (zespół pasuje do Ciebie)</p>
+                    </div>
+                    
+                    <div class="feynman-box">
+                        <h4>🧠 Technika Feynmana - Krok po kroku</h4>
+                        <ol style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li><strong>Krok 1: Podstawy teoretyczne</strong> - Teoria sił Lewina: jednostka dopasowuje się do środowiska uruchamiając swoje zasoby. Lepsze wyniki = lepsze dopasowanie zasobów do środowiska.</li>
+                            <li><strong>Krok 2: Rodzaje środowisk</strong> - Pracownik działa w: Zawodzie (P-V Fit - Holland), Stanowisku (P-J Fit), Organizacji (P-O Fit), Zespole (P-G Fit), z Przełożonym (P-S Fit).</li>
+                            <li><strong>Krok 3: Model ASA</strong> - Schneider (1987): Attraction (podobni widzą organizację jako atrakcyjną) → Selection (organizacja dobiera podobnych) → Attrition (niepodobni odchodzą). Rezultat: homogeniczność organizacji.</li>
+                            <li><strong>Krok 4: 3 hipotezy ASA</strong> - 1) Homogeniczność: organizacje są względnie jednorodne, 2) Zróżnicowanie: organizacje różnią się między sobą, 3) Starzenie: ASA prowadzi do mniejszej innowacyjności.</li>
+                            <li><strong>Krok 5: Supplementary vs Complementary</strong> - Supplementary: podobieństwo wartości i celów (jak puzzle tego samego koloru). Complementary: uzupełnianie braków (jak brakujący kawałek puzzla).</li>
+                            <li><strong>Krok 6: Trudności w mierzeniu</strong> - Brak narzędzi, skrzywienia ocen, ryzyko 'klonowania' pracowników. Misfit może być motywem rozwoju, fit może prowadzić do stagnacji.</li>
+                            <li><strong>Krok 7: Skills-first</strong> - Współczesna krytyka: dopasowanie do mikro-umiejętności (P-S*) zamiast P-O. Dla gig economy i projektowej pracy fit do organizacji jest mniej istotny.</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="key-points">
+                        <h4>🎯 Kluczowe punkty do zapamiętania</h4>
+                        <ul style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li>P-V Fit: dopasowanie do zawodu (Holland)</li>
+                            <li>P-J Fit: dopasowanie do stanowiska (zadania)</li>
+                            <li>P-O Fit: dopasowanie do organizacji (kultura, wartości)</li>
+                            <li>P-G Fit: dopasowanie do zespołu</li>
+                            <li>P-S Fit: dopasowanie do przełożonego</li>
+                            <li>Supplementary fit: podobieństwo wartości</li>
+                            <li>Complementary fit: uzupełnianie braków</li>
+                            <li>Model ASA: Attraction → Selection → Attrition</li>
+                            <li>Skills-first: dopasowanie do mikro-umiejętności (P-S*)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="explanation-card">
+                <div class="card-header">
+                    <div class="card-number" style="background: rgba(6, 182, 212, 0.2); color: var(--accent-cyan);">04</div>
+                    <h3 class="card-title">Skills-First Recruitment</h3>
+                    <span class="technique-badge badge-5yo">Jak dla 5-latka</span>
+                </div>
+                
+                <div class="explanation-content">
+                    <p class="definition-text"><strong>Skills-first to rekrutacja oparta na umiejętnościach, a nie formalnym wykształceniu. Zamiast wymagać dyplomu, firma szuka konkretnych kompetencji.</strong></p>
+                    
+                    <div class="metaphor-box">
+                        <h4>🎭 Metafora: Skills-first jak casting talentów</h4>
+                        <p>Wyobraź sobie casting do programu talentów. Nie pytają 'Gdzie się uczyłeś śpiewać?', tylko <strong>'Zaśpiewaj coś!'</strong> - sprawdzają umiejętność, nie certyfikat.<br><br><strong>Skills-first działa tak samo:</strong> zamiast pytać o dyplom, firma daje zadanie testowe. Jeśli potrafisz to zrobić - dostajesz pracę, niezależnie od tego, gdzie się uczyłeś!</p>
+                    </div>
+                    
+                    <div class="five-yo-box">
+                        <h4>👶 Jak dla 5-latka</h4>
+                        <p>Wyobraź sobie, że chcesz kogoś, kto umie rysować. 🎨<br><br><strong>Stary sposób:</strong> 'Musisz mieć dyplom ze szkoły plastycznej!' 🎓<br><br><strong>Nowy sposób (skills-first):</strong> 'Narysuj mi konika!' 🐴<br><br>Jeśli ktoś potrafi narysować konika - to wystarczy! Nie ważne, czy uczył się w szkole, czy sam w domu. <strong>To właśnie jest skills-first!</strong></p>
+                    </div>
+                    
+                    <div class="feynman-box">
+                        <h4>🧠 Technika Feynmana - Krok po kroku</h4>
+                        <ol style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li><strong>Krok 1: Problem tradycyjnej rekrutacji</strong> - Wymaganie formalnego wykształcenia (dyplomu) ogranicza pulę talentów. Wiele osób ma umiejętności, ale nie ma certyfikatów.</li>
+                            <li><strong>Krok 2: Rozwiązanie</strong> - Zamiast pytać o wykształcenie, pytamy o konkretne umiejętności (np. Python, data visualization). Sprawdzamy, co kandydat potrafi, nie gdzie się uczył.</li>
+                            <li><strong>Krok 3: Statystyki</strong> - LinkedIn: zwiększa pulę talentów 10x (USA), 6x (UE). +24% kobiet w męskich zawodach. +9% więcej kandydatów bez licencjatu niż z licencjatem.</li>
+                            <li><strong>Krok 4: Trendy</strong> - 73% rekruterów wskazuje jako priorytet w 2024. 36% wzrost ofert bez wymagań formalnego wykształcenia (2019-2022). Największy wzrost w Gen Z.</li>
+                            <li><strong>Krok 5: Dopasowanie</strong> - Skills-first to dopasowanie do mikro-umiejętności (P-S*) zamiast P-O Fit. Dla gig economy i projektowej pracy to bardziej istotne niż fit do organizacji.</li>
+                            <li><strong>Krok 6: Stabilność</strong> - Kandydaci ze skills-first są bardziej stabilni (wyższa retencja) niż kandydaci z dyplomami uzyskiwanymi tradycyjnie.</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="key-points">
+                        <h4>🎯 Kluczowe punkty do zapamiętania</h4>
+                        <ul style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li>Zwiększa pulę talentów 10x (USA), 6x (UE)</li>
+                            <li>+24% kobiet w męskich zawodach</li>
+                            <li>+9% więcej kandydatów bez licencjatu niż z licencjatem</li>
+                            <li>73% rekruterów wskazuje jako priorytet w 2024</li>
+                            <li>36% wzrost ofert bez wymagań formalnego wykształcenia (2019-2022)</li>
+                            <li>Największy wzrost w Gen Z, mniejszy w X i Y (10-15%)</li>
+                            <li>Dopasowanie do mikro-umiejętności (P-S*) zamiast P-O</li>
+                            <li>Wyższa retencja niż kandydaci z tradycyjnymi dyplomami</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="explanation-card">
+                <div class="card-header">
+                    <div class="card-number" style="background: rgba(6, 182, 212, 0.2); color: var(--accent-cyan);">05</div>
+                    <h3 class="card-title">Realistyczny Obraz Pracy (ROP)</h3>
+                    <span class="technique-badge badge-feynman">Technika Feynmana</span>
+                </div>
+                
+                <div class="explanation-content">
+                    <p class="definition-text"><strong>ROP (Realistic Job Preview) to uczciwe przedstawienie kandydatowi, jak naprawdę wygląda praca - zarówno pozytywów, jak i wyzwań.</strong></p>
+                    
+                    <div class="metaphor-box">
+                        <h4>🎭 Metafora: ROP jak trailer filmu</h4>
+                        <p>Wyobraź sobie, że idziesz do kina. <strong>Zły trailer</strong> pokazuje tylko eksplozje i akcję, a film okazuje się nudnym dramatem - jesteś rozczarowany. <strong>Dobry trailer</strong> pokazuje prawdziwy klimat filmu - wiesz, czego się spodziewać.<br><br>ROP to taki <em>uczciwy trailer pracy</em> - pokazuje rzeczywistość, nie tylko 'reklamówkę'. Kandydat wie, na co się pisze, więc jest mniej rozczarowany i bardziej stabilny.</p>
+                    </div>
+                    
+                    <div class="five-yo-box">
+                        <h4>👶 Jak dla 5-latka</h4>
+                        <p>Wyobraź sobie, że mama mówi: 'Idziemy do parku, będą super zjeżdżalnie!'. Przychodzisz, a tam tylko piaskownica. Jesteś smutny, prawda? 😢<br><br>Ale gdyby mama powiedziała: 'Idziemy do parku, jest piaskownica i trochę huśtawek' - to byś wiedział, czego się spodziewać, i byłoby fajnie! 😊<br><br><strong>ROP to mówienie prawdy o pracy</strong>, żeby nowy pracownik nie był rozczarowany.</p>
+                    </div>
+                    
+                    <div class="feynman-box">
+                        <h4>🧠 Technika Feynmana - Krok po kroku</h4>
+                        <ol style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li><strong>Krok 1: Definicja</strong> - ROP to informacje pozwalające kandydatowi na adekwatną ocenę swojej zdolności do realizowania konkretnej pracy w danej organizacji. Uwzględnia sposób zorganizowania, zwyczaje i wymagania.</li>
+                            <li><strong>Krok 2: Sposoby budowania</strong> - Ulotki i broszury, filmy pokazujące pracę, wizyty w zakładzie, symulacje pracy, bezpośrednie rozmowy z wykonawcami pracy.</li>
+                            <li><strong>Krok 3: Konsekwencje</strong> - Kandydaci z ROP są stabilniejsi (mniejsza rotacja). Mają bardziej realistyczne oczekiwania, lepsze dopasowanie do wymagań.</li>
+                            <li><strong>Krok 4: Uwaga!</strong> - Zbyt negatywny obraz pracy jest przeszacowywany przez kandydatów. Dostarczanie informacji mieszanej (+ i -) zmniejsza pulę właściwych kandydatów o 10%. Stąd postuluje się reaktywne informowanie.</li>
+                            <li><strong>Krok 5: Naturalne źródła ROP</strong> - Polecenia pracownicze naturalnie dają wysoki ROP, bo polecający przekazuje realistyczny obraz pracy. Kandydaci rekomendowani przez pracowników są lepszymi kandydatami niż z ogłoszeń.</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="key-points">
+                        <h4>🎯 Kluczowe punkty do zapamiętania</h4>
+                        <ul style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li>Kandydaci z ROP są stabilniejsi (mniejsza rotacja)</li>
+                            <li>Sposoby: ulotki, filmy, wizyty, symulacje, rozmowy</li>
+                            <li>Uwaga: zbyt negatywny obraz odpycha dobrych kandydatów (ok. 10%)</li>
+                            <li>Polecenia pracownicze naturalnie dają wysoki ROP</li>
+                            <li>Kandydaci rekomendowani są lepszymi kandydatami niż z ogłoszeń</li>
+                            <li>ROP pozwala na ocenę dopasowania do pracy i kultury organizacji</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="explanation-card">
+                <div class="card-header">
+                    <div class="card-number" style="background: rgba(6, 182, 212, 0.2); color: var(--accent-cyan);">06</div>
+                    <h3 class="card-title">Dobór vs Pozyskiwanie Pracowników</h3>
+                    <span class="technique-badge badge-metaphor">Metafora</span>
+                </div>
+                
+                <div class="explanation-content">
+                    <p class="definition-text"><strong>Dobór i pozyskiwanie to dwa różne podejścia do rekrutacji, różniące się rozkładem siły między pracodawcą a kandydatem.</strong></p>
+                    
+                    <div class="metaphor-box">
+                        <h4>🎭 Metafora: Dobór vs Pozyskiwanie jak restauracja</h4>
+                        <p><strong>Dobór:</strong> Restauracja ma długą kolejkę przed drzwiami. Kelner wychodzi i wybiera najlepszych gości z kolejki. Siła jest po stronie restauracji - może być wybredna.<br><br><strong>Pozyskiwanie:</strong> Restauracja jest pusta, więc kelner wychodzi na ulicę i zachęca przechodniów: 'Mamy pyszne jedzenie, darmowy deser, super atmosferę!' Siła jest po stronie klienta - restauracja musi się starać.</p>
+                    </div>
+                    
+                    <div class="five-yo-box">
+                        <h4>👶 Jak dla 5-latka</h4>
+                        <p>Wyobraź sobie, że chcesz kogoś do zabawy! 🎮<br><br><strong>Dobór:</strong> Masz 10 kolegów, którzy chcą się z Tobą bawić. Wybierasz najlepszego! Ty jesteś silniejszy - masz wybór.<br><br><strong>Pozyskiwanie:</strong> Nikt nie chce się z Tobą bawić. Musisz zachęcić kolegów: 'Będzie super zabawa, dam Ci moje najlepsze zabawki!' Ty musisz się starać - koledzy są silniejsi.</p>
+                    </div>
+                    
+                    <div class="feynman-box">
+                        <h4>🧠 Technika Feynmana - Krok po kroku</h4>
+                        <ol style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li><strong>Krok 1: Definicja Doboru</strong> - Siła jest po stronie firmy. Stoi kolejka potencjalnych chętnych za bramą i firma z nich wybiera tego, którego uważa za właściwego. Można traktować kandydatów 'z buta' - istotni są tylko ci, którzy wejdą do środka.</li>
+                            <li><strong>Krok 2: Definicja Pozyskiwania</strong> - Siła jest po stronie pracownika. Firma robi wszystko, żeby kandydat chciał aplikować i zostać. Daje komputery, mówi jakąś firma jest fajowska - to są działania marketingowe.</li>
+                            <li><strong>Krok 3: Różnica w działaniu</strong> - Mimo że mają te same etapy (5 etapów doboru), inne jest rozkład siły i w związku z tym inne działania każdej ze stron.</li>
+                            <li><strong>Krok 4: Kiedy który model?</strong> - Łatwo psychologom o pracę = dobór (dużo kandydatów). Trudno psychologom o pracę = pozyskiwanie (mało kandydatów). Zależy od branży i rynku.</li>
+                            <li><strong>Krok 5: W praktyce</strong> - Każda firma w normalnej sytuacji jest jednocześnie w sytuacji pozyskiwania i doboru. Na pewne stanowiska mamy więcej chętnych niż potrzeba (dobór), na innych mamy mało (pozyskiwanie).</li>
+                            <li><strong>Krok 6: Trendy</strong> - W Polsce bezrobocie jest niskie, społeczeństwo się starzeje, podaż siły roboczej będzie spadać. W związku z tym perspektywy firm muszą się szykować do pozyskiwania, nie doboru.</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="key-points">
+                        <h4>🎯 Kluczowe punkty do zapamiętania</h4>
+                        <ul style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li>Dobór: siła po stronie firmy, kolejka kandydatów</li>
+                            <li>Pozyskiwanie: siła po stronie pracownika, firma się stara</li>
+                            <li>Te same 5 etapów, ale inny rozkład siły</li>
+                            <li>Zależy od branży i rynku pracy</li>
+                            <li>Każda firma jest jednocześnie w obu sytuacjach</li>
+                            <li>Trend: przejście z doboru na pozyskiwanie (starzejące się społeczeństwo)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="explanation-card">
+                <div class="card-header">
+                    <div class="card-number" style="background: rgba(6, 182, 212, 0.2); color: var(--accent-cyan);">07</div>
+                    <h3 class="card-title">Boomerang Employment</h3>
+                    <span class="technique-badge badge-5yo">Jak dla 5-latka</span>
+                </div>
+                
+                <div class="explanation-content">
+                    <p class="definition-text"><strong>Boomerang employment to ponowne zatrudnienie byłych pracowników, którzy wcześniej odeszli z organizacji.</strong></p>
+                    
+                    <div class="metaphor-box">
+                        <h4>🎭 Metafora: Boomerang jak powrót do domu</h4>
+                        <p>Wyobraź sobie, że opuszczasz dom rodzinny, żeby zobaczyć świat. Po jakimś czasie wracasz - znasz już dom, rodzinę, zwyczaje. Nie musisz się uczyć od nowa!<br><br><strong>Boomerang employment działa tak samo:</strong> pracownik odchodzi, zdobywa doświadczenie gdzie indziej, a potem wraca - już zna firmę, kulturę, ludzi. To jak powrót do domu!</p>
+                    </div>
+                    
+                    <div class="five-yo-box">
+                        <h4>👶 Jak dla 5-latka</h4>
+                        <p>Wyobraź sobie, że Twój kolega poszedł do innego przedszkola, a potem wrócił! 🎒<br><br>Już zna wszystkie zabawki, wie gdzie jest łazienka, zna dzieci. Nie musi się uczyć od nowa! <strong>To właśnie jest boomerang employment!</strong></p>
+                    </div>
+                    
+                    <div class="feynman-box">
+                        <h4>🧠 Technika Feynmana - Krok po kroku</h4>
+                        <ol style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li><strong>Krok 1: Definicja</strong> - Boomerang employment to ponowne zatrudnienie byłych pracowników, którzy wcześniej odeszli z organizacji (dobrowolnie lub nie).</li>
+                            <li><strong>Krok 2: Korzyści dla firmy</strong> - Znają już firmę, kulturę, ludzi, procedury. Szybsze wdrożenie, niższe koszty rekrutacji. Mają nowe doświadczenia z innych firm.</li>
+                            <li><strong>Krok 3: Korzyści dla pracownika</strong> - Znają już środowisko, nie muszą się uczyć od nowa. Często wracają na lepsze stanowisko lub z lepszymi warunkami.</li>
+                            <li><strong>Krok 4: Ryzyko</strong> - Mogą wrócić z negatywnymi nawykami z innych firm. Mogą mieć oczekiwania oparte na starych doświadczeniach. Mogą szybko znowu odejść.</li>
+                            <li><strong>Krok 5: Kiedy to działa?</strong> - Gdy pracownik odszedł w dobrych relacjach, zdobył wartościowe doświadczenie gdzie indziej, firma się zmieniła na lepsze, lub pracownik się zmienił.</li>
+                            <li><strong>Krok 6: Statystyki</strong> - Wzrasta popularność w erze gig economy. LinkedIn: 4.5% zatrudnień to boomerang employees. Wyższa retencja niż nowych pracowników.</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="key-points">
+                        <h4>🎯 Kluczowe punkty do zapamiętania</h4>
+                        <ul style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li>Ponowne zatrudnienie byłych pracowników</li>
+                            <li>Korzyści: znają firmę, kulturę, ludzi</li>
+                            <li>Szybsze wdrożenie, niższe koszty rekrutacji</li>
+                            <li>Ryzyko: negatywne nawyki, oczekiwania</li>
+                            <li>4.5% zatrudnień to boomerang employees (LinkedIn)</li>
+                            <li>Wyższa retencja niż nowych pracowników</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            </div>
+        </section>
+</body>
+</html>
+

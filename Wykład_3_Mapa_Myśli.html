@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wykład 3: Selekcja Pracowników - Mapa Myśli</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+        
+        :root {
+            --bg-primary: #0a0e17;
+            --bg-secondary: #111827;
+            --bg-card: #1a2332;
+            --accent-cyan: #06b6d4;
+            --accent-emerald: #10b981;
+            --accent-amber: #f59e0b;
+            --accent-rose: #f43f5e;
+            --accent-violet: #8b5cf6;
+            --accent-blue: #3b82f6;
+            --text-primary: #f1f5f9;
+            --text-secondary: #94a3b8;
+            --text-muted: #64748b;
+            --border-color: #334155;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Crimson Text', Georgia, serif;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            line-height: 1.7;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        
+        header {
+            text-align: center;
+            padding: 3rem 0;
+            background: linear-gradient(135deg, rgba(6, 182, 212, 0.1), rgba(139, 92, 246, 0.1));
+            border-bottom: 1px solid var(--border-color);
+            margin-bottom: 3rem;
+        }
+        
+        h1 {
+            font-size: 2.8rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, var(--accent-cyan), var(--accent-violet));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 0.5rem;
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            color: var(--text-secondary);
+            font-style: italic;
+        }
+        
+        .mind-map-section {
+            background: var(--bg-card);
+            border-radius: 16px;
+            padding: 2rem;
+            border: 1px solid var(--border-color);
+            position: relative;
+            overflow: hidden;
+            margin-bottom: 2rem;
+        }
+        
+        .mind-map-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 4px;
+            height: 100%;
+            background: linear-gradient(180deg, var(--accent-cyan), var(--accent-emerald));
+        }
+        
+        .section-title {
+            font-size: 1.6rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+        
+        .section-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.3rem;
+            background: rgba(6, 182, 212, 0.2);
+        }
+        
+        .tree {
+            padding-left: 1rem;
+        }
+        
+        .branch {
+            position: relative;
+            padding-left: 2rem;
+            margin-bottom: 1rem;
+        }
+        
+        .branch::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 1.5rem;
+            height: 100%;
+            border-left: 2px solid var(--border-color);
+            border-bottom: 2px solid var(--border-color);
+            border-radius: 0 0 0 8px;
+        }
+        
+        .branch:last-child::before {
+            height: 1rem;
+        }
+        
+        .branch-title {
+            font-weight: 600;
+            font-size: 1.1rem;
+            color: var(--accent-cyan);
+            margin-bottom: 0.5rem;
+        }
+        
+        .sub-branches {
+            margin-top: 0.75rem;
+            padding-left: 1rem;
+        }
+        
+        .sub-branch {
+            position: relative;
+            padding-left: 1.5rem;
+            margin-bottom: 0.5rem;
+            color: var(--text-secondary);
+        }
+        
+        .sub-branch::before {
+            content: '◆';
+            position: absolute;
+            left: 0;
+            color: var(--accent-amber);
+            font-size: 0.6rem;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: var(--text-muted);
+            border-top: 1px solid var(--border-color);
+            margin-top: 4rem;
+        }
+        
+        @media (max-width: 768px) {
+            h1 { font-size: 2rem; }
+            .container { padding: 1rem; }
+        }
+    
+        .explanation-card {
+            background: var(--bg-card);
+            border-radius: 16px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border: 1px solid var(--border-color);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .explanation-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+        }
+        
+        .card-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid var(--border-color);
+        }
+        
+        .card-number {
+            width: 50px;
+            height: 50px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'JetBrains Mono', monospace;
+            font-weight: 700;
+            font-size: 1.3rem;
+        }
+        
+        .card-title {
+            font-size: 1.4rem;
+            font-weight: 700;
+        }
+        
+        .technique-badge {
+            display: inline-block;
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-family: 'JetBrains Mono', monospace;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-left: auto;
+        }
+        
+        .badge-feynman { background: rgba(16, 185, 129, 0.2); color: var(--accent-emerald); }
+        .badge-metaphor { background: rgba(245, 158, 11, 0.2); color: var(--accent-amber); }
+        .badge-5yo { background: rgba(244, 63, 94, 0.2); color: var(--accent-rose); }
+        
+        .explanation-content {
+            font-size: 1.15rem;
+        }
+        
+        .definition-text {
+            font-size: 1.2rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .metaphor-box {
+            background: rgba(245, 158, 11, 0.1);
+            border-left: 4px solid var(--accent-amber);
+            padding: 1.25rem;
+            margin: 1.5rem 0;
+            border-radius: 0 12px 12px 0;
+        }
+        
+        .metaphor-box h4 {
+            color: var(--accent-amber);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-bottom: 0.5rem;
+        }
+        
+        .five-yo-box {
+            background: rgba(244, 63, 94, 0.1);
+            border-left: 4px solid var(--accent-rose);
+            padding: 1.25rem;
+            margin: 1.5rem 0;
+            border-radius: 0 12px 12px 0;
+        }
+        
+        .five-yo-box h4 {
+            color: var(--accent-rose);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-bottom: 0.5rem;
+        }
+        
+        .feynman-box {
+            background: rgba(16, 185, 129, 0.1);
+            border-left: 4px solid var(--accent-emerald);
+            padding: 1.25rem;
+            margin: 1.5rem 0;
+            border-radius: 0 12px 12px 0;
+        }
+        
+        .feynman-box h4 {
+            color: var(--accent-emerald);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-bottom: 0.5rem;
+        }
+        
+        .feynman-box ol {
+            margin-top: 0.75rem;
+        }
+        
+        .key-points {
+            background: rgba(6, 182, 212, 0.1);
+            border-radius: 12px;
+            padding: 1.25rem;
+            margin-top: 1.5rem;
+        }
+        
+        .key-points h4 {
+            color: var(--accent-cyan);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-bottom: 0.75rem;
+        }
+        
+        .key-points ul {
+            list-style: none;
+        }
+        
+        .key-points li {
+            position: relative;
+            padding-left: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .key-points li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--accent-emerald);
+        }
+        
+        .detailed-explanations-section {
+            margin-top: 3rem;
+        }
+</style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>🔍 Wykład 3: Selekcja Pracowników</h1>
+            <p class="subtitle">Metody selekcji i preselekcji • Prof. Jacek Woźniak</p>
+        </div>
+    </header>
+    
+    <div class="container">
+
+        <div class="mind-map-section">
+            <h2 class="section-title">
+                <span class="section-icon">🔍</span>
+                STRUKTURA WYKŁAD 3
+            </h2>
+            
+            <div class="tree">
+
+                <div class="branch">
+                    <div class="branch-title">1. 🎯 Cel Selekcji</div>
+                    <div class="sub-branches">
+                        <div class="sub-branch">Wybór osoby, która najlepiej spełnia wymagania profilu</div>
+                        <div class="sub-branch">Ocena kandydatów ze względu na każdą cechę profilu</div>
+                        <div class="sub-branch">Założenie: nad- i niedokwalifikowanie jest równie złe</div>
+                        <div class="sub-branch">Model dopasowania: szukamy do dziurki (fit)</div>
+                    </div>
+                </div>
+
+                <div class="branch">
+                    <div class="branch-title">2. 📊 Strategie Selekcji</div>
+                    <div class="sub-branches">
+                        <div class="sub-branch">Eliminacyjna (bieg przez płotki): po każdym narzędziu eliminacja</div>
+                        <div class="sub-branch">Kompensacyjna: kilka narzędzi razem, potem decyzja</div>
+                        <div class="sub-branch">Kompensacyjna pozwala poprawić wynik na jednej ocenie inną</div>
+                        <div class="sub-branch">Zakłada margines błędu w każdej ocenie</div>
+                    </div>
+                </div>
+
+                <div class="branch">
+                    <div class="branch-title">3. 🔄 Preselekcja</div>
+                    <div class="sub-branches">
+                        <div class="sub-branch">Automatyczne zmniejszanie liczby aplikacji</div>
+                        <div class="sub-branch">Narzędzia: filtry, testy online, analiza CV</div>
+                        <div class="sub-branch">Cel: ograniczenie puli do 3-10 najlepszych kandydatów</div>
+                        <div class="sub-branch">Przykład: Google dostaje 10,000 aplikacji na stanowisko</div>
+                    </div>
+                </div>
+
+                <div class="branch">
+                    <div class="branch-title">4. 🛠️ Narzędzia Selekcji</div>
+                    <div class="sub-branches">
+                        <div class="sub-branch">Analiza CV i listów motywacyjnych</div>
+                        <div class="sub-branch">Testy psychologiczne (osobowość, zdolności)</div>
+                        <div class="sub-branch">Wywiady rekrutacyjne (strukturalne, behawioralne)</div>
+                        <div class="sub-branch">Assessment Center</div>
+                        <div class="sub-branch">Testy praktyczne (work samples)</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <p>Mapa myśli stworzona na podstawie wykładu Prof. Jacka Woźniaka • Uniwersytet VIZJA w Warszawie</p>
+        <p style="margin-top: 0.5rem; font-size: 0.9rem;">Psychologia przedsiębiorczości i zarządzania • 2024/2025</p>
+    </footer>
+
+        <!-- ============================================ -->
+        <!-- SZCZEGÓŁOWE WYJAŚNIENIA KAŻDEGO KONCEPTU -->
+        <!-- ============================================ -->
+        <section class="detailed-explanations-section">
+            <div class="mind-map-section">
+                <h2 class="section-title">
+                    <span class="section-icon">📚</span>
+                    Szczegółowe Wyjaśnienia Każdego Konceptu
+                </h2>
+                <p style="text-align: center; color: var(--text-secondary); margin-bottom: 2rem;">
+                    Każdy koncept wyjaśniony krok po kroku używając technik: Metafor, Jak dla 5-latka, Technika Feynmana
+                </p>
+
+            <div class="explanation-card">
+                <div class="card-header">
+                    <div class="card-number" style="background: rgba(6, 182, 212, 0.2); color: var(--accent-cyan);">01</div>
+                    <h3 class="card-title">Preselekcja vs Selekcja Właściwa</h3>
+                    <span class="technique-badge badge-5yo">Jak dla 5-latka</span>
+                </div>
+                
+                <div class="explanation-content">
+                    <p class="definition-text"><strong>Preselekcja to automatyczne zmniejszanie liczby aplikacji (Google: 10,000 → 3-10 kandydatów). Selekcja właściwa to dokładna ocena tych 3-10 najlepszych kandydatów.</strong></p>
+                    
+                    <div class="metaphor-box">
+                        <h4>🎭 Metafora: Preselekcja jak przesiewanie</h4>
+                        <p>Wyobraź sobie, że masz 10,000 ziarenek piasku i szukasz diamentów. <strong>Preselekcja</strong> to przesiewanie przez duże sito - usuwa większość piasku, zostają tylko największe kawałki (3-10). <strong>Selekcja właściwa</strong> to dokładne oglądanie każdego kawałka pod lupą, żeby znaleźć prawdziwy diament.<br><br>Preselekcja = szybko, tanio, grubo. Selekcja właściwa = wolno, drogo, precyzyjnie.</p>
+                    </div>
+                    
+                    <div class="five-yo-box">
+                        <h4>👶 Jak dla 5-latka</h4>
+                        <p>Wyobraź sobie, że masz 1000 klocków i szukasz najfajniejszych! 🧱<br><br><strong>Preselekcja:</strong> Szybko wyrzucasz wszystkie brzydkie klocki - zostaje 10 fajnych!<br><br><strong>Selekcja właściwa:</strong> Teraz dokładnie oglądasz każdy z tych 10 klocków i wybierasz najlepszy!<br><br>Preselekcja = szybko, selekcja = dokładnie!</p>
+                    </div>
+                    
+                    <div class="feynman-box">
+                        <h4>🧠 Technika Feynmana - Krok po kroku</h4>
+                        <ol style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li><strong>Krok 1: Problem</strong> - Google dostaje 10,000 aplikacji na jedno stanowisko. Nie da się wszystkich dokładnie ocenić - to zbyt drogie i czasochłonne.</li>
+                            <li><strong>Krok 2: Rozwiązanie - Preselekcja</strong> - Automatyczne zmniejszanie liczby aplikacji za pomocą tanich narzędzi (filtry, testy online, analiza CV). Cel: 10,000 → 3-10 kandydatów.</li>
+                            <li><strong>Krok 3: Jak działa preselekcja</strong> - Robiona 'grubo i tanio'. Nie szukamy ideału - szukamy spełnienia wymagań. Możemy odrzucić 99% aplikacji, nawet jeśli wśród nich byli świetni kandydaci.</li>
+                            <li><strong>Krok 4: Selekcja właściwa</strong> - Dokładna ocena tych 3-10 najlepszych kandydatów za pomocą drogich narzędzi (wywiady, assessment center, testy psychologiczne).</li>
+                            <li><strong>Krok 5: Cel procesu</strong> - Znalezienie kandydata, który spełnia wymagania, nie najlepszego możliwego. Nie martwimy się, że najlepszy przegrał - ważne, że znaleźliśmy właściwego.</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="key-points">
+                        <h4>🎯 Kluczowe punkty do zapamiętania</h4>
+                        <ul style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li>Preselekcja: 10,000 → 3-10 kandydatów (99% odrzuconych)</li>
+                            <li>Robiona grubo i tanio - nie szukamy ideału</li>
+                            <li>Selekcja właściwa: dokładna ocena 3-10 najlepszych</li>
+                            <li>Cel: znaleźć właściwego, nie najlepszego możliwego</li>
+                            <li>Google: 10,000 aplikacji na stanowisko</li>
+                            <li>Polskie firmy: kilkaset aplikacji na stanowisko</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="explanation-card">
+                <div class="card-header">
+                    <div class="card-number" style="background: rgba(6, 182, 212, 0.2); color: var(--accent-cyan);">02</div>
+                    <h3 class="card-title">Strategie Selekcji: Eliminacyjna vs Kompensacyjna</h3>
+                    <span class="technique-badge badge-metaphor">Metafora</span>
+                </div>
+                
+                <div class="explanation-content">
+                    <p class="definition-text"><strong>Strategia eliminacyjna (bieg przez płotki) = po każdym narzędziu eliminacja. Strategia kompensacyjna = kilka narzędzi razem, potem decyzja (możliwość poprawienia wyników).</strong></p>
+                    
+                    <div class="metaphor-box">
+                        <h4>🎭 Metafora: Bieg przez płotki vs Wielobój</h4>
+                        <p><strong>Eliminacyjna (bieg przez płotki):</strong> Jeśli nie przeskoczysz jednego płotka, odpadasz! Nie ma szansy na poprawę.<br><br><strong>Kompensacyjna (wielobój):</strong> Jeśli słabo w biegu, możesz poprawić wynik w skoku w dal! Wszystkie wyniki są sumowane.</p>
+                    </div>
+                    
+                    <div class="five-yo-box">
+                        <h4>👶 Jak dla 5-latka</h4>
+                        <p>Wyobraź sobie, że jesteś w konkursie! 🏆<br><br><strong>Eliminacyjna:</strong> Musisz zrobić WSZYSTKO dobrze, inaczej odpadasz!<br><br><strong>Kompensacyjna:</strong> Jeśli coś poszło źle, możesz to poprawić w następnym zadaniu!<br><br>Eliminacyjna = surowa, Kompensacyjna = daje szansę!</p>
+                    </div>
+                    
+                    <div class="feynman-box">
+                        <h4>🧠 Technika Feynmana - Krok po kroku</h4>
+                        <ol style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li><strong>Krok 1: Strategia eliminacyjna</strong> - Po użyciu każdego narzędzia (test, wywiad) eliminujemy kandydatów, którzy źle wypadli. Pula się zmniejsza po każdym narzędziu.</li>
+                            <li><strong>Krok 2: Kiedy używać</strong> - Gdy mamy dużo aplikacji (10,000) i chcemy szybko zawęzić pulę. Najpierw preselekcja eliminacyjna, potem selekcja właściwa.</li>
+                            <li><strong>Krok 3: Strategia kompensacyjna</strong> - Kilka narzędzi razem (test + wywiad + assessment), potem decyzja. Zakładamy margines błędu w każdej ocenie.</li>
+                            <li><strong>Krok 4: Kompensacja</strong> - Słaby wynik na jednym narzędziu może być poprawiony dobrym wynikiem na innym. Oceny są łączone.</li>
+                            <li><strong>Krok 5: Kiedy używać</strong> - Gdy mamy małą pulę (3-10 kandydatów) i chcemy dokładnie ocenić każdego. Wszystkie narzędzia są ważne, ale nie eliminują od razu.</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="key-points">
+                        <h4>🎯 Kluczowe punkty do zapamiętania</h4>
+                        <ul style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li>Eliminacyjna: po każdym narzędziu eliminacja</li>
+                            <li>Kompensacyjna: kilka narzędzi razem, potem decyzja</li>
+                            <li>Eliminacyjna zakłada brak marginesu błędu</li>
+                            <li>Kompensacyjna zakłada margines błędu w każdej ocenie</li>
+                            <li>Eliminacyjna: dla dużych pul (10,000 aplikacji)</li>
+                            <li>Kompensacyjna: dla małych pul (3-10 kandydatów)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="explanation-card">
+                <div class="card-header">
+                    <div class="card-number" style="background: rgba(6, 182, 212, 0.2); color: var(--accent-cyan);">03</div>
+                    <h3 class="card-title">Rzetelność i Trafność Narzędzi Selekcji</h3>
+                    <span class="technique-badge badge-feynman">Technika Feynmana</span>
+                </div>
+                
+                <div class="explanation-content">
+                    <p class="definition-text"><strong>Rzetelność = jak 2 razy zmierzymy, wyjdzie to samo (linijka nie naciąga). Trafność = mierzy to, co mamy mierzyć (trafność kryterialna lub prognostyczna).</strong></p>
+                    
+                    <div class="metaphor-box">
+                        <h4>🎭 Metafora: Rzetelność i trafność jak waga</h4>
+                        <p>Wyobraź sobie wagę kuchenną. <strong>Rzetelność:</strong> Jeśli ważysz to samo 5 razy, zawsze pokazuje 1 kg (nie 'naciąga'). <strong>Trafność:</strong> Waga mierzy wagę, nie temperaturę - mierzy to, co powinna mierzyć!<br><br>Zła rzetelność = waga pokazuje różne wyniki. Zła trafność = ważysz wagę, ale chcesz zmierzyć wzrost!</p>
+                    </div>
+                    
+                    <div class="five-yo-box">
+                        <h4>👶 Jak dla 5-latka</h4>
+                        <p>Wyobraź sobie, że mierzysz wzrost! 📏<br><br><strong>Rzetelność:</strong> Za każdym razem mierzysz 120 cm - to samo!<br><br><strong>Trafność:</strong> Mierzysz wzrost, nie wagę - mierzysz to, co trzeba!<br><br>Rzetelność = zawsze tak samo, Trafność = mierzysz właściwą rzecz!</p>
+                    </div>
+                    
+                    <div class="feynman-box">
+                        <h4>🧠 Technika Feynmana - Krok po kroku</h4>
+                        <ol style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li><strong>Krok 1: Rzetelność</strong> - Jeśli 2 razy zmierzymy tę samą cechę, wyjdzie to samo. To jest spójność pomiaru. Linijka nie 'naciąga' - zawsze pokazuje prawdę.</li>
+                            <li><strong>Krok 2: Trafność kryterialna</strong> - Narzędzie mierzy to, co ma mierzyć (np. komunikatywność). Jeśli test mierzy komunikatywność, to trafność kryterialna.</li>
+                            <li><strong>Krok 3: Trafność prognostyczna</strong> - Narzędzie przewiduje sukces w pracy. Jeśli test przewiduje, że ktoś będzie dobrym pracownikiem, to trafność prognostyczna.</li>
+                            <li><strong>Krok 4: Najlepsze narzędzia</strong> - Najlepsze są narzędzia oparte o obserwację działania (próbki pracy, assessment center), z wyjątkiem testów zdolności poznawczych (IQ).</li>
+                            <li><strong>Krok 5: Najgorsze narzędzia</strong> - Najgorsze są rozmowy kwalifikacyjne i referencje. Mają najniższą trafność prognostyczną.</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="key-points">
+                        <h4>🎯 Kluczowe punkty do zapamiętania</h4>
+                        <ul style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li>Rzetelność: jak 2 razy zmierzymy, wyjdzie to samo</li>
+                            <li>Trafność kryterialna: mierzy to, co ma mierzyć</li>
+                            <li>Trafność prognostyczna: przewiduje sukces w pracy</li>
+                            <li>Najlepsze: próbki pracy, assessment center (oprócz IQ)</li>
+                            <li>Najgorsze: rozmowy kwalifikacyjne, referencje</li>
+                            <li>Testy zdolności poznawczych (IQ) mają wysoką trafność</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="explanation-card">
+                <div class="card-header">
+                    <div class="card-number" style="background: rgba(6, 182, 212, 0.2); color: var(--accent-cyan);">04</div>
+                    <h3 class="card-title">List Motywacyjny - Prawdziwy Cel</h3>
+                    <span class="technique-badge badge-5yo">Jak dla 5-latka</span>
+                </div>
+                
+                <div class="explanation-content">
+                    <p class="definition-text"><strong>List motywacyjny NIE służy do selekcji (każdy może użyć AI). Służy do przygotowania rozmowy rekrutacyjnej - odstresowania kandydata przez pytania o fakty i przygotowane opinie.</strong></p>
+                    
+                    <div class="metaphor-box">
+                        <h4>🎭 Metafora: List motywacyjny jak rozgrzewka</h4>
+                        <p>Wyobraź sobie, że jesteś zawodnikiem przed zawodami. <strong>Rozgrzewka</strong> nie decyduje o wygranej, ale przygotowuje Cię do startu - rozluźnia mięśnie, zmniejsza stres.<br><br><strong>List motywacyjny działa tak samo:</strong> Nie służy do selekcji, ale przygotowuje kandydata do rozmowy - redukuje stres, pozwala na łatwe pytania o fakty z CV.</p>
+                    </div>
+                    
+                    <div class="five-yo-box">
+                        <h4>👶 Jak dla 5-latka</h4>
+                        <p>Wyobraź sobie, że idziesz do lekarza! 🏥<br><br>Najpierw lekarz pyta: 'Jak masz na imię?' (łatwe pytanie). Potem: 'Co boli?' (trudniejsze pytanie).<br><br><strong>List motywacyjny to jak 'Jak masz na imię?'</strong> - łatwe pytanie, które pomaga się uspokoić przed trudniejszymi pytaniami!</p>
+                    </div>
+                    
+                    <div class="feynman-box">
+                        <h4>🧠 Technika Feynmana - Krok po kroku</h4>
+                        <ol style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li><strong>Krok 1: Problem z listem</strong> - 70% listów jest pisanych przez AI (słowo w słowo takie same). Nie można na tej podstawie selekcjonować - każdy ma idealny list.</li>
+                            <li><strong>Krok 2: Prawdziwy cel</strong> - List motywacyjny służy do przygotowania rozmowy rekrutacyjnej. Nie selekcji, ale przygotowania kandydata.</li>
+                            <li><strong>Krok 3: Struktura rozmowy</strong> - Pytania łatwe (o fakty z CV) → Pytania o przygotowane opinie (z listu motywacyjnego) → Pytania trudne (właściwa selekcja).</li>
+                            <li><strong>Krok 4: Psychologia</strong> - Kandydat przychodzi zestresowany (walczy o pracę!). Trzeba go odstresować pytaniami o fakty, które zna odpowiedź.</li>
+                            <li><strong>Krok 5: Efekt</strong> - Po pytaniach o fakty i przygotowane opinie, kandydat jest spokojniejszy i może odpowiadać na trudne pytania selekcyjne.</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="key-points">
+                        <h4>🎯 Kluczowe punkty do zapamiętania</h4>
+                        <ul style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li>70% listów pisanych przez AI - nie można selekcjonować</li>
+                            <li>Cel: przygotowanie rozmowy, nie selekcja</li>
+                            <li>Struktura: pytania łatwe → przygotowane opinie → trudne pytania</li>
+                            <li>Psychologia: odstresowanie kandydata</li>
+                            <li>Pytania o fakty: 'Skończył pan studia w 2005?' - łatwe, uspokaja</li>
+                            <li>List motywacyjny = rozgrzewka przed właściwą rozmową</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="explanation-card">
+                <div class="card-header">
+                    <div class="card-number" style="background: rgba(6, 182, 212, 0.2); color: var(--accent-cyan);">05</div>
+                    <h3 class="card-title">Inwentarz Biodanych - Skale Empiryczne vs Teoretyczne</h3>
+                    <span class="technique-badge badge-feynman">Technika Feynmana</span>
+                </div>
+                
+                <div class="explanation-content">
+                    <p class="definition-text"><strong>Inwentarz biodanych to kwestionariusz o wydarzeniach z życia kandydata, które świadczą o kompetencjach. Skale empiryczne (nie rozumiemy związku) są lepsze niż teoretyczne (rozumiemy związek).</strong></p>
+                    
+                    <div class="metaphor-box">
+                        <h4>🎭 Metafora: Skale jak lekarstwo</h4>
+                        <p>Wyobraź sobie, że lekarz odkrył, że aspiryna pomaga na ból głowy. <strong>Teoretyczna skala:</strong> Rozumiemy dlaczego (aspiryna blokuje sygnał bólu). <strong>Empiryczna skala:</strong> Nie rozumiemy dlaczego, ale wiemy, że działa (wszyscy pacjenci, którzy wzięli aspirynę, przestali mieć ból).<br><br>W selekcji: Empiryczne skale są lepsze - wiemy, że działa, nawet jeśli nie rozumiemy dlaczego!</p>
+                    </div>
+                    
+                    <div class="five-yo-box">
+                        <h4>👶 Jak dla 5-latka</h4>
+                        <p>Wyobraź sobie, że zauważasz, że wszyscy dobrzy piłkarze noszą czerwone skarpetki! 🧦<br><br>Nie wiesz dlaczego, ale jeśli ktoś ma czerwone skarpetki, prawdopodobnie będzie dobrym piłkarzem! <strong>To właśnie jest skala empiryczna!</strong><br><br>Nie rozumiemy dlaczego, ale działa!</p>
+                    </div>
+                    
+                    <div class="feynman-box">
+                        <h4>🧠 Technika Feynmana - Krok po kroku</h4>
+                        <ol style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li><strong>Krok 1: Definicja</strong> - Inwentarz biodanych to kwestionariusz o wydarzeniach z życia kandydata, które świadczą o kompetencjach (np. pobyt w obcym kraju = umiejętność pracy w międzynarodowym środowisku).</li>
+                            <li><strong>Krok 2: Historia</strong> - Powstał na użytek agentów ubezpieczeniowych (wysoka fluktuacja). Analizując 240 kandydatów, odkryto 5 obszarów, które przewidują sukces.</li>
+                            <li><strong>Krok 3: Skale empiryczne</strong> - Nie rozumiemy związku przyczynowo-skutkowego, ale wiemy, że działa (np. najlepsi handlowcy lubią piwo, są lekko otyli, za szybko jeżdżą).</li>
+                            <li><strong>Krok 4: Skale teoretyczne</strong> - Rozumiemy związek (np. pobyt w obcym kraju → umiejętność pracy międzynarodowej, harcerstwo → współpraca w zespole).</li>
+                            <li><strong>Krok 5: Paradoks</strong> - Skale empiryczne są LEPSZE niż teoretyczne! W czasie II wojny światowej najlepiej przewidywał sukces pilota pytanie: 'Czy zbudowałeś model samolotu, który latał?' - empiryczne, nie teoretyczne.</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="key-points">
+                        <h4>🎯 Kluczowe punkty do zapamiętania</h4>
+                        <ul style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li>Inwentarz biodanych: wydarzenia z życia → kompetencje</li>
+                            <li>Skale empiryczne: nie rozumiemy związku, ale działa</li>
+                            <li>Skale teoretyczne: rozumiemy związek przyczynowo-skutkowy</li>
+                            <li>Paradoks: empiryczne są lepsze niż teoretyczne!</li>
+                            <li>Przykład: najlepsi handlowcy lubią piwo, są otyli - empiryczne</li>
+                            <li>Przykład II wojny: model samolotu → sukces pilota - empiryczne</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            </div>
+        </section>
+</body>
+</html>

@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wykład 5: Coaching - Mapa Myśli</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+        
+        :root {
+            --bg-primary: #0a0e17;
+            --bg-secondary: #111827;
+            --bg-card: #1a2332;
+            --accent-cyan: #06b6d4;
+            --accent-emerald: #10b981;
+            --accent-amber: #f59e0b;
+            --accent-rose: #f43f5e;
+            --accent-violet: #8b5cf6;
+            --accent-blue: #3b82f6;
+            --text-primary: #f1f5f9;
+            --text-secondary: #94a3b8;
+            --text-muted: #64748b;
+            --border-color: #334155;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Crimson Text', Georgia, serif;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            line-height: 1.7;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        
+        header {
+            text-align: center;
+            padding: 3rem 0;
+            background: linear-gradient(135deg, rgba(6, 182, 212, 0.1), rgba(139, 92, 246, 0.1));
+            border-bottom: 1px solid var(--border-color);
+            margin-bottom: 3rem;
+        }
+        
+        h1 {
+            font-size: 2.8rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, var(--accent-cyan), var(--accent-violet));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 0.5rem;
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            color: var(--text-secondary);
+            font-style: italic;
+        }
+        
+        .mind-map-section {
+            background: var(--bg-card);
+            border-radius: 16px;
+            padding: 2rem;
+            border: 1px solid var(--border-color);
+            position: relative;
+            overflow: hidden;
+            margin-bottom: 2rem;
+        }
+        
+        .mind-map-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 4px;
+            height: 100%;
+            background: linear-gradient(180deg, var(--accent-cyan), var(--accent-emerald));
+        }
+        
+        .section-title {
+            font-size: 1.6rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+        
+        .section-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.3rem;
+            background: rgba(6, 182, 212, 0.2);
+        }
+        
+        .tree {
+            padding-left: 1rem;
+        }
+        
+        .branch {
+            position: relative;
+            padding-left: 2rem;
+            margin-bottom: 1rem;
+        }
+        
+        .branch::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 1.5rem;
+            height: 100%;
+            border-left: 2px solid var(--border-color);
+            border-bottom: 2px solid var(--border-color);
+            border-radius: 0 0 0 8px;
+        }
+        
+        .branch:last-child::before {
+            height: 1rem;
+        }
+        
+        .branch-title {
+            font-weight: 600;
+            font-size: 1.1rem;
+            color: var(--accent-cyan);
+            margin-bottom: 0.5rem;
+        }
+        
+        .sub-branches {
+            margin-top: 0.75rem;
+            padding-left: 1rem;
+        }
+        
+        .sub-branch {
+            position: relative;
+            padding-left: 1.5rem;
+            margin-bottom: 0.5rem;
+            color: var(--text-secondary);
+        }
+        
+        .sub-branch::before {
+            content: '◆';
+            position: absolute;
+            left: 0;
+            color: var(--accent-amber);
+            font-size: 0.6rem;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: var(--text-muted);
+            border-top: 1px solid var(--border-color);
+            margin-top: 4rem;
+        }
+        
+        @media (max-width: 768px) {
+            h1 { font-size: 2rem; }
+            .container { padding: 1rem; }
+        }
+    
+        .explanation-card {
+            background: var(--bg-card);
+            border-radius: 16px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border: 1px solid var(--border-color);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .explanation-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+        }
+        
+        .card-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid var(--border-color);
+        }
+        
+        .card-number {
+            width: 50px;
+            height: 50px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'JetBrains Mono', monospace;
+            font-weight: 700;
+            font-size: 1.3rem;
+        }
+        
+        .card-title {
+            font-size: 1.4rem;
+            font-weight: 700;
+        }
+        
+        .technique-badge {
+            display: inline-block;
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-family: 'JetBrains Mono', monospace;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-left: auto;
+        }
+        
+        .badge-feynman { background: rgba(16, 185, 129, 0.2); color: var(--accent-emerald); }
+        .badge-metaphor { background: rgba(245, 158, 11, 0.2); color: var(--accent-amber); }
+        .badge-5yo { background: rgba(244, 63, 94, 0.2); color: var(--accent-rose); }
+        
+        .explanation-content {
+            font-size: 1.15rem;
+        }
+        
+        .definition-text {
+            font-size: 1.2rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .metaphor-box {
+            background: rgba(245, 158, 11, 0.1);
+            border-left: 4px solid var(--accent-amber);
+            padding: 1.25rem;
+            margin: 1.5rem 0;
+            border-radius: 0 12px 12px 0;
+        }
+        
+        .metaphor-box h4 {
+            color: var(--accent-amber);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-bottom: 0.5rem;
+        }
+        
+        .five-yo-box {
+            background: rgba(244, 63, 94, 0.1);
+            border-left: 4px solid var(--accent-rose);
+            padding: 1.25rem;
+            margin: 1.5rem 0;
+            border-radius: 0 12px 12px 0;
+        }
+        
+        .five-yo-box h4 {
+            color: var(--accent-rose);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-bottom: 0.5rem;
+        }
+        
+        .feynman-box {
+            background: rgba(16, 185, 129, 0.1);
+            border-left: 4px solid var(--accent-emerald);
+            padding: 1.25rem;
+            margin: 1.5rem 0;
+            border-radius: 0 12px 12px 0;
+        }
+        
+        .feynman-box h4 {
+            color: var(--accent-emerald);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-bottom: 0.5rem;
+        }
+        
+        .feynman-box ol {
+            margin-top: 0.75rem;
+        }
+        
+        .key-points {
+            background: rgba(6, 182, 212, 0.1);
+            border-radius: 12px;
+            padding: 1.25rem;
+            margin-top: 1.5rem;
+        }
+        
+        .key-points h4 {
+            color: var(--accent-cyan);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-bottom: 0.75rem;
+        }
+        
+        .key-points ul {
+            list-style: none;
+        }
+        
+        .key-points li {
+            position: relative;
+            padding-left: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .key-points li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--accent-emerald);
+        }
+        
+        .detailed-explanations-section {
+            margin-top: 3rem;
+        }
+</style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>🎯 Wykład 5: Coaching</h1>
+            <p class="subtitle">Coaching biznesowy i rozwojowy • Prof. Jacek Woźniak</p>
+        </div>
+    </header>
+    
+    <div class="container">
+
+        <div class="mind-map-section">
+            <h2 class="section-title">
+                <span class="section-icon">🎯</span>
+                STRUKTURA WYKŁAD 5
+            </h2>
+            
+            <div class="tree">
+
+                <div class="branch">
+                    <div class="branch-title">1. 🎯 Definicja Coachingu</div>
+                    <div class="sub-branches">
+                        <div class="sub-branch">Odblokowanie potencjału osoby w celu maksymalizacji dokonań</div>
+                        <div class="sub-branch">Pomaganie w uczeniu się, nie nauczanie</div>
+                        <div class="sub-branch">Dialog bazujący na informacji zwrotnej</div>
+                        <div class="sub-branch">Proces umożliwiający uczenie i rozwój</div>
+                    </div>
+                </div>
+
+                <div class="branch">
+                    <div class="branch-title">2. 🔑 Kluczowe Elementy</div>
+                    <div class="sub-branches">
+                        <div class="sub-branch">Proces: wiele działań poprzez dialog</div>
+                        <div class="sub-branch">Cel: maksymalizacja dokonań i sposobu działania</div>
+                        <div class="sub-branch">Rezultat: zmiana zachowań w zadanym obszarze</div>
+                        <div class="sub-branch">Sposób: pomaganie w uczeniu się poprzez dialog i zadania</div>
+                    </div>
+                </div>
+
+                <div class="branch">
+                    <div class="branch-title">3. 🎭 Założenia Metody</div>
+                    <div class="sub-branches">
+                        <div class="sub-branch">Każdy dorosły ma potencjał rozwojowy</div>
+                        <div class="sub-branch">Klient jest najlepszym ekspertem dla siebie</div>
+                        <div class="sub-branch">Klient ma dostateczne zasoby aby się zmienić</div>
+                        <div class="sub-branch">Właściwe pytania pobudzają myślenie i działania</div>
+                        <div class="sub-branch">Otwarty dialog może spowodować zmiany</div>
+                    </div>
+                </div>
+
+                <div class="branch">
+                    <div class="branch-title">4. 📊 Rodzaje Coachingu</div>
+                    <div class="sub-branches">
+                        <div class="sub-branch">Coaching biznesowy (głównego nurtu)</div>
+                        <div class="sub-branch">Coaching menedżerski (umiejętności)</div>
+                        <div class="sub-branch">Executive coaching (zarządy)</div>
+                        <div class="sub-branch">Coaching kariery</div>
+                        <div class="sub-branch">Coaching życiowy (life coaching)</div>
+                        <div class="sub-branch">Coaching sportowy</div>
+                    </div>
+                </div>
+
+                <div class="branch">
+                    <div class="branch-title">5. 🔄 Model GROW</div>
+                    <div class="sub-branches">
+                        <div class="sub-branch">G (Goal): określenie celu sesji</div>
+                        <div class="sub-branch">R (Reality): przegląd sytuacji bieżącej</div>
+                        <div class="sub-branch">O (Options): przegląd pomysłów na zwiększenie efektywności</div>
+                        <div class="sub-branch">W (Way forward): plan działania (co, kiedy, jak)</div>
+                    </div>
+                </div>
+
+                <div class="branch">
+                    <div class="branch-title">6. 🆚 Coaching vs Inne Formy</div>
+                    <div class="sub-branches">
+                        <div class="sub-branch">Doradztwo: doradca wzbogaca wiedzę klienta</div>
+                        <div class="sub-branch">Konsulting: konsultant odpowiada za rozwiązanie problemu</div>
+                        <div class="sub-branch">Psychoterapia: przywrócenie równowagi psychicznej</div>
+                        <div class="sub-branch">Mentoring: starszy przekazuje doświadczenie</div>
+                    </div>
+                </div>
+
+                <div class="branch">
+                    <div class="branch-title">7. 👤 Kompetencje Coacha</div>
+                    <div class="sub-branches">
+                        <div class="sub-branch">Umiejętności komunikacyjne: aktywne słuchanie, trafne pytania</div>
+                        <div class="sub-branch">Zarządzanie sobą: skupienie, nieocenianie</div>
+                        <div class="sub-branch">Budowanie relacji coach-klient</div>
+                        <div class="sub-branch">Facylitowanie uczenia: docenianie, przepracowywanie porażek</div>
+                        <div class="sub-branch">Asertywność: ciekawość, uczciwość, autentyczność</div>
+                    </div>
+                </div>
+
+                <div class="branch">
+                    <div class="branch-title">8. 📈 Efektywność Coachingu</div>
+                    <div class="sub-branches">
+                        <div class="sub-branch">Wzrost poczucia kompetencji</div>
+                        <div class="sub-branch">Częstość coachingu nie zawsze wpływa na wyniki sprzedaży</div>
+                        <div class="sub-branch">Coaching menedżerski: często zespołowy (61%)</div>
+                        <div class="sub-branch">Rzadziej prowadzony niż można oczekiwać</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <p>Mapa myśli stworzona na podstawie wykładu Prof. Jacka Woźniaka • Uniwersytet VIZJA w Warszawie</p>
+        <p style="margin-top: 0.5rem; font-size: 0.9rem;">Psychologia przedsiębiorczości i zarządzania • 2024/2025</p>
+    </footer>
+
+        <!-- ============================================ -->
+        <!-- SZCZEGÓŁOWE WYJAŚNIENIA KAŻDEGO KONCEPTU -->
+        <!-- ============================================ -->
+        <section class="detailed-explanations-section">
+            <div class="mind-map-section">
+                <h2 class="section-title">
+                    <span class="section-icon">📚</span>
+                    Szczegółowe Wyjaśnienia Każdego Konceptu
+                </h2>
+                <p style="text-align: center; color: var(--text-secondary); margin-bottom: 2rem;">
+                    Każdy koncept wyjaśniony krok po kroku używając technik: Metafor, Jak dla 5-latka, Technika Feynmana
+                </p>
+
+            <div class="explanation-card">
+                <div class="card-header">
+                    <div class="card-number" style="background: rgba(6, 182, 212, 0.2); color: var(--accent-cyan);">01</div>
+                    <h3 class="card-title">Definicja Coachingu - Odblokowanie Potencjału</h3>
+                    <span class="technique-badge badge-5yo">Jak dla 5-latka</span>
+                </div>
+                
+                <div class="explanation-content">
+                    <p class="definition-text"><strong>Coaching to odblokowanie potencjału osoby w celu maksymalizacji dokonań. Pomaganie w uczeniu się, nie nauczanie. Dialog bazujący na informacji zwrotnej. Proces umożliwiający uczenie i rozwój.</strong></p>
+                    
+                    <div class="metaphor-box">
+                        <h4>🎭 Metafora: Coaching jak trener sportowy</h4>
+                        <p>Wyobraź sobie trenera piłkarskiego. Nie gra za zawodnika - <strong>pomaga mu grać lepiej!</strong> Pokazuje, co robi dobrze, co poprawić, jak się rozwijać. Trener nie rozwiązuje problemu za zawodnika - pomaga mu znaleźć rozwiązanie.<br><br><strong>Coaching działa tak samo:</strong> Coach nie rozwiązuje problemu za klienta - pomaga mu znaleźć rozwiązanie i rozwijać się.</p>
+                    </div>
+                    
+                    <div class="five-yo-box">
+                        <h4>👶 Jak dla 5-latka</h4>
+                        <p>Wyobraź sobie, że uczysz się jeździć na rowerze, a mama Cię trzyma! 🚲<br><br>Mama nie jedzie za Ciebie - pomaga Ci, żebyś sam nauczył się jeździć! <strong>To właśnie jest coaching!</strong> Coach pomaga Ci, żebyś sam znalazł rozwiązanie i nauczył się!</p>
+                    </div>
+                    
+                    <div class="feynman-box">
+                        <h4>🧠 Technika Feynmana - Krok po kroku</h4>
+                        <ol style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li><strong>Krok 1: Definicja</strong> - Odblokowanie potencjału osoby w celu maksymalizacji dokonań. Jest raczej pomaganiem w uczeniu się niż nauczaniem.</li>
+                            <li><strong>Krok 2: Dialog</strong> - Bazuje na informacji zwrotnej. Proces umożliwiający uczenie i rozwój poprzez dialog i zadania praktyczne.</li>
+                            <li><strong>Krok 3: Kluczowe elementy</strong> - Proces (wiele działań), Cel (maksymalizacja dokonań), Rezultat (zmiana zachowań), Sposób (pomaganie w uczeniu się poprzez dialog).</li>
+                            <li><strong>Krok 4: Założenia</strong> - Każdy dorosły ma potencjał rozwojowy. Klient jest najlepszym ekspertem dla siebie. Klient ma dostateczne zasoby, aby się zmienić. Właściwe pytania pobudzają myślenie i działania.</li>
+                            <li><strong>Krok 5: Specyfika</strong> - Niskie sprocedurowanie, dostosowanie do kontekstu, koncentracja na zachowaniach (przyszłych), bazowanie na wkładzie klienta, dialog na zaufaniu i szacunku.</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="key-points">
+                        <h4>🎯 Kluczowe punkty do zapamiętania</h4>
+                        <ul style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li>Odblokowanie potencjału osoby</li>
+                            <li>Pomaganie w uczeniu się, nie nauczanie</li>
+                            <li>Dialog bazujący na informacji zwrotnej</li>
+                            <li>Założenia: każdy ma potencjał, klient jest ekspertem</li>
+                            <li>Niskie sprocedurowanie, dostosowanie do kontekstu</li>
+                            <li>Koncentracja na zachowaniach przyszłych</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="explanation-card">
+                <div class="card-header">
+                    <div class="card-number" style="background: rgba(6, 182, 212, 0.2); color: var(--accent-cyan);">02</div>
+                    <h3 class="card-title">Model GROW - Struktura Sesji Coachingowej</h3>
+                    <span class="technique-badge badge-feynman">Technika Feynmana</span>
+                </div>
+                
+                <div class="explanation-content">
+                    <p class="definition-text"><strong>G (Goal) = określenie celu sesji. R (Reality) = przegląd sytuacji bieżącej. O (Options) = przegląd pomysłów na zwiększenie efektywności. W (Way forward) = plan działania (co, kiedy, jak).</strong></p>
+                    
+                    <div class="metaphor-box">
+                        <h4>🎭 Metafora: GROW jak plan podróży</h4>
+                        <p>Wyobraź sobie, że planujesz podróże. <strong>G (Cel):</strong> Dokąd chcesz pojechać? (Rzym)<br><br><strong>R (Rzeczywistość):</strong> Gdzie jesteś teraz? (Warszawa)<br><br><strong>O (Opcje):</strong> Jak możesz się dostać? (Samolot, pociąg, autobus)<br><br><strong>W (Droga naprzód):</strong> Plan: lecę samolotem, 15 stycznia, o 10:00<br><br><strong>GROW działa tak samo!</strong> Cel → Rzeczywistość → Opcje → Plan!</p>
+                    </div>
+                    
+                    <div class="five-yo-box">
+                        <h4>👶 Jak dla 5-latka</h4>
+                        <p>Wyobraź sobie, że chcesz zbudować zamek z klocków! 🏰<br><br><strong>G (Cel):</strong> Chcę zbudować zamek!<br><br><strong>R (Rzeczywistość):</strong> Mam tylko 10 klocków<br><br><strong>O (Opcje):</strong> Mogę poprosić o więcej klocków lub zbudować mały zamek<br><br><strong>W (Plan):</strong> Poproszę mamę o więcej klocków i zbuduję duży zamek!<br><br><strong>To właśnie jest GROW!</strong></p>
+                    </div>
+                    
+                    <div class="feynman-box">
+                        <h4>🧠 Technika Feynmana - Krok po kroku</h4>
+                        <ol style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li><strong>Krok 1: G (Goal) - Cel</strong> - Określenie celu sesji, zdefiniowanie standardu efektywności. 'Co chcesz osiągnąć w tej sesji?'</li>
+                            <li><strong>Krok 2: R (Reality) - Rzeczywistość</strong> - Przegląd sytuacji bieżącej i porównanie jej z sytuacją pożądaną (celem). 'Gdzie jesteś teraz? Co się dzieje?'</li>
+                            <li><strong>Krok 3: O (Options) - Opcje</strong> - Przegląd pomysłów na zwiększenie efektywności i zmniejszenie różnicy pomiędzy stanem obecnym a pożądanym. 'Jakie masz opcje? Co możesz zrobić?'</li>
+                            <li><strong>Krok 4: W (Way forward) - Droga naprzód</strong> - Podsumowanie pomysłów i zaplanowanie konkretnych działań. Plan określa: co, kiedy, jak, w jakiej sytuacji zostanie zrobione.</li>
+                            <li><strong>Krok 5: Efekt</strong> - Klient sam znajduje rozwiązanie, coach pomaga poprzez pytania. Klient ma większe zaangażowanie w realizację planu, bo sam go stworzył.</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="key-points">
+                        <h4>🎯 Kluczowe punkty do zapamiętania</h4>
+                        <ul style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li>G: Cel sesji, standard efektywności</li>
+                            <li>R: Sytuacja bieżąca vs pożądana</li>
+                            <li>O: Pomysły na zwiększenie efektywności</li>
+                            <li>W: Plan działania (co, kiedy, jak)</li>
+                            <li>Klient sam znajduje rozwiązanie</li>
+                            <li>Większe zaangażowanie w realizację</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="explanation-card">
+                <div class="card-header">
+                    <div class="card-number" style="background: rgba(6, 182, 212, 0.2); color: var(--accent-cyan);">03</div>
+                    <h3 class="card-title">Coaching vs Inne Formy: Doradztwo, Konsulting, Terapia, Mentoring</h3>
+                    <span class="technique-badge badge-metaphor">Metafora</span>
+                </div>
+                
+                <div class="explanation-content">
+                    <p class="definition-text"><strong>Doradztwo = doradca wzbogaca wiedzę. Konsulting = konsultant rozwiązuje problem. Psychoterapia = przywrócenie równowagi. Mentoring = starszy przekazuje doświadczenie. Coaching = pomaganie w znalezieniu rozwiązania.</strong></p>
+                    
+                    <div class="metaphor-box">
+                        <h4>🎭 Metafora: Różne formy jak różne role</h4>
+                        <p><strong>Doradztwo:</strong> Jak nauczyciel - mówi Ci, jak to zrobić.<br><br><strong>Konsulting:</strong> Jak specjalista - robi to za Ciebie.<br><br><strong>Terapia:</strong> Jak lekarz - leczy problem.<br><br><strong>Mentoring:</strong> Jak starszy brat - mówi, jak on to robił.<br><br><strong>Coaching:</strong> Jak przyjaciel - pomaga Ci samemu znaleźć rozwiązanie!</p>
+                    </div>
+                    
+                    <div class="five-yo-box">
+                        <h4>👶 Jak dla 5-latka</h4>
+                        <p>Wyobraź sobie, że nie umiesz zawiązać butów! 👟<br><br><strong>Doradztwo:</strong> Mama mówi: 'Zrób pętlę i przewiąż!'<br><br><strong>Konsulting:</strong> Mama zawiązuje za Ciebie<br><br><strong>Terapia:</strong> Mama leczy, dlaczego nie umiesz<br><br><strong>Mentoring:</strong> Starszy brat mówi: 'Ja tak robiłem!'<br><br><strong>Coaching:</strong> Mama pyta: 'Jak myślisz, jak to zrobić?' i pomaga Ci samemu znaleźć sposób!</p>
+                    </div>
+                    
+                    <div class="feynman-box">
+                        <h4>🧠 Technika Feynmana - Krok po kroku</h4>
+                        <ol style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li><strong>Krok 1: Doradztwo</strong> - Doradca wzbogaca wiedzę klienta, udzielając informacji o które jest proszony. Aktywny przekaz wiedzy od doradcy do klienta.</li>
+                            <li><strong>Krok 2: Konsulting</strong> - Konsultant odpowiada za pomoc w zdiagnozowaniu i rozwiązaniu problemu organizacji. Uczenie jest efektem ubocznym. Konsultant jest odpowiedzialny za rozwiązanie.</li>
+                            <li><strong>Krok 3: Psychoterapia</strong> - Cel: przywrócenie równowagi psychicznej, emocjonalnej i międzyludzkiej osób z zaburzeniem. Pożądane rezultaty określa terapeuta na podstawie standardów.</li>
+                            <li><strong>Krok 4: Mentoring</strong> - Starszy doświadczeniem przekazuje doświadczenie, aktywnie udziela informacji i dzieli się wiedzą. Modelowanie zachowań przez mentora.</li>
+                            <li><strong>Krok 5: Coaching</strong> - Coach pomaga klientowi znaleźć rozwiązanie poprzez pytania. Klient jest odpowiedzialny za rozwiązanie. Coach nie doradza, nie leczy, nie modeluje - pomaga w odkrywaniu.</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="key-points">
+                        <h4>🎯 Kluczowe punkty do zapamiętania</h4>
+                        <ul style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li>Doradztwo: przekaz wiedzy</li>
+                            <li>Konsulting: konsultant rozwiązuje problem</li>
+                            <li>Terapia: przywrócenie równowagi</li>
+                            <li>Mentoring: przekaz doświadczenia</li>
+                            <li>Coaching: pomaganie w znalezieniu rozwiązania</li>
+                            <li>Coach: nie doradza, nie leczy, nie modeluje</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="explanation-card">
+                <div class="card-header">
+                    <div class="card-number" style="background: rgba(6, 182, 212, 0.2); color: var(--accent-cyan);">04</div>
+                    <h3 class="card-title">Rodzaje Coachingu: Biznesowy, Executive, Kariery, Życiowy</h3>
+                    <span class="technique-badge badge-5yo">Jak dla 5-latka</span>
+                </div>
+                
+                <div class="explanation-content">
+                    <p class="definition-text"><strong>Coaching biznesowy = główny nurt (umiejętności menedżerskie). Executive coaching = coaching zarządów. Coaching kariery = rozwój kariery. Coaching życiowy (life coaching) = różne sfery życia.</strong></p>
+                    
+                    <div class="metaphor-box">
+                        <h4>🎭 Metafora: Rodzaje coachingu jak różne pokoje</h4>
+                        <p><strong>Biznesowy:</strong> Jak pokój w biurze - o pracy.<br><br><strong>Executive:</strong> Jak gabinet prezesa - dla najważniejszych osób.<br><br><strong>Kariery:</strong> Jak biuro karier - o rozwoju zawodowym.<br><br><strong>Życiowy:</strong> Jak cały dom - o wszystkich sferach życia!</p>
+                    </div>
+                    
+                    <div class="five-yo-box">
+                        <h4>👶 Jak dla 5-latka</h4>
+                        <p>Wyobraź sobie, że masz różne zabawy! 🎮<br><br><strong>Biznesowy:</strong> Uczysz się grać w jedną grę (praca)<br><br><strong>Executive:</strong> Uczysz się grać w najważniejszą grę (dla szefów)<br><br><strong>Kariery:</strong> Uczysz się, jak być lepszym graczem<br><br><strong>Życiowy:</strong> Uczysz się grać w WSZYSTKIE gry (całe życie)!</p>
+                    </div>
+                    
+                    <div class="feynman-box">
+                        <h4>🧠 Technika Feynmana - Krok po kroku</h4>
+                        <ol style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li><strong>Krok 1: Coaching biznesowy</strong> - Główny nurt: umiejętności menedżerskie, przedstawiciele sprzedaży, średnia kadra. Cel: rozwój umiejętności w pracy. Często dyrektywny (coach może dawać rady).</li>
+                            <li><strong>Krok 2: Executive coaching</strong> - Coaching zarządów. Indywidualne sesje, całkowicie niedyrektywny (sterowany pytaniami). Wyższy wiek coachów (40+), doświadczenie biznesowe (8 lat), charyzma.</li>
+                            <li><strong>Krok 3: Coaching kariery</strong> - Temat: rozwój kariery i wypracowanie parametrów zmiany. Coach dostarcza wiedzy o rynkowych kontekstach, ocenia realność propozycji. Wykracza poza rolę coacha - ocenia i wartościuje.</li>
+                            <li><strong>Krok 4: Coaching życiowy (life coaching)</strong> - Dotyczy różnych sfer życia: rodzina, relacje, równowaga, duchowość, czas, praca, zdrowie. Odpowiada tradycyjnym obszarom wsparcia rozwoju osobistego.</li>
+                            <li><strong>Krok 5: Efektywność</strong> - Coaching ma lepsze efekty niż szkolenia grupowe (ð=0,36 vs 0,24). Najsilniej wpływa na efekty indywidualne (satysfakcja), potem zmienne afektywne, najsłabiej na umiejętności.</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="key-points">
+                        <h4>🎯 Kluczowe punkty do zapamiętania</h4>
+                        <ul style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li>Biznesowy: umiejętności menedżerskie, często dyrektywny</li>
+                            <li>Executive: zarządy, niedyrektywny, wyższy wiek coachów</li>
+                            <li>Kariery: rozwój kariery, coach ocenia realność</li>
+                            <li>Życiowy: wszystkie sfery życia</li>
+                            <li>Efektywność: lepsze niż szkolenia grupowe</li>
+                            <li>Najsilniej: efekty indywidualne, najsłabiej: umiejętności</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="explanation-card">
+                <div class="card-header">
+                    <div class="card-number" style="background: rgba(6, 182, 212, 0.2); color: var(--accent-cyan);">05</div>
+                    <h3 class="card-title">Kompetencje Coacha - Umiejętności Komunikacyjne i Zarządzanie Sobą</h3>
+                    <span class="technique-badge badge-feynman">Technika Feynmana</span>
+                </div>
+                
+                <div class="explanation-content">
+                    <p class="definition-text"><strong>Umiejętności komunikacyjne: aktywne słuchanie, trafne pytania. Zarządzanie sobą: skupienie, nieocenianie. Budowanie relacji: zaufanie, szacunek. Facylitowanie uczenia: docenianie, przepracowywanie porażek. Asertywność: ciekawość, uczciwość.</strong></p>
+                    
+                    <div class="metaphor-box">
+                        <h4>🎭 Metafora: Kompetencje coacha jak zestaw narzędzi</h4>
+                        <p>Wyobraź sobie, że coach to jak rzemieślnik z zestawem narzędzi. <strong>Słuchanie:</strong> Jak mikrofon - słyszy wszystko.<br><br><strong>Pytania:</strong> Jak klucz - otwierają drzwi do rozwiązania.<br><br><strong>Skupienie:</strong> Jak lupa - koncentruje się na kliencie.<br><br><strong>Nieocenianie:</strong> Jak lustro - odbija, nie ocenia.<br><br>Każde narzędzie jest ważne!</p>
+                    </div>
+                    
+                    <div class="five-yo-box">
+                        <h4>👶 Jak dla 5-latka</h4>
+                        <p>Wyobraź sobie, że coach to jak przyjaciel, który pomaga! 👂<br><br><strong>Słucha:</strong> Słucha, co mówisz (nie przerywa!)<br><br><strong>Pyta:</strong> Pyta, żebyś sam pomyślał<br><br><strong>Skupia się:</strong> Patrzy na Ciebie, nie na telefon<br><br><strong>Nie ocenia:</strong> Nie mówi 'to źle', tylko 'spróbuj inaczej'!<br><br><strong>To właśnie są kompetencje coacha!</strong></p>
+                    </div>
+                    
+                    <div class="feynman-box">
+                        <h4>🧠 Technika Feynmana - Krok po kroku</h4>
+                        <ol style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li><strong>Krok 1: Umiejętności komunikacyjne</strong> - Aktywne słuchanie (słyszenie między wierszami), trafne pytania (mocne pytania, które pobudzają myślenie), parafrazowanie (przeformułowanie na pozytywy).</li>
+                            <li><strong>Krok 2: Zarządzanie sobą</strong> - Skupienie się na kliencie i byciu tu-i-teraz, nieocenianie i nie wygłaszanie własnych opinii, zarządzanie własnymi emocjami i reakcjami.</li>
+                            <li><strong>Krok 3: Budowanie relacji</strong> - Zaufanie i wzajemny szacunek, otwarty dialog, etyczność (nie manipulacyjne), stworzenie bezpiecznego środowiska dla klienta.</li>
+                            <li><strong>Krok 4: Facylitowanie uczenia</strong> - Docenianie sukcesów, przepracowywanie porażek, stosowanie metafor, stawianie wyzwań, budowanie zaangażowania klienta.</li>
+                            <li><strong>Krok 5: Asertywność</strong> - Ciekawość, uczciwość, autentyczność, otwartość, szacunek dla klienta, gotowość do mówienia wprost trudnych informacji, wiara w potencjał klienta.</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="key-points">
+                        <h4>🎯 Kluczowe punkty do zapamiętania</h4>
+                        <ul style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li>Komunikacyjne: aktywne słuchanie, trafne pytania</li>
+                            <li>Zarządzanie sobą: skupienie, nieocenianie</li>
+                            <li>Budowanie relacji: zaufanie, szacunek</li>
+                            <li>Facylitowanie: docenianie, przepracowywanie porażek</li>
+                            <li>Asertywność: ciekawość, uczciwość, autentyczność</li>
+                            <li>Wiara w potencjał klienta</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            </div>
+        </section>
+</body>
+</html>

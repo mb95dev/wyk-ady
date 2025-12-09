@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wykład 4: Modele i Metody Szkoleń Grupowych - Mapa Myśli</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+        
+        :root {
+            --bg-primary: #0a0e17;
+            --bg-secondary: #111827;
+            --bg-card: #1a2332;
+            --accent-cyan: #06b6d4;
+            --accent-emerald: #10b981;
+            --accent-amber: #f59e0b;
+            --accent-rose: #f43f5e;
+            --accent-violet: #8b5cf6;
+            --accent-blue: #3b82f6;
+            --text-primary: #f1f5f9;
+            --text-secondary: #94a3b8;
+            --text-muted: #64748b;
+            --border-color: #334155;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Crimson Text', Georgia, serif;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            line-height: 1.7;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        
+        header {
+            text-align: center;
+            padding: 3rem 0;
+            background: linear-gradient(135deg, rgba(6, 182, 212, 0.1), rgba(139, 92, 246, 0.1));
+            border-bottom: 1px solid var(--border-color);
+            margin-bottom: 3rem;
+        }
+        
+        h1 {
+            font-size: 2.8rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, var(--accent-cyan), var(--accent-violet));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 0.5rem;
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            color: var(--text-secondary);
+            font-style: italic;
+        }
+        
+        .mind-map-section {
+            background: var(--bg-card);
+            border-radius: 16px;
+            padding: 2rem;
+            border: 1px solid var(--border-color);
+            position: relative;
+            overflow: hidden;
+            margin-bottom: 2rem;
+        }
+        
+        .mind-map-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 4px;
+            height: 100%;
+            background: linear-gradient(180deg, var(--accent-cyan), var(--accent-emerald));
+        }
+        
+        .section-title {
+            font-size: 1.6rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+        
+        .section-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.3rem;
+            background: rgba(6, 182, 212, 0.2);
+        }
+        
+        .tree {
+            padding-left: 1rem;
+        }
+        
+        .branch {
+            position: relative;
+            padding-left: 2rem;
+            margin-bottom: 1rem;
+        }
+        
+        .branch::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 1.5rem;
+            height: 100%;
+            border-left: 2px solid var(--border-color);
+            border-bottom: 2px solid var(--border-color);
+            border-radius: 0 0 0 8px;
+        }
+        
+        .branch:last-child::before {
+            height: 1rem;
+        }
+        
+        .branch-title {
+            font-weight: 600;
+            font-size: 1.1rem;
+            color: var(--accent-cyan);
+            margin-bottom: 0.5rem;
+        }
+        
+        .sub-branches {
+            margin-top: 0.75rem;
+            padding-left: 1rem;
+        }
+        
+        .sub-branch {
+            position: relative;
+            padding-left: 1.5rem;
+            margin-bottom: 0.5rem;
+            color: var(--text-secondary);
+        }
+        
+        .sub-branch::before {
+            content: '◆';
+            position: absolute;
+            left: 0;
+            color: var(--accent-amber);
+            font-size: 0.6rem;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: var(--text-muted);
+            border-top: 1px solid var(--border-color);
+            margin-top: 4rem;
+        }
+        
+        @media (max-width: 768px) {
+            h1 { font-size: 2rem; }
+            .container { padding: 1rem; }
+        }
+    
+        .explanation-card {
+            background: var(--bg-card);
+            border-radius: 16px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border: 1px solid var(--border-color);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .explanation-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+        }
+        
+        .card-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid var(--border-color);
+        }
+        
+        .card-number {
+            width: 50px;
+            height: 50px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'JetBrains Mono', monospace;
+            font-weight: 700;
+            font-size: 1.3rem;
+        }
+        
+        .card-title {
+            font-size: 1.4rem;
+            font-weight: 700;
+        }
+        
+        .technique-badge {
+            display: inline-block;
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-family: 'JetBrains Mono', monospace;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-left: auto;
+        }
+        
+        .badge-feynman { background: rgba(16, 185, 129, 0.2); color: var(--accent-emerald); }
+        .badge-metaphor { background: rgba(245, 158, 11, 0.2); color: var(--accent-amber); }
+        .badge-5yo { background: rgba(244, 63, 94, 0.2); color: var(--accent-rose); }
+        
+        .explanation-content {
+            font-size: 1.15rem;
+        }
+        
+        .definition-text {
+            font-size: 1.2rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .metaphor-box {
+            background: rgba(245, 158, 11, 0.1);
+            border-left: 4px solid var(--accent-amber);
+            padding: 1.25rem;
+            margin: 1.5rem 0;
+            border-radius: 0 12px 12px 0;
+        }
+        
+        .metaphor-box h4 {
+            color: var(--accent-amber);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-bottom: 0.5rem;
+        }
+        
+        .five-yo-box {
+            background: rgba(244, 63, 94, 0.1);
+            border-left: 4px solid var(--accent-rose);
+            padding: 1.25rem;
+            margin: 1.5rem 0;
+            border-radius: 0 12px 12px 0;
+        }
+        
+        .five-yo-box h4 {
+            color: var(--accent-rose);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-bottom: 0.5rem;
+        }
+        
+        .feynman-box {
+            background: rgba(16, 185, 129, 0.1);
+            border-left: 4px solid var(--accent-emerald);
+            padding: 1.25rem;
+            margin: 1.5rem 0;
+            border-radius: 0 12px 12px 0;
+        }
+        
+        .feynman-box h4 {
+            color: var(--accent-emerald);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-bottom: 0.5rem;
+        }
+        
+        .feynman-box ol {
+            margin-top: 0.75rem;
+        }
+        
+        .key-points {
+            background: rgba(6, 182, 212, 0.1);
+            border-radius: 12px;
+            padding: 1.25rem;
+            margin-top: 1.5rem;
+        }
+        
+        .key-points h4 {
+            color: var(--accent-cyan);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-bottom: 0.75rem;
+        }
+        
+        .key-points ul {
+            list-style: none;
+        }
+        
+        .key-points li {
+            position: relative;
+            padding-left: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .key-points li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--accent-emerald);
+        }
+        
+        .detailed-explanations-section {
+            margin-top: 3rem;
+        }
+</style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>📚 Wykład 4: Modele i Metody Szkoleń Grupowych</h1>
+            <p class="subtitle">Szkolenia adaptacyjne i rozwojowe • Prof. Jacek Woźniak</p>
+        </div>
+    </header>
+    
+    <div class="container">
+
+        <div class="mind-map-section">
+            <h2 class="section-title">
+                <span class="section-icon">📚</span>
+                STRUKTURA WYKŁAD 4
+            </h2>
+            
+            <div class="tree">
+
+                <div class="branch">
+                    <div class="branch-title">1. 🎯 Definicja Szkoleń</div>
+                    <div class="sub-branches">
+                        <div class="sub-branch">Działania edukacyjne prowadzone w organizacji</div>
+                        <div class="sub-branch">Cel: rozwój kadry przedsiębiorstwa</div>
+                        <div class="sub-branch">Brak ryzyka, zorganizowane, według programu, przez trenera</div>
+                        <div class="sub-branch">Narzędzie HR wpływające na wyniki</div>
+                    </div>
+                </div>
+
+                <div class="branch">
+                    <div class="branch-title">2. 📋 Typy Szkoleń</div>
+                    <div class="sub-branches">
+                        <div class="sub-branch">Przygotowujące do pracy: instruktaż, certyfikowane, precyzyjne cele</div>
+                        <div class="sub-branch">Rozwijające: metody aktywne, dyskusje, słabo zdefiniowane cele</div>
+                        <div class="sub-branch">Różne sposoby uczenia się i cele</div>
+                    </div>
+                </div>
+
+                <div class="branch">
+                    <div class="branch-title">3. 🔄 Trzy Modele Procesu Szkoleniowego</div>
+                    <div class="sub-branches">
+                        <div class="sub-branch">Model luki szkoleniowej: likwidacja zdiagnozowanego problemu</div>
+                        <div class="sub-branch">Model organizacji uczącej się: wzrost kompetencji</div>
+                        <div class="sub-branch">Model nauki na życzenie: uczestnik sam określa czego chce się uczyć</div>
+                    </div>
+                </div>
+
+                <div class="branch">
+                    <div class="branch-title">4. 🔍 Analiza Potrzeb Szkoleniowych</div>
+                    <div class="sub-branches">
+                        <div class="sub-branch">Identyfikacja luki kompetencyjnej</div>
+                        <div class="sub-branch">Metody: obserwacja, wywiady, ankiety, analiza dokumentacji</div>
+                        <div class="sub-branch">Źródła: informatorzy, badania, uczestnicy, otoczenie</div>
+                        <div class="sub-branch">Oddzielenie problemów szkoleniowych od innych (procedury, motywacja)</div>
+                    </div>
+                </div>
+
+                <div class="branch">
+                    <div class="branch-title">5. 🎭 Metody Aktywne</div>
+                    <div class="sub-branches">
+                        <div class="sub-branch">Symulacje: działanie w rzeczywistości szkoleniowej</div>
+                        <div class="sub-branch">Gry symulacyjne: wyraźne etapy, punktacja, rywalizacja</div>
+                        <div class="sub-branch">Analiza przypadków: opis sytuacji do analizy i decyzji</div>
+                        <div class="sub-branch">Action Learning: projekty w naturalnych warunkach</div>
+                        <div class="sub-branch">Scenki (role playing): symulowane rozmowy</div>
+                        <div class="sub-branch">Outdoor: ćwiczenia wymagające wysiłku fizycznego</div>
+                    </div>
+                </div>
+
+                <div class="branch">
+                    <div class="branch-title">6. 📊 Ocena Efektów (Kirkpatrick)</div>
+                    <div class="sub-branches">
+                        <div class="sub-branch">Poziom 1: Reakcja (opinie uczestników)</div>
+                        <div class="sub-branch">Poziom 2: Nauka (wiedza i umiejętności)</div>
+                        <div class="sub-branch">Poziom 3: Transfer (zastosowanie w pracy)</div>
+                        <div class="sub-branch">Poziom 4: Wynik organizacyjny (wskaźniki firmy)</div>
+                    </div>
+                </div>
+
+                <div class="branch">
+                    <div class="branch-title">7. 💰 ROI Szkoleń (Phillips)</div>
+                    <div class="sub-branches">
+                        <div class="sub-branch">5 pytań Phillipsa do uczestników</div>
+                        <div class="sub-branch">Koszty: bezpośrednie i pośrednie</div>
+                        <div class="sub-branch">Zyski: przyrost sprzedaży, brak rotacji, wzrost produktywności</div>
+                        <div class="sub-branch">ROI = (zyski - koszty) / koszty × 100%</div>
+                    </div>
+                </div>
+
+                <div class="branch">
+                    <div class="branch-title">8. 💻 E-learning</div>
+                    <div class="sub-branches">
+                        <div class="sub-branch">Wykorzystanie technologii teleinformatycznych</div>
+                        <div class="sub-branch">3J: Just in time, Just for me, Just enough</div>
+                        <div class="sub-branch">Narzędzia: kursy samokształceniowe, interakcyjne, Web 2.0</div>
+                        <div class="sub-branch">Technology Acceptance Model (TAM): użyteczność i łatwość użycia</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <p>Mapa myśli stworzona na podstawie wykładu Prof. Jacka Woźniaka • Uniwersytet VIZJA w Warszawie</p>
+        <p style="margin-top: 0.5rem; font-size: 0.9rem;">Psychologia przedsiębiorczości i zarządzania • 2024/2025</p>
+    </footer>
+
+        <!-- ============================================ -->
+        <!-- SZCZEGÓŁOWE WYJAŚNIENIA KAŻDEGO KONCEPTU -->
+        <!-- ============================================ -->
+        <section class="detailed-explanations-section">
+            <div class="mind-map-section">
+                <h2 class="section-title">
+                    <span class="section-icon">📚</span>
+                    Szczegółowe Wyjaśnienia Każdego Konceptu
+                </h2>
+                <p style="text-align: center; color: var(--text-secondary); margin-bottom: 2rem;">
+                    Każdy koncept wyjaśniony krok po kroku używając technik: Metafor, Jak dla 5-latka, Technika Feynmana
+                </p>
+
+            <div class="explanation-card">
+                <div class="card-header">
+                    <div class="card-number" style="background: rgba(6, 182, 212, 0.2); color: var(--accent-cyan);">01</div>
+                    <h3 class="card-title">Dwa Typy Szkoleń: Przygotowujące vs Rozwijające</h3>
+                    <span class="technique-badge badge-5yo">Jak dla 5-latka</span>
+                </div>
+                
+                <div class="explanation-content">
+                    <p class="definition-text"><strong>Szkolenia przygotowujące = instruktaż, precyzyjne cele, certyfikowane. Szkolenia rozwijające = metody aktywne, słabo zdefiniowane cele, dotyczą umiejętności współpracy z ludźmi.</strong></p>
+                    
+                    <div class="metaphor-box">
+                        <h4>🎭 Metafora: Przygotowujące vs Rozwijające jak nauka</h4>
+                        <p><strong>Przygotowujące:</strong> Jak uczenie się przepisu krok po kroku - precyzyjne instrukcje, wiesz dokładnie, co robić.<br><br><strong>Rozwijające:</strong> Jak uczenie się, jak rozmawiać z kolegami - nie ma jednego przepisu, musisz się uczyć przez doświadczenie i dyskusje.</p>
+                    </div>
+                    
+                    <div class="five-yo-box">
+                        <h4>👶 Jak dla 5-latka</h4>
+                        <p>Wyobraź sobie, że uczysz się dwóch rzeczy! 📚<br><br><strong>Przygotowujące:</strong> Uczysz się liczyć: 1, 2, 3... - dokładnie wiesz, co robić!<br><br><strong>Rozwijające:</strong> Uczysz się, jak być przyjacielem - nie ma jednego przepisu, uczysz się przez rozmowy i zabawę!<br><br>Przygotowujące = dokładne instrukcje, Rozwijające = uczenie przez doświadczenie!</p>
+                    </div>
+                    
+                    <div class="feynman-box">
+                        <h4>🧠 Technika Feynmana - Krok po kroku</h4>
+                        <ol style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li><strong>Krok 1: Szkolenia przygotowujące</strong> - Uzupełniają skodyfikowaną wiedzę i umiejętności (instruktaż). Często certyfikowane, mają precyzyjnie określone cele i zakres treści. Metoda: instruktaż krok po kroku.</li>
+                            <li><strong>Krok 2: Szkolenia rozwijające</strong> - Doskonalą umiejętności i postawy potrzebne w działaniu (zwykle współpraca z ludźmi). Mają słabo zdefiniowane cele, dotyczą trudnych sytuacji. Metoda: dyskusje bazujące na doświadczeniu (metody aktywne).</li>
+                            <li><strong>Krok 3: Różnice</strong> - Przygotowujące: instrukcje, certyfikaty, precyzyjne cele. Rozwijające: dyskusje, doświadczenie, słabo zdefiniowane cele.</li>
+                            <li><strong>Krok 4: Co jest trudne w pracy?</strong> - Zwykle ludzie! Więc szkolenia rozwijające dotyczą umiejętności współpracy z ludźmi w konkretnych sytuacjach trudnych.</li>
+                            <li><strong>Krok 5: Dla psychologów</strong> - Psychologowie w organizacjach robią głównie szkolenia rozwijające - wymagają identyfikacji trudnych sytuacji i pracy wokół nich.</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="key-points">
+                        <h4>🎯 Kluczowe punkty do zapamiętania</h4>
+                        <ul style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li>Przygotowujące: instruktaż, certyfikaty, precyzyjne cele</li>
+                            <li>Rozwijające: metody aktywne, dyskusje, słabo zdefiniowane cele</li>
+                            <li>Przygotowujące: skodyfikowana wiedza</li>
+                            <li>Rozwijające: umiejętności współpracy z ludźmi</li>
+                            <li>W pracy najtrudniejsze są ludzie!</li>
+                            <li>Psychologowie robią głównie szkolenia rozwijające</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="explanation-card">
+                <div class="card-header">
+                    <div class="card-number" style="background: rgba(6, 182, 212, 0.2); color: var(--accent-cyan);">02</div>
+                    <h3 class="card-title">Trzy Modele Procesu Szkoleniowego</h3>
+                    <span class="technique-badge badge-metaphor">Metafora</span>
+                </div>
+                
+                <div class="explanation-content">
+                    <p class="definition-text"><strong>Model luki szkoleniowej = likwidacja problemu (reaktywny). Model organizacji uczącej się = wzrost kompetencji (aktywny). Model nauki na życzenie = uczestnik sam określa, czego chce się uczyć.</strong></p>
+                    
+                    <div class="metaphor-box">
+                        <h4>🎭 Metafora: Modele jak style leczenia</h4>
+                        <p><strong>Model luki:</strong> Jak lekarz - przychodzisz z problemem, on go naprawia.<br><br><strong>Model organizacji uczącej się:</strong> Jak siłownia - regularnie trenujesz, żeby być silniejszym.<br><br><strong>Model na życzenie:</strong> Jak biblioteka - sam wybierasz, czego chcesz się uczyć.</p>
+                    </div>
+                    
+                    <div class="five-yo-box">
+                        <h4>👶 Jak dla 5-latka</h4>
+                        <p>Wyobraź sobie trzy sposoby uczenia się! 🎓<br><br><strong>Model luki:</strong> Coś jest złe, naprawiamy to!<br><br><strong>Model organizacji:</strong> Uczymy się, żeby być lepszymi!<br><br><strong>Model na życzenie:</strong> Uczymy się tego, co CHCEMY!<br><br>Luka = naprawiamy, Organizacja = rozwijamy, Na życzenie = wybieramy!</p>
+                    </div>
+                    
+                    <div class="feynman-box">
+                        <h4>🧠 Technika Feynmana - Krok po kroku</h4>
+                        <ol style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li><strong>Krok 1: Model luki szkoleniowej</strong> - Reaktywny: likwidacja zdiagnozowanego problemu. Analiza potrzeb → cele → planowanie → realizacja → ocena. Szkolenie jest lekarstwem na problem.</li>
+                            <li><strong>Krok 2: Model organizacji uczącej się</strong> - Aktywny: wzrost kompetencji. Organizacja określa, jakie kompetencje są potrzebne, i szkoli wszystkich. Cel: osiągnięcie założonego poziomu kompetencji.</li>
+                            <li><strong>Krok 3: Model nauki na życzenie</strong> - Uczestnik sam określa, czego chce się uczyć. Analizę potrzeb zastępują życzenia szkoleniowe. E-learning: 3J (just in time, just for me, just enough).</li>
+                            <li><strong>Krok 4: Różnice</strong> - Luka: reaktywny, likwidacja problemu. Organizacja: aktywny, wzrost kompetencji. Na życzenie: uczestnik decyduje.</li>
+                            <li><strong>Krok 5: Skąpe vs hojne</strong> - Luka: nadmiar szkolenia jest szkodliwy. Organizacja: nadmiar niepotrzebny, ale nieszkodliwy. Na życzenie: hojne podejście (często nieefektywne).</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="key-points">
+                        <h4>🎯 Kluczowe punkty do zapamiętania</h4>
+                        <ul style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li>Luka: reaktywny, likwidacja problemu</li>
+                            <li>Organizacja: aktywny, wzrost kompetencji</li>
+                            <li>Na życzenie: uczestnik decyduje</li>
+                            <li>Luka: nadmiar szkodliwy</li>
+                            <li>Organizacja: nadmiar nieszkodliwy</li>
+                            <li>Na życzenie: hojne (często nieefektywne)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="explanation-card">
+                <div class="card-header">
+                    <div class="card-number" style="background: rgba(6, 182, 212, 0.2); color: var(--accent-cyan);">03</div>
+                    <h3 class="card-title">Analiza Potrzeb Szkoleniowych - NIE Życzeń!</h3>
+                    <span class="technique-badge badge-feynman">Technika Feynmana</span>
+                </div>
+                
+                <div class="explanation-content">
+                    <p class="definition-text"><strong>Potrzeba szkoleniowa ≠ chęć szkoleniowa! Potrzeba = to, czego ludzie FAKTYCZNIE potrzebują do dobrej pracy. Chęć = to, co jest modne lub wydaje się poprawić sytuację.</strong></p>
+                    
+                    <div class="metaphor-box">
+                        <h4>🎭 Metafora: Potrzeba vs Chęć jak lekarz</h4>
+                        <p>Wyobraź sobie, że jesteś chory. <strong>Chcesz</strong> słodycze (bo są smaczne). Ale <strong>potrzebujesz</strong> lekarstwa (żeby wyzdrowieć).<br><br>Lekarz daje Ci lekarstwo, nie słodycze! Tak samo w szkoleniach - dajemy to, czego potrzebują, nie to, czego chcą.</p>
+                    </div>
+                    
+                    <div class="five-yo-box">
+                        <h4>👶 Jak dla 5-latka</h4>
+                        <p>Wyobraź sobie, że chcesz słodycze, ale potrzebujesz warzyw! 🥕<br><br>Mama daje Ci warzywa, bo są zdrowe - to właśnie jest <strong>potrzeba</strong>! Słodycze to <strong>chęć</strong> - są smaczne, ale nie zdrowe!<br><br>W szkoleniach: dajemy to, co potrzebne, nie to, co chcą!</p>
+                    </div>
+                    
+                    <div class="feynman-box">
+                        <h4>🧠 Technika Feynmana - Krok po kroku</h4>
+                        <ol style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li><strong>Krok 1: Różnica</strong> - Potrzeba szkoleniowa = to, czego ludzie faktycznie potrzebują do dobrej pracy. Chęć szkoleniowa = to, co chcieliby się nauczyć (często modne rzeczy).</li>
+                            <li><strong>Krok 2: Metody badania</strong> - Obserwacja pracy, wywiady ('podaj przykład trudnej sytuacji'), ankiety z pytaniami otwartymi, analiza dokumentacji, wywiady z dobrymi informatorami.</li>
+                            <li><strong>Krok 3: Nie życzenia!</strong> - Jeśli pytamy 'czego chcesz się nauczyć?', badamy życzenia, nie potrzeby. Ludzie chcą modnych rzeczy, nie tego, czego potrzebują.</li>
+                            <li><strong>Krok 4: Oddzielenie problemów</strong> - Ludzie źle pracują z 2 powodów: nie umieją (szkolenie pomoże) lub im zabraniają/procedury (szkolenie nie pomoże). Trzeba to oddzielić!</li>
+                            <li><strong>Krok 5: Metody</strong> - Obserwacja + wywiad z uczestnikiem + wywiad z otoczeniem = pełny obraz. Nie wystarczy jedna metoda - trzeba łączyć, żeby uzupełniać 'dziury'.</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="key-points">
+                        <h4>🎯 Kluczowe punkty do zapamiętania</h4>
+                        <ul style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li>Potrzeba ≠ chęć!</li>
+                            <li>Potrzeba: to, czego faktycznie potrzebują</li>
+                            <li>Chęć: to, co jest modne</li>
+                            <li>Metody: obserwacja, wywiady, ankiety</li>
+                            <li>Nie pytamy 'czego chcesz się nauczyć?'</li>
+                            <li>Trzeba oddzielić: nie umieją vs im zabraniają</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="explanation-card">
+                <div class="card-header">
+                    <div class="card-number" style="background: rgba(6, 182, 212, 0.2); color: var(--accent-cyan);">04</div>
+                    <h3 class="card-title">Metody Aktywne: Symulacje, Gry, Scenki</h3>
+                    <span class="technique-badge badge-5yo">Jak dla 5-latka</span>
+                </div>
+                
+                <div class="explanation-content">
+                    <p class="definition-text"><strong>Metody aktywne = uczenie przez doświadczenie. Symulacje = działanie w rzeczywistości szkoleniowej. Gry = symulacje z etapami i punktacją. Scenki = symulowane rozmowy.</strong></p>
+                    
+                    <div class="metaphor-box">
+                        <h4>🎭 Metafora: Metody aktywne jak nauka pływania</h4>
+                        <p>Nie nauczysz się pływać, czytając książkę! Musisz wejść do wody i spróbować. <strong>Metody aktywne działają tak samo:</strong> nie uczysz się przez wykład, tylko przez działanie - symulacje, gry, scenki. Uczysz się przez doświadczenie!</p>
+                    </div>
+                    
+                    <div class="five-yo-box">
+                        <h4>👶 Jak dla 5-latka</h4>
+                        <p>Wyobraź sobie, że uczysz się jeździć na rowerze! 🚲<br><br>Nie nauczysz się, czytając książkę - musisz usiąść na rower i próbować! <strong>To właśnie są metody aktywne!</strong> Uczysz się przez działanie, nie przez czytanie!<br><br>Symulacje = jak jazda na rowerze, Gry = jak wyścig, Scenki = jak rozmowa z kolegą!</p>
+                    </div>
+                    
+                    <div class="feynman-box">
+                        <h4>🧠 Technika Feynmana - Krok po kroku</h4>
+                        <ol style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li><strong>Krok 1: Symulacje</strong> - Działanie w rzeczywistości szkoleniowej odpowiada działaniom w sytuacji rzeczywistej. Uczestnicy zdobywają doświadczenie, potem omawiają wnioski dla działania rzeczywistego.</li>
+                            <li><strong>Krok 2: Gry symulacyjne</strong> - Symulacje z wyraźnymi etapami, punktacją, rywalizacją. Działania w następnym etapie zależą od wyników poprzednich. Element losowy mniejszy niż strategia.</li>
+                            <li><strong>Krok 3: Scenki (role playing)</strong> - Symulowane rozmowy odgrywane przez uczestników. Mogą być przerywane do analizy. Omówienie: cele, plany, działania, interpretacje.</li>
+                            <li><strong>Krok 4: Analiza przypadków</strong> - Opis sytuacji do analizy i decyzji. Uczestnicy rozpoznają kryteria decyzyjne, stosują wiedzę do niepełnych sytuacji.</li>
+                            <li><strong>Krok 5: Action Learning</strong> - Projekty w naturalnych warunkach wspomagane przez analizy i planowanie. Koszty porażek ograniczone przez wsparcie.</li>
+                            <li><strong>Krok 6: Outdoor</strong> - Ćwiczenia wymagające wysiłku fizycznego. Łatwość wywołania silnych emocji, lepsze zapamiętanie dzięki emocjom przy zmęczeniu.</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="key-points">
+                        <h4>🎯 Kluczowe punkty do zapamiętania</h4>
+                        <ul style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li>Symulacje: działanie w rzeczywistości szkoleniowej</li>
+                            <li>Gry: etapy, punktacja, rywalizacja</li>
+                            <li>Scenki: symulowane rozmowy</li>
+                            <li>Analiza przypadków: opis sytuacji do decyzji</li>
+                            <li>Action Learning: projekty w naturalnych warunkach</li>
+                            <li>Outdoor: wysiłek fizyczny, silne emocje</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="explanation-card">
+                <div class="card-header">
+                    <div class="card-number" style="background: rgba(6, 182, 212, 0.2); color: var(--accent-cyan);">05</div>
+                    <h3 class="card-title">Ocena Efektów Szkoleń - Kirkpatrick (4 Poziomy)</h3>
+                    <span class="technique-badge badge-feynman">Technika Feynmana</span>
+                </div>
+                
+                <div class="explanation-content">
+                    <p class="definition-text"><strong>Poziom 1: Reakcja (opinie uczestników). Poziom 2: Nauka (wiedza i umiejętności). Poziom 3: Transfer (zastosowanie w pracy). Poziom 4: Wynik organizacyjny (wskaźniki firmy).</strong></p>
+                    
+                    <div class="metaphor-box">
+                        <h4>🎭 Metafora: 4 poziomy jak 4 piętra budynku</h4>
+                        <p>Wyobraź sobie 4-piętrowy budynek. <strong>Parter (1):</strong> Czy ludziom się podobało? <strong>I piętro (2):</strong> Czy się nauczyli? <strong>II piętro (3):</strong> Czy używają tego w pracy? <strong>III piętro (4):</strong> Czy firma ma z tego korzyści?<br><br>Wszystkie piętra są ważne, ale najwyższe (4) jest najważniejsze!</p>
+                    </div>
+                    
+                    <div class="five-yo-box">
+                        <h4>👶 Jak dla 5-latka</h4>
+                        <p>Wyobraź sobie, że uczysz się rysować! 🎨<br><br><strong>Poziom 1:</strong> Czy Ci się podobało? 😊<br><br><strong>Poziom 2:</strong> Czy umiesz rysować? ✏️<br><br><strong>Poziom 3:</strong> Czy rysujesz w domu? 🏠<br><br><strong>Poziom 4:</strong> Czy Twoje rysunki są piękne? 🖼️<br><br>Wszystkie poziomy są ważne!</p>
+                    </div>
+                    
+                    <div class="feynman-box">
+                        <h4>🧠 Technika Feynmana - Krok po kroku</h4>
+                        <ol style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li><strong>Krok 1: Poziom 1 - Reakcja</strong> - Badanie opinii uczestników (ankieta na zakończenie). 86%-100% organizacji bada ten poziom. Tanim prognostykiem efektów poziomu 3.</li>
+                            <li><strong>Krok 2: Poziom 2 - Nauka</strong> - Badanie wiedzy i umiejętności (test na zakończenie). 71%-90% szkoleń technicznych bada ten poziom. Pokazuje, co słabo opanowane.</li>
+                            <li><strong>Krok 3: Poziom 3 - Transfer</strong> - Badanie zastosowania w pracy (ankiety, obserwacje). Tylko 11%-31% szkoleń bada ten poziom. Pomaga rozpoznać bariery dla transferu.</li>
+                            <li><strong>Krok 4: Poziom 4 - Wynik organizacyjny</strong> - Zmiana wskaźników firmy (obserwacja wskaźników). Tylko 6%-17% szkoleń bada ten poziom. Argument za sensownością szkolenia.</li>
+                            <li><strong>Krok 5: Praktyka</strong> - W Polsce poziom 1 i 2 wymusza Europejski Fundusz Społeczny. Pełna analiza efektów jest rzadka - droga i niepewna. Szkolenia rzadko mają jedynie cel interwencyjny.</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="key-points">
+                        <h4>🎯 Kluczowe punkty do zapamiętania</h4>
+                        <ul style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li>Poziom 1: Reakcja (86%-100% organizacji bada)</li>
+                            <li>Poziom 2: Nauka (71%-90% szkoleń technicznych bada)</li>
+                            <li>Poziom 3: Transfer (tylko 11%-31% bada)</li>
+                            <li>Poziom 4: Wynik organizacyjny (tylko 6%-17% bada)</li>
+                            <li>W Polsce: poziom 1 i 2 wymusza EFS</li>
+                            <li>Pełna analiza rzadka - droga i niepewna</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="explanation-card">
+                <div class="card-header">
+                    <div class="card-number" style="background: rgba(6, 182, 212, 0.2); color: var(--accent-cyan);">06</div>
+                    <h3 class="card-title">ROI Szkoleń - Metodyka Phillipsa</h3>
+                    <span class="technique-badge badge-feynman">Technika Feynmana</span>
+                </div>
+                
+                <div class="explanation-content">
+                    <p class="definition-text"><strong>ROI = (zyski - koszty) / koszty × 100%. 5 pytań Phillipsa do uczestników: co zmieniło się, własne osiągnięcia, korzyści finansowe, procent przypisany szkoleniu, poziom wiarygodności.</strong></p>
+                    
+                    <div class="metaphor-box">
+                        <h4>🎭 Metafora: ROI jak kalkulator</h4>
+                        <p>Wyobraź sobie, że kupujesz telefon za 1000 zł. Po miesiącu sprzedajesz go za 1500 zł. Zysk = 500 zł. ROI = (1500-1000)/1000 × 100% = 50%!<br><br><strong>ROI szkoleń działa tak samo:</strong> Koszty szkolenia vs zyski z lepszej pracy. Jeśli zyski > koszty, ROI jest dodatni!</p>
+                    </div>
+                    
+                    <div class="five-yo-box">
+                        <h4>👶 Jak dla 5-latka</h4>
+                        <p>Wyobraź sobie, że kupujesz cukierka za 1 zł i sprzedajesz go za 2 zł! 🍬<br><br>Zysk = 1 zł, ROI = (2-1)/1 × 100% = 100%!<br><br><strong>ROI szkoleń:</strong> Wydajesz pieniądze na szkolenie, a potem pracownik lepiej pracuje i zarabiasz więcej pieniędzy!</p>
+                    </div>
+                    
+                    <div class="feynman-box">
+                        <h4>🧠 Technika Feynmana - Krok po kroku</h4>
+                        <ol style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li><strong>Krok 1: Koszty</strong> - Bezpośrednie: przygotowanie, prowadzenie, ewaluacja, zakwaterowanie, wyżywienie. Pośrednie: nieobecność w pracy, niewykorzystane miejsce, czas dojazdu.</li>
+                            <li><strong>Krok 2: Zyski</strong> - Przyrost sprzedaży przez 3 miesiące, brak kosztów rotacji (rekrutacja + szkolenie + adaptacja), wzrost CSI (zadowolenia klientów), wzrost produktywności.</li>
+                            <li><strong>Krok 3: 5 pytań Phillipsa</strong> - Co zmieniło się w pracy? Własne osiągnięcia? Korzyści finansowe? Procent przypisany szkoleniu? Poziom wiarygodności?</li>
+                            <li><strong>Krok 4: Problem</strong> - Czy uczestnik jest w stanie dostrzec zmiany? Czy wartości są zawyżone? Trzeba triangulować (sprawdzać z różnych źródeł) i konserwatywnie obniżać szacunki.</li>
+                            <li><strong>Krok 5: Formuła</strong> - ROI = (zyski - koszty) / koszty × 100%. Jeśli ROI > 0, szkolenie się opłaca. Jeśli ROI < 0, szkolenie nie opłaca się.</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="key-points">
+                        <h4>🎯 Kluczowe punkty do zapamiętania</h4>
+                        <ul style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li>ROI = (zyski - koszty) / koszty × 100%</li>
+                            <li>Koszty: bezpośrednie + pośrednie</li>
+                            <li>Zyski: przyrost sprzedaży, brak rotacji, wzrost CSI</li>
+                            <li>5 pytań Phillipsa do uczestników</li>
+                            <li>Problem: czy uczestnik widzi zmiany? Czy zawyża?</li>
+                            <li>Trzeba triangulować i konserwatywnie obniżać szacunki</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="explanation-card">
+                <div class="card-header">
+                    <div class="card-number" style="background: rgba(6, 182, 212, 0.2); color: var(--accent-cyan);">07</div>
+                    <h3 class="card-title">E-learning - 3J i Technology Acceptance Model</h3>
+                    <span class="technique-badge badge-metaphor">Metafora</span>
+                </div>
+                
+                <div class="explanation-content">
+                    <p class="definition-text"><strong>E-learning = wykorzystanie technologii teleinformatycznych. 3J: Just in time (właśnie wtedy), Just for me (dla mnie), Just enough (wystarczająco). TAM: użyteczność i łatwość użycia decydują o intencji użycia.</strong></p>
+                    
+                    <div class="metaphor-box">
+                        <h4>🎭 Metafora: E-learning jak Netflix</h4>
+                        <p>Wyobraź sobie Netflix. <strong>Just in time:</strong> Oglądasz film, kiedy chcesz (nie w określonym czasie). <strong>Just for me:</strong> Wybierasz film dla siebie (nie dla wszystkich). <strong>Just enough:</strong> Oglądasz tyle, ile potrzebujesz (nie cały sezon od razu).<br><br><strong>E-learning działa tak samo!</strong> Uczysz się, kiedy chcesz, czego chcesz, ile potrzebujesz.</p>
+                    </div>
+                    
+                    <div class="five-yo-box">
+                        <h4>👶 Jak dla 5-latka</h4>
+                        <p>Wyobraź sobie, że masz tablet z bajkami! 📱<br><br><strong>Just in time:</strong> Oglądasz, kiedy chcesz!<br><br><strong>Just for me:</strong> Wybierasz bajkę dla siebie!<br><br><strong>Just enough:</strong> Oglądasz tyle, ile chcesz!<br><br><strong>To właśnie jest e-learning!</strong> Uczysz się przez tablet, kiedy chcesz, czego chcesz, ile potrzebujesz!</p>
+                    </div>
+                    
+                    <div class="feynman-box">
+                        <h4>🧠 Technika Feynmana - Krok po kroku</h4>
+                        <ol style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li><strong>Krok 1: 3J</strong> - Just in time (właśnie wtedy, gdy potrzebujesz), Just for me (dostosowane do Ciebie), Just enough (wystarczająco, nie za dużo). Obietnica e-learningu: hojne podejście, ale często nieefektywne.</li>
+                            <li><strong>Krok 2: Ograniczenia</strong> - Firmy wprowadzają ograniczenia: hasła dostępu (kierownik akceptuje), dostęp w godzinach pracy ograniczony, dostęp do szkoleń incydentalnych (5-10 min) nieograniczony.</li>
+                            <li><strong>Krok 3: TAM (Technology Acceptance Model)</strong> - Intencja użycia zależy od postrzeganej użyteczności i postrzeganej łatwości użycia. Model wyjaśnia 2/3 zmienności w intencji użycia, ale tylko 13% w faktycznym użyciu.</li>
+                            <li><strong>Krok 4: Sukces e-learningu</strong> - Wymaga: umiejętności zarządzania czasem, dyscypliny, zdolności do koncentracji, preferencji do samodzielnego studiowania. Dla używania istotny: nawał pracy i motywacja.</li>
+                            <li><strong>Krok 5: Szkolenia hybrydowe</strong> - Łączą elementy e-learningu i szkoleń tradycyjnych. E-learning wspomaga uczenie przed i po szkoleniu. Najbardziej efektywne podejście.</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="key-points">
+                        <h4>🎯 Kluczowe punkty do zapamiętania</h4>
+                        <ul style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li>3J: Just in time, Just for me, Just enough</li>
+                            <li>TAM: użyteczność + łatwość użycia = intencja użycia</li>
+                            <li>Hojne podejście często nieefektywne - firmy wprowadzają ograniczenia</li>
+                            <li>Sukces wymaga: zarządzania czasem, dyscypliny, koncentracji</li>
+                            <li>Szkolenia hybrydowe: e-learning + tradycyjne = najbardziej efektywne</li>
+                            <li>E-learning wspomaga przed i po szkoleniu</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            </div>
+        </section>
+</body>
+</html>

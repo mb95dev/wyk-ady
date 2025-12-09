@@ -1,0 +1,1337 @@
+================================================================================
+WYKŁAD 4
+================================================================================
+
+PREZENTACJA:
+--------------------------------------------------------------------------------
+
+--- Strona 1 ---
+Współczesne metody zarządzania potencjałem pracowników:Wykład 4:Modele i metody szkoleń grupowychKierunek PsychologiaSpecjalność psychologia przedsiębiorczości i zarządzaniaUniwersytet VIZJA  w Warszawieprof. UV dr hab. Jacek Woźniak
+
+--- Strona 2 ---
+2
+nSzkolenia –trzy modele procesu szkoleniowegonAnaliza potrzeb szkoleniowychnCelenMetodynAktywne metody szkoleniowenAnaliza efektów szkoleń metodą KirkpatrickanMetodyka Philipsa obliczania ROI dla szkolenianSzkolenie jako uzupełnienie poziomu kompetencjinModel uczenia na życzenie: e-learningnPraktyka szkoleniowa
+Plan
+
+--- Strona 3 ---
+3
+nSzkolenia to działania edukacyjne prowadzone w organizacji w celu rozwoju kadry przedsiębiorstwanDziałania edukacyjne –brak ryzykancelowe i zorganizowanenprowadzone według zatwierdzonego programu przez treneranProwadzone w organizacji –narzędzie HRnRozwój przedsiębiorstwa –wpływ na wynikinKadra –ci którzy mają wpływ na wynik
+Co to są szkolenia?
+
+--- Strona 4 ---
+4
+Współczesne rozumienie szkoleń: dwa typy szkoleń o różnych sposobach uczenia się i celachSzkolenia przygotowującedo pracy na danym stanowisku –uzupełniają zwykle skodyfikowaną wiedzę i umiejętnościnczęsto certyfikowanenmają precyzyjnie określone cele i zakres treścinpodstawową metodą szkoleniową jest instruktażSzkolenia rozwijające(doskonalące) sprawność działania w roli pracowniczej –doskonalą umiejętności i postawy potrzebne w działaniu pracownika -zwykle dotyczą umiejętności współpracy z ludźmi w konkretnych sytuacjachnmają zwykle słabo zdefiniowane celenpodstawową metodą szkoleniową są dyskusje bazujące na doświadczeniu (metody aktywne)
+
+--- Strona 5 ---
+5
+Tradycyjne rozumienie szkoleń –instruktaż1. Wprowadzenie: powiedz ogólnie czego nauczysz, jakie korzyści instruowany odniesie, ew. co już wie o procedurze2. Pokaż w zwolnionym tempie cały proces nazywając poszczególne etapy (i ich cele jeśli krótki)3. Naucz 1 etapunPokaż wolno krok po kroku nazywając czynnościnUczeń powtarza ruchy i nazwy w zwolnionym tempienUczeń powtarza ruchy nazywając w normalnym tempie4. Naucz kolejnych etapów5. Uczeń wykonuje całość nazywając czynności w zwolniony tempie6. Uczeń wykonuje całość nazywając etapy, instruktor zwraca uwagę na elementy trudne7. Uczeń ćwiczy (pracuje pod nadzorem i z informacją korygującą)
+
+--- Strona 6 ---
+6
+Trzy modele procesu szkoleniowego czyli kolejnych kroków realizacji szkolenianModel działania racjonalnego: likwidacji zdiagnozowanego problemu (luki szkoleniowej); szkolenia interwencyjnego, systematycznynModel organizacji uczącej się nastawionej na wzrost kompetencjinModel nauki na życzenienSą one niepowiązane ze sposobami uczenia sięnTrwa dyskusja nad ich adekwatnością poszczególnych modeli do szkoleń różnych rodzajównOrganizacja nie mają jasności w jakim modelu szkoleniowym faktycznie pracują ich działy HR
+
+--- Strona 7 ---
+7
+Etapy procesu szkoleniowego jako działania celowo racjonalnego („luki”)nAnaliza potrzeb szkoleniowychnOkreślenie celów na podstawie tych potrzebnPlanowanie szkolenianRozpoznanie, jakie doświadczenia szkoleniowe zrealizują te celenZaplanowanie sposobu ewaluacjinOkreślenie szczegółowego programunPrzeprowadzenie szkolenianewentualne korekty jego programunEwentualne wnioski co do dalszych potrzeb szkoleniowychnOcena programu z punktu widzenia jego celów i efektywności
+
+--- Strona 8 ---
+8
+Analiza potrzeb szkoleniowych w modelu „luki szkoleniowej”: celeAnaliza potrzeb szkoleniowych ma zidentyfikować istotną lukę kompetencyjną grup zawodowych i poszczególnych pracownikównLuka kompetencyjna to zła wiedza, umiejętności bądź postawy nLuką to brakujące elementy dla poprawnego wykonywania pracynWyznaczenie luki wymaga oddzielenia tych aspektów niewłaściwego wykonywania pracy, które są spowodowane brakami innego rodzaju§niewłaściwych procedur organizacyjnych, §poziomu motywacji, czy czasu§działań kierowników
+
+--- Strona 9 ---
+9
+Analiza potrzeb szkoleniowych: celeAnaliza potrzeb szkoleniowych jest analizą pracy w organizacji, na poziomie:nJednostkinZespołu pracowniczegonOrganizacjiNie jest badaniem życzeń uczestników ani świadomości aktorów, ale analizą potrzeb organizacji, na podstawie wyników pracy na konkretnych stanowiskach pracy i kwalifikacji poszczególnych osób§Potrzeba szkoleniowa =/= chęć szkoleniowa§Stwierdzenie luki pomiędzy faktycznym pracowaniem a pożądaną pracą§Ocena wielkości luki§Analiza szkoleniowej możliwości interwencji –co strukturalne, a co postawowe§Źródłem informacji są informatorzy oraz badania
+
+--- Strona 10 ---
+10
+Metody zbierania danych używane w analizie potrzeb szkoleniowychnObserwacja bezpośrednia pracy –„śledzenie” nDzienniki samoobserwacjinWywiady indywidualne (co potrzebne -dlaczego -podaj przykład sytuacji trudnej)nKwestionariusze ankietowe pytań zamkniętych (wyboru)nKwestionariusze z pytaniami otwartymi (podaj przykład trudnych sytuacji)nAnaliza dokumentacji (z rozmów okresowych, starych szkoleń, procedur)nTechniki projekcyjne („moja firma jest jak…”; koledzy potrzebują szkoleń/mają trudności z)nRangowanie priorytetów szkoleniowych w grupachnWywiady z dobrymi informatorami –indywidualne i grupowe (focus)
+
+--- Strona 11 ---
+Główne metody badawcze stosowane w analizie potrzeb szkoleniowych i ich ograniczeniaMetodaCo badaKiedy stosowaćOgraniczeniaObserwacja pracyZachowania, które można odnieść do wzorcaProblem polega na niewłaściwych ale nieokreślonych zachowaniachZachowania pod wpływem obserwacji; nietypowe zachowania; zachowaniaprzejawem a nie źródłem problemuWywiad z uczestnikamiOpinie o trudnościach i ich przyczynachUczestnicy rozumieją problem i chcą go eliminowaćNieszczerość; brak świadomości przyczyn; niechęć uznania problemuWywiad z otoczeniemOpinieo problemie i jego przyczynachUczestnicy nie mają pełnej świadomości problemu;  reprezentant  otoczenia wie i jest łatwo dostępny
+Brak informacji; brak świadomości przyczyn
+Ankieta Opinie o wymienionych kategoriachIlościowe dane niezbędne (np. ocena skali świadomości uciążliwości)Nieprecyzyjne rozumienie terminów; nieszczerość;niezaangażowanie
+Wywiady grupoweStereotypy i wydarzenia emocjonalneOcena emocjonalności sprawy; uruchomienie szerokiej gamy skojarzeńManipulowanie (polityka); silny konflikt w grupie; hierarchiczna zależność w grupie 
+
+--- Strona 12 ---
+Jak łączyć metody badania potrzeb, aby zwiększyć szansę powodzenia badaniaWiązka metodJakiedane przynosiOgraniczeniaObserwacja + wywiad z obserwowanymZachowaniai interpretacje przyczyn (opinie)Obserwowanezachowanie nietypowe; nieszczerośćObserwacja + wywiady z obserwowanym i otoczeniemZachowania i różne interpretacje przyczynRozbieżność poglądów –> dalsze badanie;Obserwacja + wywiad z uczestnikami + rankingiZachowania i opinieo ważności przyczyn/przejawówRozbieżność poglądów -> dalsze badanieWywiad z dobrym informatorem Opinie o objawach i przyczynach problemuNiewiedza informatora o faktycznych przyczynachWywiad z informatorem + obserwacjai wywiad z uczestnikiemOpinie o objawach i przyczynach oraz fakty o objawachNietypowe zachowania; brak wiedzyo przyczynachAnkieta i wywiady z uczestnikami/otoczeniemOpinie o objawach i dane o ich częstościNiewiedza o przyczynach; niezaangażowanieWywiady indywidualne i grupoweZinterpretowane zachowaniaPomysły na możliwe przyczynyNiewiedza (wyparcie)
+
+--- Strona 13 ---
+13
+Metody zbierania danych używane w analizie potrzeb szkoleniowych dla celów nieinformacyjnychnWywiad z decydentem w HR –wstępne zarysowanie problemu, zaangażowanie, poznanie partneranWywiad z kierownikiem operacyjnym –poznanie opinii, budowanie zaangażowania w projekt, informowanie go o działaniachnAnkieta z pytaniami otwartymi do uczestników –zbieranie przykładów, budowanie poczucia własności szkolenia (bycia konsultowanym)nWywiady indywidualne i ew. grupowe –pozyskiwanie sojuszników wśród uczestnikównWywiady indywidualne z klientami uczestników –dowody dla kierownictwa o wykroczeniu poza chęci szkoleniowenRaport składany kierownikowi operacyjnemu –zmniejszanie zagrożenia poczuciem braku kontroli, utrzymywanie relacji z sojusznikiem, zwiększanie rangi programu
+
+--- Strona 14 ---
+14
+Praktyczne etapy analizy potrzeb szkoleniowychnRozpoznanie definicji problemu: niepoprawnych działań i procesównUstalenie objawów problemu z perspektywy wszystkich aktorów nUstalenie deklarowanych przyczyn problemunUstalenie trudności w wykonywaniu analizowanych zadańnAnaliza procedur i określenie faktycznie poprawnych / niepoprawnych działańnZrozumienie możliwych przyczyn rozbieżnościnAnaliza „najlepszych praktyk” –jak można lepiej działaćnZdefiniowanie problemu: cyngla, objawów, warunków występowania, przyczynnSprawdzenie zdefiniowania problemu i jego faktycznych przyczynnWyodrębnienie szkoleniowego komponentu: umiejętności i postaw, które należy zmienić
+
+--- Strona 15 ---
+15
+Proces szkoleniowy jako działanie racjonalne (model luki)Definiowanie celów nokreślenie, jakie będą rezultaty szkolenia (co będzie umiał, wiedział)nw jaki sposób będzie mógł zademonstrować nabytą wiedzę –sposób mierzenianjaki jest poziom uznawany za poprawny –miara sukcesuZaplanowanie szkolenia (programu, metod, organizacji i ewaluacji szkolenia)nwybór sposobu i organizacji szkolenia dostosowany do problemu i budżetunwybór metodyki szkolenianw miejscu pracy -przez współpracownika, coaching, samodzielne dokształcanienpoza miejscem pracy -przez trenera wewnętrznego, zewnętrznegondostosowanie metod (narzędzi) szkoleniowych do stylu uczeniandokonanie niezbędnych pomiarów, jeśli szkolenie na doprowadzić do przyrostu kompetencji
+
+--- Strona 16 ---
+16
+Źródła historyczne konstruktywistycznego podejścia do uczenia dorosłych przez szkoleniaTeorie nauczanie przez eksperyment i rozwiązywanie problemów Johna Deweya („uczymy się przez działanie”)nRozwój człowieka odbywa się przez działanie i w ramach doświadczenia zdobywa on wiedzę o świecie i myślenie jest z działaniem ściśle powiazanenmyślenie to rozwiązywanie problemów, których punktem wyjścia są odczuwane trudności, zrozumienie jej i poszukanie możliwych rozwiazań(postawienie hipotez) a następnie weryfikowanie ich przez działanienW nauczaniu należy dążyć do stworzenia uczniom sytuacji wymagających rozwiązania przez nich różnorakich praktycznych problemów, przy czym problemy te powinny dotyczyć przede wszystkim rzeczywistych i autentycznych ich obecnych potrzeb nUczący się powinien zdobywać wiedzę samodzielnie przez działalność praktyczną, osobiste doświadczenie oraz rozwiązywanie problemów wysuwanych przez życie
+
+--- Strona 17 ---
+17
+Źródła historyczne konstruktywistycznego podejścia do uczenia dorosłych przez szkoleniaAndragogika Malcolma Knowlesa-dorośli ucząsięefektywniej, gdy: nSami decydują, czego sięucząoraz biorąza to odpowiedzialnośćnWiedzą, dlaczego potrzebująsięuczyćnUcząsięprzez doświadczenienIch uczenie siępolega na rozwiązywaniu problemównTemat szkolenia stanowi dla nich wartośćbezpośredniąUczenie dorosłych jest prze-uczaniemczyli zmianą nawyków–stąd osłabić go może:nLęk przed oceną, która może osłabićbudowany do tej pory wizerunek i związane z nim poczucie tożsamościnOpór przed nowymi rozwiązaniami, które mogąpodważyćdotychczasowy dorobek oraz przekonania na temat siebie, otaczającegoświata oraz sposobu jego funkcjonowanianTrudnośćw zmianie rutyn i przyzwyczajeń
+
+--- Strona 18 ---
+Cykl uczenia się z doświadczenia D.Kolbai jego konsekwencje dla indywidualnych stylów uczenia się
+18
+
+
+--- Strona 19 ---
+19
+Rodzaje metod szkoleniowychTradycyjne metody szkoleniowe (podawcze)nwykładndemonstracjaninstruktażnfilm szkoleniowyNowoczesne metody szkoleniowe (grupowe metody aktywne):noparte na działaniu –symulacje działania i rozmów (scenki)noparte na analizie danych -analizy przypadkównoparte na osobistym doświadczeniu (przeżyciu) –outdoorWarsztaty –szkolenia wypracowujące rozwiązania faktycznych problemów do wdrożeniaMetody indywidualnych szkoleń cyklicznych: coachingi mentoring
+
+--- Strona 20 ---
+20
+Warsztatowe metody szkoleniowe –metody aktywizująceMetody oparte na działaniu§Symulacje§GryMetody oparte na analizie danych§Analizy przypadkówMetody oparte na analizie danych i działaniu§Scenki (role playing)§Action learning(uczenie oparte na działaniu)Metody oparte na osobistym doświadczeniu (przeżyciu)§Outdoor§Scenki z zamianą ról
+
+--- Strona 21 ---
+21
+Warsztatowe metody szkoleniowe:symulacja§Działanie w rzeczywistości szkoleniowej odpowiada z pewnymi uproszczeniami działaniom w sytuacji rzeczywistej§W trakcie działania w rzeczywistości symulowanej uczestnicy zdobywają doświadczenie (przeżycie)§Celem omówienia i podsumowania jest sformułowanie wniosków dla działania rzeczywistego (analogicznych sytuacji realnych)§Dzięki sterowanej przez trenera dyskusji uczestnicy analizują doświadczenie „tu i teraz” tj. swoje cele, działania i ich rezultaty§Formułują wnioski „na drugi raz” oraz „na życie”
+
+--- Strona 22 ---
+22
+Warsztatowe metody szkoleniowe:symulacjaFazy w uczeniu opartym na symulacji§Wprowadzenie do symulacji: instrukcja dotycząca celów, zadań, zasobów, reguł i ograniczeń§Realizacja symulacji§Uczestnicy realizują zadanie w świecie symulowanym bez ingerencji trenera (tylko strażnik reguł)§Możliwe przerwy i stop-klatki§Omówienie –oprócz etapów wstępnych –dotyczy przebiegu działania w sytuacji szkoleniowej oraz wniosków dla działania rzeczywistego §Podsumowanie zawiera wskazania dla działania realnego w analogicznych sytuacjach
+
+--- Strona 23 ---
+23
+Warsztatowe metody szkoleniowe:symulacjaWariantyw uczeniu opartym na symulacji§„Symulacja” ilustruje jeden element rzeczywistości tzw. ćwiczenie analogiczne§Symulacja ilustruje problem praktyczny, ale zawiera znaczne uproszczenia§Zwykle wykorzystuje przedmioty (np.klocki) w postaci zasobów, wprowadza ograniczenia swobody działania§Uczestnicy mają sformułowane cele, ale ich interpretacja często może być swobodna§Cele stawiane uczestnikom są zwykle inne niż cele faktyczne§Cel dydaktyczny („po co się w to bawimy”) może, ale nie musi być ujawniony (precyzyjnie i w pełni)§„Symulacje” bardzo otwarte: reguły działania wydają się być całkowicie nieokreślone a cel słabo zarysowany
+
+--- Strona 24 ---
+24
+Warsztatowe metody szkoleniowe:gra symulacyjna§Symulacja w której uczestniczą gracze (zwykle kilka małych grup) o  wyraźnie wyodrębnionych etapach i sposobach oceny działań (punktacji)§Dla działań graczy w rzeczywistości symulowanej działania w następnym etapie zależą od wyników działań w etapach poprzednich§Element losowy ma mniejszy wpływ na wynik niż przewidzenie postępowania innych graczy i dobór odpowiedniej strategii §Każdy etap działanie w rzeczywistości szkoleniowej odpowiada  w uproszczeniu analogicznym działaniom w sytuacji rzeczywistej, ale wykorzystywane są często przedmioty o umownym znaczeniu§Reguły działań są zwykle skodyfikowane i zaprezentowane jako ograniczenia, a uczestnicy mają osiągnąć cele działając w ramach reguł§Gracze są zmotywowani do działania nie tylko chęcią wygrania, ale atrakcyjnością samego działania (zabawą w granie, która odkrywa nowe)
+
+--- Strona 25 ---
+25
+Warsztatowe metody szkoleniowe:gra symulacyjna§Rozgrywka –zwykle rywalizacyjna –zakończona jest omówieniem jej przebiegu, analizą planów i błędów w niej popełnionych§Omówienie –oprócz standardowych działań trenera ułatwiającego słuchanie –analizuje przyjmowane w planowaniu założenia i kryteria decyzyjne§Formułowane są zalecenia do podejmowania decyzji w grze, uwzględniające innych, czynnik losowy i dynamikę sytuacji§Omówienie rozgrywki prowadzi do wniosków dotyczących wniosków działania rzeczywistego, a dydaktycznym celem gry jest uzyskanie przez uczestników efektu „aha” –ujrzenie powiązania pomiędzy pojęciami i twierdzeniami o rzeczywistości§Gry są nie tylko atrakcyjne, ale również budują doświadczenie w używaniu wiedzy i umiejętności w działaniu praktycznym
+
+--- Strona 26 ---
+26
+Warsztatowe metody szkoleniowe:analiza przypadków§Jeden/kilka opisów przypadków jako tekst do indywidualnej /grupowej analizy§Analiza ma prowadzić do podjęcia decyzji i jej uzasadnienia§niekiedy etapy pośrednie –analiza danych w celu rozpoznania danych brakujących i ustalenia sposobu ich pozyskania§Dyskusja w trakcie analizy rozwiązań grup pozwala na sformułowanie różnych kryteriów podejmowanych decyzji§Uczenie poprzez: rozpoznawanie i wyodrębnianie kryteriów decyzyjnych oraz „działanie” (opowiadanie o decyzjach, które należy podjąć); stosowanie wiedzy do opisów sytuacji niepełnych/nieprecyzyjnych; interpretowanie faktów§Trener w omówieniu pomaga w uświadomieniu kryteriów decyzji
+
+--- Strona 27 ---
+27
+Warsztatowe metody szkoleniowe:action learningczyli nauczanie przez działanie praktyczne§Prowadzenie projektów w naturalnych warunkach wspomagane w kolejnych etapach poprzez analizy i planowanie§Sposób wspomagania może być różny –od dyrektywnego udzielania wskazówek, aż po facylitacyjne prowadzenie pytaniami§Wspomaga zwykle grupa, ale może tylko trener§Etapy prac między spotkaniami wyznaczone przez potrzeby szkoleniowe, albo przez naturalne etapy projektu§Pozwala na zdobycie doświadczeń w prowadzeniu praktycznego projektu a koszty porażek są ograniczone poprzez wsparcie w czasie planowania, pomoc w ocenie i wyborze planu działania
+
+--- Strona 28 ---
+28
+Warsztatowe metody szkoleniowe:action learningczyli nauczanie przez działanie praktyczne cd.Zalety: §dostarcza okazji do praktycznego wypróbowania narzędzi§pozwala na praktyczne rozwijanie umiejętności i wiedzy oraz dostarcza informacji zwrotnej o działaniu w sytuacji naturalnejWarianty:§Grupowo analizowane wieloetapowe studium przypadku o źle ustrukturalizowych i niepełnych danych, wymagające uzupełniania w kolejnych etapach§Prowadzenie projektów poszkoleniowych z informacją zwrotną na temat trudności w realizowaniu planów§Pełen cykl planowania i działania realizowany indywidualnie z grupową informacją zwrotną po każdym etapie
+
+--- Strona 29 ---
+29
+Warsztatowe metody szkoleniowe:scenki –założenia metodySymulowane rozmowy, odgrywane w oparciu o wstępne założenia przez uczestników i omawiane jako symulacja oraz jako osobiste doświadczenie w sytuacji komunikacyjnej§W etapie przygotowania się uczestnicy analizują przypadek (opis)§W etapie odgrywania rozmowy –jak w symulacji są w rzeczywistości rozmowy -działają dążąc do realizacji swoich celów, zgodnie z własną interpretacją analizowanej sytuacji§Scenka może być przerywana, aby poddać obecny stan interakcji analizie i zaplanować dalsze działania§Koniec scenki: zrealizowanie celów/celów cząstkowych, albo poczucie niemożności dalszego działania
+
+--- Strona 30 ---
+30
+Warsztatowe metody szkoleniowe:scenki –założenia metody cd.§W etapie omówienia§Uczestnicy scenki analizują swoje cele, plany i działania z nich wynikające§Analizują swoje interpretacje wypowiedzi i zachowań drugiej osoby oraz jej zamierzenia§Analizują rozbieżności pomiędzy własnymi intencjami a odczytaniem ich poprzez zachowania przez partnera§Obserwatorzy zwracają uwagę na posunięcia, zmieniające definicje sytuacji oraz proponują do rozważenia inne działania§Trener steruje kolejnością wypowiedzi, parafrazuje wypowiedzi, przeformułowując na pozytywy (chroni aktorów), proponuje własne obserwacje
+
+--- Strona 31 ---
+31
+Warsztatowe metody szkoleniowe:scenki§Uczestnicy odgrywają role osób o celach i ograniczeniach nakreślonych w opisach sytuacji –dążą do realizacji swoich celów§Interpretując dane zawarte w opisach sytuacji korzystają z własnych wartości i nawyków realnego działania§Rozmawiając z drugą osobą (o konkurencyjnych celach) na bieżąco interpretują sytuację, odczytują intencje drugiej osoby i modyfikują własne zachowania pod wpływem pojawiających się informacji i emocji§Emocje wynikają z oporu drugiej strony, poczucia nieadekwatnego rozumienia przez nią intencji aktora oraz zderzenia się z granicami sprawnego realizowania własnych zamiarów
+
+--- Strona 32 ---
+32
+Warsztatowe metody szkoleniowe:scenki –typy i rodzaje zastosowań§Scenki w otwartych scenariuszach (np. odmów jego prośbie): testowaniu sprawności realizowania celów komunikacyjnych, poszerzaniu możliwości działania§Scenki w wyraźnych ograniczenia: pogłębionej analizie przypadków i analizie sprawności realizowania celów komunikacyjnych§Scenki z rozbudowanymi opisami przypadków (np. gry negocjacyjne): symulacji rzeczywistości angażującej działania innych ORAZ ilustracja tez z teorii§Scenki z zamianą ról, np. kierownik odgrywa podwładnego: zrozumieniu (odczuciu) emocji i wartości drugiej realnej strony, poszerzeniu zdolności „patrzenia na sytuację oczami innych” (empatii)
+
+--- Strona 33 ---
+33
+Warsztatowe metody szkoleniowe:outdoor§Wariant nauki przez doświadczenie, wykorzystujący ćwiczenia symulacyjne wymagające wysiłku fizycznego oraz działania w terenie§Mała grupa przeprowadza projekty/zadania, które są omawiane na treści szkoleniowe związane z pracą grupową, przywództwem, komunikacją, udzielaniem wsparcia§Metoda zakłada:§Łatwość wywołania silnych emocji i mniej kontrolowanych zachowań§lepsze zapamiętanie doświadczenia dzięki silnym emocjom wywołanym współpracą w grupie przy zmęczeniu fizycznym i poczuciu subiektywnego zagrożenia fizycznego
+
+--- Strona 34 ---
+34
+Warsztatowe metody szkoleniowe:outdoor rodzaje zastosowań§Zastosowanie integracyjne: wspólne silne przeżycia, emocje i zabawa tworzy „wydarzenie” tj. element historii zespołu§Zastosowanie szkoleniowe–jak w każdym szkoleniu opartym na doświadczeniu narzędziem dydaktycznym jest omówienie, a ćwiczenie wywołuje doświadczenie§Umożliwia wywołanie doświadczenia trudnego do uzyskania w sali szkoleniowej: potrzeby wsparcia, silnych emocji, zmęczenia§Zmniejsza kontrolę nad poprawnością zachowania§Zastosowanie interwencyjne–do pracy nad konfliktami w zespole
+
+--- Strona 35 ---
+35
+Kto powinien prowadzić szkolenia: trenerzy wewnętrzni czy firmy zewnętrzne?Pracownicy operacyjni / trenerzy wewnętrzninLepsza znajomość procedur i ograniczeń technicznychnLepsza ocena przydatności informacjinLepszy zasób anegdot i ilustracjinŁatwiejsze porozumienie ze szkolonyminWiększa waga w organizacjiTrenerzy zewnętrzninŁatwiej sterowali przez zarząd, gdy zmieniamy postawę powszechnąnBardziej neutralni, gdy pojawią się konflikty na salinWiększe doświadczenie dydaktycznenGdy dotychczasowe szkolenia nie przyniosły rezultatów
+
+--- Strona 36 ---
+36
+Model luki szkoleniowej -ocena szkoleń: Zaplanowanie ewaluacji eksperymentalnej Grupa kontrolnaGrupa szkolonaPretestEwentualny pretest lub wyniki analizy potrzebSzkolenie Ocena na gorąco –posttest (czyli ocena na podsumowanie kursu)Posttest Posttest –ocena na zimno po zastosowaniu w praktyceTrzecia seria testówOcena po czasie
+
+--- Strona 37 ---
+37
+Krytyka modelu luki szkoleniowejnCelem szkolenie nie jest mierzenie efektywności szkolenia –jeśli zarząd wierzy, że rozwiązanie szkoleniowe jest skuteczne, to je stosuje jak najszybciejnPoprawne wydzielenie grup jest za trudne: ngrupa docelowa jest za mała aby dzielićntoczą się interakcje między szkolonymi i nieszkolonyminKoszty pomiarów są porównywalne z kosztami szkolenia a wartość ich wyników niewielkanSzkolenie nie jest bodźcem eksperymentalnym tj. różnice między dwoma szkoleniami są znacznenDoświadczenie trenerównDynamika grupy
+
+--- Strona 38 ---
+38
+Oceny efektywności wg D.KirkpatrickaCztery poziomy oceny§Poziom reakcji§Poziom wyuczenia§Poziom transferu§Poziom efektów ogólno organizacyjnych
+
+--- Strona 39 ---
+Ocena efektów szkoleń wg metody D.KirkpatrickaPoziomNazwaSposób pomiaru –typowenarzędzia pomiaroweczasem stosowane1 Reakcjabadanie opinii uczestników –ankieta na zakończenierunda swobodnych wypowiedzi, dyskusja +/-2 NaukaBadanie wiedzy i umiejętności –test na zakończenie3 transfer zachowańBadanie zastosowania w pracy treści szkoleniowych –ankiety wśród klientów wewnętrznych i uczestnikówankiety wśród kierowników, obserwacje tajemniczego klienta, obserwacje zachowań4 wynik organiza-cyjnyZmiana wskaźników stanu organizacji –obserwacja wskaźników monitorowanych na bieżąco oraz uzasadnienie żeich zmianajest skutkiem szkoleniaOpinie uczestników z wyliczeniami korzyści39
+
+--- Strona 40 ---
+40
+Praktyka analizy efektów szkoleń według teorii Kirkpatricka§Powszechnie badany poziom 1 reakcji: 86%-100% organizacji (Twitchell 2002); 72%-83% szkoleń (Holton 2004)§Rzadziej ale często poziom drugi: 71%-90% szkoleń technicznych (Twichell 2002); 32%-53% (Holton 2004)§Rzadko poziom trzeci 48%-83% szkoleń technicznych (Twichell 2002); 11%-31% (Holton 2004); 195 (Sloman 1997)§Sporadycznie poziom czwarty 21%-49% szkoleń technicznych (Twichell 2002); 6%-17% (Holton 2004); 3% (Sloman 1997)
+W  Polsce badanie poziomu 1 i 2 wymusza Europejski Fundusz Społeczny
+
+--- Strona 41 ---
+41
+Interpretacje teorii Kirkpatricka§Cztery poziomy efektu są typologią różnych rodzajów efektu szkolenia (Holton 1999)§Efekty wyższego poziomu są konsekwencją efektów poziomu niższego (łańcuch oddziaływania) (Kirkpatrick 2001?; Armstrong 2000; Phillips 2003)§Efekty niższych poziomów uzasadniają perswazyjnie roszczenie do przypisania efektów organizacyjnych szkoleniu (Kirkpatrick 2001)§Efekty poziomu 1 są tanim prognostykiem efektów poziomu 3 §Brak związku pomiędzy efektami z poziomu reakcji a trnasferu (Alliger i in. 1989)§Uzasadniono związek –reakcja lepszym prognostykiem niż egzaminy (Alliger i in. 1997)
+
+--- Strona 42 ---
+Faktyczne funkcje ocen efektów szkoleń wg metody D.KirkpatrickaPoziomNazwaCo daje/po co robić1 ReakcjaInformacja zwrotna dla trenerapozwala poprawić fragmenty;dostosować do potrzeb uczestników –zmieniać program2 NaukaWynik testu –chwilowe pamiętanie treściUtrwala kluczowe treści; pokazuje które kluczowe; pokazuje co słabo opanowane3 transfer zachowańCzy coś się zmieniło? Czy się czegoś nauczyli?Pomaga rozpoznać bariery dla transferu; prowadzić działania polityczne; sprzyja powtarzaniu treści dzięki zwracaniu na nią uwagi4 wynik organiza-cyjnyArgument za sensownością szkoleniaPomaga rozpoznać bariery dla transferu; zwraca uwagę zarządu na działania dodatkowe42
+
+--- Strona 43 ---
+43
+Jak liczyć ROI dla szkoleń§Koszty bezpośrednie§Przygotowania i prowadzenia§Przeprowadzenia ewaluacji zewnętrznej§Zakwaterowanie, wyżywienie, transport§Atrakcje dodatkowe§Koszty pośrednie§Nieobecność w pracy§Niewykorzystane miejsce pracy§Czas dojazdu§Utracone korzyści z pracy (nie liczone)
+
+--- Strona 44 ---
+44
+Jak liczyć ROI dla szkoleńZyski ze szkolenia§Przyrost ze sprzedaży przez 3 miesiące§Brak kosztów rotacji (rekrutacji + szkolenia + adaptacji)§Pewien % wzrostu CSI §= x% wzrostu udziału w rynku§= 5% wzrostu wskaźnika utrzymania klienta = wzrost wartości klienta o 25-100% (F.Reichheld, HBS, 1996)§Wzrost produktywności –ilość oszczędzonych godzinzysk ze szkoleniaROI (szkolenia) =koszt szkolenia
+
+--- Strona 45 ---
+45
+Problemy z określeniem efektów szkolenianSzkolenie działa nie tylko przez treści, ale przez całe wydarzenienKoszty pozyskania informacji o zastosowaniu treści szkoleniowych są dużenKoszty bezpośrednich obserwacji nieskończonenPozyskanie informacji od osób które mają kontakt z uczestnikami np. kierowników trudne –kierownicy nie obserwują cały czas podwładnychnWyodrębnienie co jest efektem szkolenia, a co innych czynników w otoczeniu uczestnika, niemożliwe dla osoby postronnejnPoprawna analiza innych czynników wymaga pełnej wiedzy o organizacji i jej otoczeniu oraz zdolności rozpoznania faktycznych związków przyczynowych
+
+--- Strona 46 ---
+46
+Ocena efektywności projektów HR metodą J.PhillipsnW ocenie efektów dla organizacji jest nieistotne czy szkolenie działa przez treści, czy przez całe wydarzenienNajlepszy dostęp do informacji o wprowadzonych zmianach ma sam uczestnik szkolenianUczestnicy są w stanie rozpoznać zmiany, jakie w ich zachowaniu pojawiły się po szkoleniu i mogą określić ich skutki dla zysku organizacjinOpis zmian i szacunki finansowych efektów pochodzące od uczestników należy triangulowaćnKonserwatywne obniżanie tych szacunków tworzy bardziej wiarygodny efekt oceny ROInCelem oceny ROI jest uzyskanie oszacowania przyrostu zysku, które jest wiarygodne dla zarządów
+
+--- Strona 47 ---
+47
+5 pytań PhillipsanCo zmieniło się w Pana/i pracy w wyniku przeprowadzonego programunProszę wskazać własne konkretne osiągnięcia, które może Pan/i przypisać programowinProszę oszacować roczne korzyści finansowe oraz podać podstawę obliczeńnNa poprawę wyników pracy zwykle wpływa wiele czynników. W jakim procencie tę zmianę należy przypisać szkoleniunJaki poziom wiarygodności może Pan/i przypisać dokonanym oszacowaniomProblemy:  czy uczestnik jest w stanie dostrzec zmianyczy dostarczone wartości są faktycznie zawyżone
+
+--- Strona 48 ---
+48
+Krytyka modelu tradycyjnego (luki szkoleniowej)nTraktuje szkolenie jako karę za niski poziom efektywności pracynSzkolenie jest reaktywne i organizacja nie prowadzi autonomicznej i aktywnej polityki szkoleniowejnOddziela sferę edukacyjną (treści szkoleniowe) od sfery biznesowej pozostawiając w rękach konsultantów (szkoleniowców) decyzje, jakie treści powinny być uczonenZakłada że szkolenia mają dość ściśle określone cele, których realizacja jest mierzalna, a efekt szkolenia –„gotowy”nTraktuje pracownika jako bierny przedmiot, którego kompetencje uzupełnia się, bez uwzględniania jego motywacjinSzkolenie jest wyizolowane z całości życia organizacji, ale wtedy jego efekty nie mogą być znaczące ani ocenione
+
+--- Strona 49 ---
+49
+Uczenie dorosłych –cztery fazy uczenia1. Niekompetencjanieuświadomiona2. Niekompetencjauświadomiona
+4. Kompetencjanieuświadomiona3. Kompetencjauświadomiona
+
+--- Strona 50 ---
+50
+Wnioski z badan nad analiza potrzeb szkoleniowych i oceną szkoleń w modelu luki (działania celowo-racjonalnego)nSzkolenie powinno być dopasowane do potrzeb uczestników –nie ma uniwersalnie dobrych szkoleńnDopasowanie szkolenia do potrzeb odbiorców dotyczy tematyki, poruszanych treści i problemów (celów edukacyjnych) oraz formy prowadzenia (dostosowanie do stylu uczenia się) nSzkolenie musi współdziałać z innymi systemami i działaniami prowadzonymi w organizacji –izolowane wydarzenie szkoleniowe nie może wprowadzić trwałej zmianynPełna analiza efektów szkoleń prowadzona jest rzadko, z uwagi na:nJej koszty nPełnienie przez szkolenia innych funkcji niż tylko uczenie nNiskie koszty szkoleń
+
+--- Strona 51 ---
+51
+Model kompetencyjny organizacji uczącej się wg.M.SlomananOcena wykonania pracy skutkuje: nanalizą potrzeb szkoleniowych braku umiejętności i wiedzęnplany rozwoju indywidualnych kompetencji zawodowychnPlan szkoleniowy –efekt oceny pracy oraz audytu rozwoju kompetencji, bazującego na indywidualnych planach rozwoju i na planach strategicznych firmynKursy szkoleniowe odpowiadają na indywidualne potrzeby wynikające z braków kompetencyjnych oraz na plan rozwoju zbiorowego nSzkolenie to narzędziem aktywnego kształtowania kompetencji pracowników oraz usuwaniem indywidualnych luk w kompetencjach
+
+--- Strona 52 ---
+Porównanie modeli szkoleń: interwencyjnego i kompetencyjnegoModel interwencyjnyModel kompetencyjnyAnaliza potrzeb szkoleniowychUstalenie zapotrzebowania na szkolenieUstalenie celówszkoleniowychUstalenie celówszkoleniowychPlanowanie szkoleniaPlanowanie szkoleniaRealizacja szkolenia Realizacja szkolenia Ocena efektówOcena efektówRóżnice: •Zapotrzebowanie na szkolenie wykracza poza analizę braków•Cele szkoleniowe realizująinne efekty: podniesienie kompetencji na zadany poziom v. likwidację luki szkoleniowej•Ocena skuteczności jest podobna, ale w modelu kompetencyjnym zwykle nie ma powodu aby prowadzić analizy efektywności
+
+--- Strona 53 ---
+53
+Model kompetencyjny organizacji uczącej się wg.SlomananCelem szkoleń nie jest zwiększenie poziomu kompetencji, ale osiągnięcie założonego poziomu kompetencjinZnajomość wyjściowego stanu kompetencji może być użyteczna jedynie w celach dydaktycznychnOcenie podlega stan końcowy a nie zmiana (przyrost wiedzy)nSzkolenie jest jednym z wielu narzędzi, których organizacja używa do podniesienia kompetencji, czyli przekaz szkoleniowy zostaje wzmocniony i utrwalony przez dodatkowe działania poszkoleniowenBudżet szkoleniowy jest częścią budżetu zmiany strategicznej i nie podlega całościowej ocenie, a jedynie ocenia się względną efektywność wybranych działań tj. ROI porównawcze różnych alternatyw
+
+--- Strona 54 ---
+54
+Ocena skuteczności zmiany kompetencji poprzez szkolenie w modelu kompetencyjnym organizacji uczącej sięDziałania do przeprowadzenia:nPrzygotowanie behawioralnych kryteriów oceny kompetencjinKonstrukcja sytuacji paradygmatycznych, wskaźników operacyjnych i sposobu pomiarunSzkolenie i posttest na gorąco (kompetencyjna analiza zachowań)nRealizacja innych działań rozwijających daną kompetencję, np. coaching, dodatkowe projektynPomiary po czasie –posttest na zimno nWielokrotna obserwacja Tajemniczego KlientanOcena okresowa przełożonego, bądź 360 stopninAudyt kompetencji
+
+--- Strona 55 ---
+55
+Ocena skuteczności zmiany kompetencji poprzez szkolenie –według schematu eksperymentalnego tzw. pomiaru w 1 grupiePoprzez jednokrotny pomiar danej wartości w grupie przeszkolonej wnioskuje się o wartości poziomu danej kompetencjinProblemynIlość pomiarów do średniej (reprezentatywność testów)nDobór sytuacji paradygmatycznejnSkładanie wymiarów w ocenę końcowąnMożliwość alternatywnego sposobu osiągnięcia efektów szkolenianWpływ wyników rozwoju kompetencji na efekty firmyZastosowanie nWyraźnie określony standard zachowańnMierzy się odchylenie od standardu po szkoleniu
+
+--- Strona 56 ---
+56
+W modelu luki szkoleniowej szkolenie jest lekarstwem na problemnNadmiar szkolenia jest niepotrzebny (szkodliwy)nAnaliza potrzeb określa dawkę lekarstwaW modelu szkoleń jako narzędzia uzyskania pożądanego poziomu kompetencji szkolenie narzędziem osiągania zalecanego poziomunNadmiar szkolenia –niepotrzebny ale nieszkodliwynAnaliza potrzeb określa skalę braków (rodzaj lekarstwa)W modelu szkolenia na życzenie analizę potrzeb zastępują życzenia szkoleniowe –uczestnik sam określa czego chce się uczyć
+Skąpe i hojne modele szkoleń
+
+--- Strona 57 ---
+57
+Szkolenia e-learningowe to wykorzystywanie technologii teleinformatycznych do działań edukacyjnychnRozwinięcie tradycyjnych sposobów nauczania na odległość (korespondencyjnego) nUzyskanie możliwości błyskawicznej informacji zwrotnej do działania ucznia dzięki technologii komputerowejDwa znaczenia terminunW sensie szerszym: wszelkie wspomaganie działania szkoleniowego, wykorzystujące technologie teleinformatycznenW sensie węższym: wspomagane komputerowo nauczanie na odległość, w którym przekaz treści szkoleniowych jest zapewniony poprzez sieć komputerową
+Ewolucja szkoleń: metody e-learningu
+
+--- Strona 58 ---
+58
+nMożliwość utworzenia bazy szkoleń, wykorzystywanej przez pracowników według ich życzeńnZakłada: uczenie typu 3J (just in time, just for me, just enough)Faktycznie: hojne podejście do uczenia jest nieefektywnenFirmy wprowadzają różnorodne ograniczenia swobody dostępu do zasobów uczenianSterują szkoleniami w postaci szkoleń hybrydowych (mieszanych), łącząc elementy e-learningu i szkoleń tradycyjnychnWykorzystują narzędzia e-learningowe do wspomagania uczenia po i przed szkoleniem
+Obietnica e-learningu
+
+--- Strona 59 ---
+59
+nZaangażowanie w pracę operacyjną (brak czasu na szkolenia) skutkuje samo ograniczaniem się pracowników w chęciach szkoleniowych (Peters)nBezpośredni przełożony akceptuje szkolenia (budżet i termin)nDostęp do szkoleń limitowany poprzez hasło dostępu, kierownik może udostępnić hasło na życzenienPracownik ma dostęp do bazy szkoleń w ograniczonym zakresie w godzinach pracy i nieograniczonym –pozanDostęp do szkoleń incydentalnych (krótkich 5-10 minutowych modułów) nieograniczony, ale indeksacja po problemachProblem: kierownicy nie mają wiedzy umożliwiającej diagnozę faktycznych potrzeb pracownika wiedzy
+Sposoby ograniczenia nadmiaru szkoleń
+
+--- Strona 60 ---
+60
+nNarzędzia kursów samokształceniowych:nKwestionariusz autoanalizy on-linenPrezentacja z Power Pointa z elementami graficznyminTeksty do czytania, filmy szkoleniowenĆwiczenia z pytaniami „retorycznymi”, z ‘mentorami’nRzadziej –symulatorynNarzędzia kursów z komunikacją (interakcyjnych)nMaile z informacją zwrotną, listy dyskusyjne, chatynWideo konferencje, symulatory wieloosobowe, wirtualne klasy
+Typowe narzędzia e-learningu
+
+--- Strona 61 ---
+61
+nTechnology Acceptance Model(TAM Davis 1989) deklarowana intencja użycia nowej technologii zależy jedynieod postrzeganej użyteczności i postrzeganej łatwości użycianIntencja ponownego użycia  zależy od satysfakcji z poprzedniego wykorzystania (Roca, Gagne, 2008)nModel oparte na TAM wyjaśniają ponad 2/3 zmienności w intencji użycia, ale jedynie 13% zmienności w użyciu (Liao, Lu 2008)nPraktycy twierdzą, że sukces w e-learninggu wymaga umiejętności zarządzania czasem, dyscypliny, zdolności do koncentracji i preferencji do samodzielnego studiowanianW badaniach nad korporacyjnym e-learningiem –dla używania istotny nawał pracy i motywacja (Brown 2005)
+Specyfika użytkownika –czy każdy może się uczyć e-learningowo
+
+--- Strona 62 ---
+62
+Standardowe wykorzystanie narzędzi e-learningowych w projektach szkoleniowych §Analiza potrzeb szkoleniowych: Mailowe ankiety (przykładów trudności, oczekiwania)§Przed szkoleniem§Treści ‘wykładowe’ do zapoznania się§Kwestionariusze autodiagnozy§W trakcie szkolenia -komputerowe symulacje§Po szkoleniu§Raporty z projektów zaplanowanych na szkoleniu§Zadania poszkoleniowe raportowane telefonicznie i mailowo§Projekty wdrożone wieszane w internecie i komentowane§Działania wzmacniająco-oceniają (coaching) czatowo
+
+--- Strona 63 ---
+63
+Praktyka szkoleniowa w organizacjach w PolscenWysokie zróżnicowanie w formach wykorzystywania szkoleńnUniwersytety korporacyjne, zwyczajowe projekty szkoleniowenIncydentalne szkolenia w odpowiedzi na problemnRutynowo jedynie szkolenia wprowadzającenBrak szkoleń poza wymaganymi przez prawonMałe firmy w znacząco niższym stopniu realizują działania szkoleniowenBudżety szkoleniowe są silnie redukowane w okresach kryzysównRynek szkoleń w Polsce szacowany na 2,5 mld zł. (0,3 mld e-learning w roku 2008)nPonad połowa jego wartości to projekt UE Europejski Fundusz SpołecznynOd czterech lat –z powodu ograniczenia finansowania z EFS rynek szkoleniowy przeżywa załamanie
+
+--- Strona 64 ---
+64
+PodsumowanienModel luki szkoleniowej (szkolenia interwencyjnego) zakłada, że w ramach cyklu szkoleniowego ma dojść do rozwiązania problemunSzkolenie jest narzędziem reakcji na problem i musi być dostosowane do problemu, jego przyczyn, uczestników oraz logistyki nAnaliza potrzeb, określająca jakie szkolenie jest potrzebne, korzysta z różnych narzędzi w zależności od sytuacji i ma komponent merytoryczny i polityczny, ale NIGDY nie jest badaniem życzeń szkoleniowychnOcena szkoleń najczęściej odwołuje się do typologii czterech rodzajów efektów stworzonej przez KirkpatrickanPraktyka firm nie wymaga realizowania tych ocen, gdyż są one drogie i niepewne, a szkolenia rzadko mają jedynie cel interwencyjnynInne modele szkoleń to model kompetencyjny i uczenia na życzenienBez włączenia poza szkoleniem innych działań poszkoleniowych szkolenie przynosi zmiany sposobów działania uczestników jedynie PRZYPADKOWO
+
+--- Strona 65 ---
+Lektura uzupełniająca do wykładunM.Hyla, Przewodnik po e-learningu, Wolters Kluver Kraków 2007nD.Kirkpatrick, Ocena efektywności szkoleń, Studio Emka, Warszawa 2001nM.Sloman, Strategia szkolenia pracowników, PWN, Warszawa 1997nJ.Woźniak, Ocenianie efektów szkoleń, GWP, Sopot 2012 nJ.Woźniak, e-Learning w biznesie i edukacji, Wyd Ak. i P. 2009nA.Balcerak, J.Woźniak, Metody symulacyjne w szkoleniach GWP 2014Lektura obowiązkowa:nM.Armstrong Zarządzanie zasobami ludzkimi, Wolters Kluwer, Kraków 2007, s.500-514 nH.Kól, A. Ludwiczyński Zarządzanie zasobami ludzkimi PWN 2007
+
+
+================================================================================
+
+TRANSKRYPCJA:
+--------------------------------------------------------------------------------
+
+--- Strona 1 ---
+Wyk. 4. Modele szkoleń grupowych-20251109_134751-
+Nagrywanie spotkania 
+9 listopada 2025, 00:47PM 
+2godz. 30min 23s 
+ 
+Jacek Woźniak AEH   0:03 
+Yy, czyli tego po to jest powtarzanie i w związku z tym warto, żeby powtarzał. 
+I dopiero potem jak on to już umie zwolnionym tempie leci w normalnym tempie. 
+Tutaj mnie. 
+Robiliśmy to etapowo, no ale to jasne, że to można zrobić, jak już on to umie. 
+Zakładamy, że on tych ciast ma 1000 wypiec. 
+Zaczyna robić zł. 
+Minionym tempie i to jest coś, czego nam pani nie powiedziała. Instruktor nie tylko 
+nadzoruje, ale po identyfikuje elementy trudne, czyli model uczenia się instruktaz 
+przez instruktaż jest nauczenie ogólnej procedury i uzupełnianie elementami 
+trudnymi. Dopiero po opanowaniu procedury, prawda? No i tak jak pani mówiła, 
+ćwiczy pod nadzorem z informacją korygującą. Nic tutaj tajemniczego nie ma. Mam 
+nadzieję, że wszyscy rozumieją. 
+Że gdyby tylko takie były szkolenia w organizacjach, to w ogóle nie byłoby o czym 
+rozmawiać. Jest metodyka. Widać, że rozsądna. 
+Każdy powinien się. 
+Tą metodyką opanować procedury postępowania krok po kroku, które są niezbędne 
+do wykonywania. 
+Jakiś zadań czy jakiś czynności, prawda to to co jest współcześnie, to mamy drugi 
+rodzaj szkole. 
+Przed szkolenia, które się nazywa doskonalące rozwijające, dbały jak z wagą bądź 
+szkolenia po proste, po prostu, które są adresowane do osób, które już realizują. 
+Sukcesem rolę pracowniczą, czyli umieją już pracować. 
+No i te szkolenia, doskonalenie umiejętności i postawy potrzebne w działaniu w tej 
+roli pracowniczej. 
+Zwykle co jest trudnego w działaniu pracy. 
+Zwykle w pracy najtrudniejszej są ludzie. Nie udawajmy, prawda? W związku z tym 
+zwykle te szkolenia dotyczą umiejętności współpracy z ludźmi w konkretnych 
+sytuacjach trudnych dla danego zawodnika czy danej grupy ludzi. Prawda? Tego typu 
+szkolenia rozwijające mają cele słabo zdefiniowane. 
+
+
+--- Strona 2 ---
+Dotyczą trudnych sytuacji i bazują na metodyka. Ach, opartych o doświadczenie tu i 
+teraz, nazywanych metodami aktywnymi. I to jest zupełnie co innego niż te szkolenia 
+wprowadzające. 
+Perspektywy tego, co robią psychologowie w organizacji ktoś? 
+Niewłączone pani kaju z perspektywy tego, co robią psychologowie w organizacji, to 
+robią głównie te szkolenia, prawda? 
+I one wymagają, żeby identyfikować sytuację, które są dla ludzi trudne, pracowaniu i. 
+Wokół tych sytuacji pracować nazwijmy to na razie na bródno zaraz się przyjrzymy, 
+co to znaczy na czysto, prawda? Ale to są zupełnie inne byty. 
+Nazywa się jedno szkolenie i drugie szkolenie te i na tym polega część problemu, że 
+czasami się mówi o rozwiązaniach, które pasują do tych szkoleń instruktażowych, a 
+nie pasują do szkoleń rozwijających myśląc, że. 
+Kolejne zawirowanie językowe, które tu się dzieje, to są modele działania realizacji 
+szkolenia. 
+Istnieją 3, które są całkowicie niezależne od ciebie. W jakim sensie? 
+To więcej tą niepowiązane ze sposobem uczenia, no bo tutaj mamy sposób uczenia, 
+to jest instruktaż i i tam sposób uczenia nazwany grubo aktywnymi metodami na 
+razie. 
+I te modele. 
+Dotyczą troszkę innych sytuacji. 
+Wazywa się modelem luki szkoleniowej. 
+Pada, że. 
+Musimy problem dentysty dobieramy do tego problemu potrzebne rozwiązanie i 
+rozwiązujemy ten problem i szkolenie. Jest tu rozwiązaniem dobieranym do 
+konkretnej trudnych sytuacji konkretnego problemu, którym ludzie się mierzą. Inny 
+model to jest model organizacji, która mówi. 
+Wiecie, czy nie umiecie? Potrzebujemy, żebyście wszyscy przeszkolenie w 
+negocjacjach, bo tak w naszej organizacji ma być, że wszyscy mają umieć 
+negocjować. 
+Czyli zakłada się, że istnieje pewien. 
+Pewne kompendium kompetencji, które ludzie mają posiadać i nabywa się te 
+kompetencje doskonali tak w ramach organizacji uczącej, bo tego potrzebuje. No i 
+wreszcie model uczenia na życzenie, które za chwilę zrozumiemy, pod czym się różni 
+o te 2 modele. Nie wiem, czy chwili dać oznaczają, że organizm. 
+Decyduje ile szkolenia ma być i za dużo szkolenia bądź niepotrzebne szkolenie jest 
+
+--- Strona 3 ---
+niepotrzebne. 
+Ten model mówi nie. 
+Organizacje nie zawsze dokładnie rozumieją, o czym mówią. W związku z tym 
+komunikując się z KRM tutaj trzeba ostrożnym. 
+Będziemy to. 
+Procedowali dzisiaj także najpierw omówimy ten główny model i w nim omówimy 
+metody, bo metody działania w trakcie szkolenia są takie same, bo to nie narzędziom 
+się się różnić tylko celem procesu. 
+Tutaj. 
+Czyli na tym podstawowym modelu omówimy narzędzia, a potem konfrontujemy te 
+modele między sobą, żebyśmy zrozumieli subtelne różnice i konsekwencje. 
+No więc najpierw model luki. 
+Model zakłada, że zaczyna się od analizy potrzeb szkoleniowych. 
+Na podstawie tej analizy ustala się cele. Tak planuje szkolenie, czyli doświadczenie. 
+Ewaluacji i program szczegółowy i po zatwierdzeniu tego wszystkiego przeprowadza 
+się szkolenie, a potem się ocenia. 
+Dlatego model celowo racjonalny, że dobiera się środki do problemu i potem się 
+ocenia, czy się uda. 
+Państwo tutaj się teraz uczycie rozmaitych rzeczy ze mną. 
+I to jest ten model, czy nie ten model? 
+Innymi słowy, czy ten wykład jest zaplanowany według tego modelu? 
+Pomysły. 
+Edukacja ogólna w ogóle jest zaplanowana według tego modelu. 
+Gołym okiem widać, że uczyli was całe w szkołach, najprawdopodobniej w życiu z 
+tego nie będziecie korzystać, prawda? 
+Czyli powiedzenie, że dostosowujemy to, czego uczymy do tego, co ludzie 
+potrzebują, jest odkrywcze, byśmy złośliwie powiedzieli edukacji ogólnej jest inaczej. 
+Tu ten wykład też jest tak luźno związany z tym, czego państwo potrzebujecie, bo ja 
+sobie siadłem, pomyślałem, pewnie to im się przyda i. 
+Skonstruowałem wykład prawda, czyli p. 
+Perspektywy. 
+Postępu tak wobec edukacji ogólnej szkolenia pracownicze są odkryciem. 
+Bo nie twierdzą, że nie ma szkoleń dobrych po prostu. 
+Tylko tą szkolenia dostosowane do potrzeb grupy szkolonej bądź niedostosowany do 
+potrzeb grupy szkolonej, czyli kluczowym tym elementem różnicującym edukacji 
+
+--- Strona 4 ---
+ogólną od edukacji korporacyjnej czy szkoleniowej jest dostosowanie tego, co się 
+będzie działo do potrzeb grupy szkoleniowej. Jak to dostosowanie się robi? 
+No trzeba przeprowadzić. 
+Analizę lubi to się ładnie tutaj nazywa w tym modelu, stąd nazwa luką kompetencyjną 
+jest zła wiedza umiejętności bądź postawy i na tym polega część problemu oka. To są 
+te elementy, które brakuje do wykonania pracy. 
+Tę lukę musimy rozpoznać przygotowując szkolenie, prawda? 
+Jak byście rozpoznali tą lukę? 
+Jak się dowiedzieć tego ludziom, czego ludziom brakuje, żeby dobrze działać? 
+Bo zakładamy, że. 
+ 
+Izabela Bonowicz   9:32 
+No albo poprzez albo poprzez rozmowę, albo na przykład poprzez pojawiające się 
+błędy. Wtedy jesteśmy w stanie. 
+Zorientować się, że faktycznie pracownik ma luki w wiedzy. 
+ 
+Jacek Woźniak AEH   9:45 
+Dobra, jeśli robi błędy, to ma lukę, wiedzy czy umiejętnościach, rozmowę niech pani 
+to pociągnie. 
+ 
+Izabela Bonowicz   9:55 
+No powiedzmy w chwili, kiedy w danym zespole albo pojawia się jakiś problem i 
+faktycznie dyskutujemy i. 
+Ee, staramy się znaleźć jakieś rozwiązanie, no jesteśmy w stanie też, powiedzmy 
+podczas tej rozmowy po prostu zorientować się, że na przykład dany pracownik nie 
+ma tej wiedzy i dopiero podczas tej rozmowy ją pozyskuję. Nie wiem, czy idę w dobrą 
+stronę, ale tak po prostu rozumiem to. 
+ 
+Jacek Woźniak AEH   10:19 
+Tą grą w tym sensie, że nie chce pani pytać ludźmi, czego się chcą uczyć, bo to jest 
+podstawowa różnica, na którą na którą trzeba zwrócić uwagę. Czym innym jest 
+badanie potrzeb. 
+Czyli tego co ludzie faktycznie potrzebują, żeby dobrze pracować od badaniu życzeń 
+szkoleniowych życzenie szkoleniowe to jest, czego chcieliby się ludzie nauczyć i jeśli 
+spytamy ludzi, czego byście chcieli się nauczyć, bądź zadamy to pytanie, a czego 
+
+
+--- Strona 5 ---
+potrzebujecie się nauczyć? Wszystko jedno jak to sformułujemy językowo, to badamy 
+życzenia chęci. 
+A czego ludzie chcą się nauczyć, żeby być złośliwym? 
+Tego co jest modne, nie tego, czego potrzebują do pracy, tylko tego. 
+Co wydaje im się, że poprawi ich sytuację na rynku pracy w przyszłości, pozwoli 
+dobrze się poczuć i tak dalej, i tak dalej rzeczy niepotrzebnych to ja w tym sensie 
+akcentuję. 
+Zachęci szkoleniowe i w związku z tym z perspektywy organizacji nie chcemy im 
+dawać tego, co są oni chcą co najmniej w pierwszym przybliżeniu. Tak chcemy im dać 
+to, czego potrzebują do dzia. 
+Czyli tak jak pani mówiła, musimy ustalić potrzeby szkoleniowe i tę potrzeby 
+szkoleniowe. Znowu słusznie pani mówiła. 
+Głównie ustalamy przez obserwację, czyli podstawową metodą. 
+Zbierania informacji na temat tego, dlaczego źle pracuje. On popatrzcie jak słychać 
+jest to obserwacja te wyniki pracy, które pani chciała obserwować. To jest obserwacja 
+perspektywy dzięki rzeczy, bo miękkich, że tak będziemy mówili, czyli gadaniu z 
+ludźmi to śledzenie, czyli chodzenie za nim i patrzenie, jak on rozmawiał z ludźmi. 
+Prawda? To są te rzeczy, które? 
+Dają dużo informacji. 
+Czy wszystko? 
+No nie. 
+Obserwując czy nawet patrząc na dziennik samoobserwacji mamy tylko surowe dane 
+widoczne z zewnątrz, a ich znaczenie sens może musi być wyjaśniony w dialogu, 
+prawda? Czyli potrzebujemy jeszcze dodatkowych metod użyć w analizie potrzeb 
+szkoleniowych. Poza obserwacją, które wyjaśnią nam sens tego, co widzimy, prawda i 
+w tym sensie rozmawiamy z nimi tak, te wywiady są tutaj. 
+Rzeczywiście narzędziami stosowanymi, ale specyficzne wywiady, nie wywiady pod 
+tytułem czego byś się chciał nauczyć tylko wywiady. Podaj przykład trudnej sytuacji, 
+wyjaśnić, co tam jest trudnego dla ciebie, prawda? 
+Jeśli robimy ankiety, to nie po to, żeby coś tam liczyć, tylko właśnie po to, żeby 
+zebrać w inny sposób przykłady trudności, które i wyjaśnienia. 
+I właśnie nie. Na skąd te trudności się biorą? Stąd na tym śledzie mamy mocno 
+akcentowane, że elkie te metody kontakcie tak, by wiadome bazują na podaj 
+przykłady trudnych sytuacji, żebyśmy zrozumieli, na czym polega trudność. Wtedy 
+obserwujemy wtedy możemy dopytać. 
+
+--- Strona 6 ---
+Analiza dokumentacji jest oczywiście jedno. 
+Ze źródeł z badania procedur. 
+Takich. 
+Większych metod projekcyjnych, bo nie każdy się chce przyznać do tego, że coś jest 
+trudnego, ale może koledzy z tym mają tu prawda? Dostarczy nam tych informacji. 
+Reagowanie, ale przede wszystkim wywiady z dobrymi informatorami, czyli ludźmi, 
+który są rozsądni, mają real, wokół którego rozmawiamy i chcą z nami rozmawiać, bo 
+czyli są gotowi nam pomagać w tworzeniu. 
+Zrozumienia, jakie są trudne sytuacje i na tym ta trudność polega. 
+Czyli z perspektywy przygotowania z kolenia wywiady tak, ale raczej nie z 
+uczestnikiem byle jakim, tylko z dobrym informatorem, który wiemy skądinąd, że jest 
+rozsądny, ale przede wszystkim obserwację i dodatkowe informacje, które zbiera. 
+Problem, który to skoczyłem i do którego trzeba wrócić. To jest, że ludzie źle źle 
+pracują. Czy mają kłopoty w pracy w 2 różnych powodów? 
+Jeden powód to jest nie umieją tak czegoś z czymś sobie nie radzą, prawda? Ale 
+drugi powód możliwy nie da się. 
+Nie da się, bo im zabraniają, bo nie ma czasu, bo kierownicy nie pozwalają, czyli jest 
+konieczność oddzielenia części proceduralnych systemowych, że system jest taki, że 
+nie da się od tych części, które są edukacyjne, które są związane z wiedzą, 
+umiejętnościami bądź postawą, prawda? 
+I tylko na ten drugi element działają szkolenia, czyli w trakcie tej analizy musimy 
+różnić te 2 rzeczy i oddzielić miana tego. To jest władza, tak nie mamy władzy w 
+organizacji jako szkoleniowcy, a na to możemy wpłynąć przy pomocy szkolenia i i 
+rozmowy tak i innych rzeczy, prawda? 
+Problemy są oczywiście na poziomie jednostki zespołu organizacji to nieciekawe. 
+Jaki, jakie metody łączyć? A no takie, żeby uzupełniać dziury, prawda? Każda 
+metodyka badania społecznego, bo w tym świecie się mieścimy w tej chwili prawda? 
+To są typowe metody badań społecznych, żeby zrozumieć co dzieje źle źle i dlaczego 
+w działaniu między ludźmi ktoś widzą czegoś nie widzą i w związku z tym trzeba je 
+łączyć z dodatkami, żeby. 
+Znosić częściowo ograniczenia. 
+Całkowicie nigdy nie jesteśmy w stanie znieść. Zawsze musimy w którymś momencie 
+powiedzieć. Aha, wydaje nam się, ale. 
+Ktoś jesteśmy w stanie ustalić? 
+Rozmawiamy z ludźmi nie tylko dlatego, że potrzebujemy informacji. 
+
+--- Strona 7 ---
+Działanie szkoleniowe jest zawsze za. 
+Jest zawsze osadzone w życiu organizacji, chociażby dlatego, że oni wyjdą ze 
+szkolenia i będziemy potrzebowali iluś działań dodatkowych bądź. 
+Obawiamy się tego, że w trakcie szkolenia będziemy. 
+Mieli opór, cokolwiek to znaczy na tę w tym momencie szkolenie nie jest wykładem, 
+gdzie władzę ma. 
+Wykładowca i może się nie nie martwić tym, co ludzie myślą. 
+W związku z tym potrzebujemy ileś działań dodatkowych w ramach przygotowania 
+szkolenia, które informacyjnie tą niepotrzebne, ale je realizujemy. 
+Ze względu na inne cele, po pierwsze Wywiad z decydentem w k. Żeby nam lupa 
+zarysował, był partnerem, czyli poczuł, że jesteśmy zainteresowani partnerem i jego 
+opinią, żeby pokazać naczej i jego zaangażować. To samo z kierownikiem liniowym 
+on coś wie, ale przede wszystkim musi się nie bać, że na tym szkoleniu dziwne rzeczy 
+się zdarzą i związku z tym musimy im też porozmawiać. 
+Nawet wtedy, kiedy po wywiadzie z tymi 2 ludźmi mamy pełną jasność, to się 
+powinno dziać na szkoleniu, bo w spójnie mówią rozsądnie. To brzmi i dane, które 
+śmy zaobserwować dotychczas. 
+Żebrali są ewidentne, że to te tym się szkolenie powinno zająć. 
+Rozmawiamy z uczestnikami, rozmawiamy z uczestnikami albo bezpośrednio przez 
+wywiady albo ankietą, ponieważ ludzie lubią być konsultowani. W związku z tym 
+wspieramy od nich informacje na temat tego, co jest trudną sytuacją, co z jednej 
+strony daje im poczucie bycia konsultowanym po uczestnictwo w organizacji w 
+organizowaniu wydarzenia. Drugiej strony daje nam przykłady do języka to. 
+Które jako będziemy używać w trakcie szkolenia? 
+Budujemy sojuszników wśród uczestników. 
+Wyślij dotyczy to styków. No to rozmawiamy też ze stykami klientami uczestników. 
+No i raportu jemy. 
+Kierownikowi operacyjnemu ktoś my ustalili co chcemy robić dalej po to, żeby on 
+miał poczucie. 
+Że kontroluje sytuację, bo. 
+Bez jego współdziałania szkolenie się nie mogę. 
+Styli rozmowy to to, czy my dość szeroko nawet byśmy powiedzieli nawet wtedy, 
+kiedy z obserwacji i z wywiadu dobrym obserwatorem informatorem. Wiemy, co na 
+szkoleniu trzeba zrobić. 
+Praktycznie no to musimy ustalić, to to nie gra, prawda? Jakie są te właściwe procesy? 
+
+--- Strona 8 ---
+Potem zebrać informacje z perspektywy. 
+Wszystkich aktorów. 
+Przyczyny problemu. 
+Szukać rozwiązania. 
+Spróbujmy się zabawić, czyli zastanówmy się nad takim taką sytuacją. 
+Duża firma kol senter taka obsługująca telefony. 
+Że próbowali wychować swoich pracowników, żeby mówić dzień dobry, do widzenia 
+podstawowe zwroty grzecznościowe, żeby pracowali i okazuje się, że się nie da. 
+Wywalali robili różne rzeczy. W związku z tym. 
+Dom kupić szkolenie. 
+Dwudziesty konsultantów, którzy byli duże callcenter tą kurtkę, kupić dla nich 
+szkolenie. 
+Które ich nauczy podstawowych procedur obsługi klienta, czyli kierownicy tego kol 
+senter mówią nauczyć ludzi procedur obsługi klienta. 
+Procedury obsługi klienta. 
+Co byście zrobili dalej? 
+Jako jesteście konsultantem, który ma przygotować to szkolenie i przyprowadzić więc 
+trenerem na tym interesie jest, żeby to wszystko się udało i żebyś nie mogli zarobić 
+pieniądze. 
+Co byście zrobili dalej? 
+Zarząd mówi. 
+Te szkolić ich no a BCDE tak 7 procedur jak się obsługuje klienta w consent. 
+Jakieś pomysły? 
+Wszyscy poszli na obiad. Czy w sprawa wygląda na oczywistą? 
+No oni chcą kupić w instrukcjach to słychać, prawda? 
+Dom kupić jej strukturach dla doświadczonych pracowników powinni gdzie czuć 
+smród już tak, prawda? 
+Że doświadczonych pracowników nie czołga się przez instruktaż? 
+To w takim razie trzeba zbadać. 
+ 
+Izabela Bonowicz   22:53 
+No to może należałoby na przykład w takiej sytuacji zweryfikować, czy faktycznie ci 
+doświadczeni pracownicy są tak bardzo niekulturalni? Na przykład nie wiem, 
+odsłuchać rozmowę i zweryfikować w ogóle poziom obsługi tej klienta, żeby 
+
+
+--- Strona 9 ---
+faktycznie skonfrontować potrzeby, które przyszły od kierownictwa, w tym, co realnie 
+jest oferowane podczas wykonywania pracy. 
+ 
+Jacek Woźniak AEH   22:53 
+To to jest. 
+ 
+Izabela Bonowicz   23:15 
+Może to? 
+ 
+Jacek Woźniak AEH   23:15 
+Dokładnie tak rozumiemy, że kierownictwo wygląda, że bełkocze, prawda? 
+Zarząd napisałem żeby literek używać, no to powinniśmy. 
+To się nazywa na słuch, tak pewnie nie, bo mamy konsultantów mamy klientów jako 
+potencjalne źródło informacji i na słuch. Prawda? Jak puścimy na słuch? Tak, czyli 
+obserwacje pracy, to wygląda, że jest wzorowo tak, jeśli puścimy. 
+Dlatego, jak posłuchamy 2 3 rozmów wszystko jest jak trzeba. 
+Tak spytamy konsultantów, tego oni się chcą nauczyć, to oni grzecznie powiedzą 
+procedury obsługi klienta mamy w małym palcu. Chcesz to ci odszczekam to czego 
+nie umiemy i to nas rzeczywiście utrudnia nam obsługę klienta, to wchodzą coraz to 
+nowe telefony i my nie nadążamy z wiedzą nad tymi telefonami. 
+Nauczcie nas tak te tego czym się te nowe telefony różnią, ale nie uczcie nas obsługi 
+klienta. 
+W Polsce Center jest świetny, ten się ma najwyższe oceny satysfakcji klientów. 
+Klienci są zadowoleni z obsługi. 
+To państwo robicie dalej? 
+Uczucie ich telefonów? Czy uczycie ich obsługi klienta? 
+Żeby pójść na skróty? 
+Czy niczego ich nie uczycie? Bo klienci są zadowoleni, to jest też. 
+ 
+Izabela Bonowicz   25:10 
+No pewnie pewnie zastanawiałabym się nie odpuszczała bym i próbowałabym 
+zrozumieć jednak z czego wynika zapotrzebowanie, które przyszło od tych 
+kierowników. No bo skąd z czegoś ono wynika? Z drugiej strony potrzeby 
+pracowników i chęć Poznania nowych. 
+Procesów nie wiem, obsługi telefonów to już to już jest zapotrzebowanie. 
+
+
+--- Strona 10 ---
+Yy na szkolenia na życzenie czy jakkolwiek tak uzupełnienie jakieś wiedzy więc nie 
+wiem, nie wiem w którą stronę pójść dalej, ale coś mi tu śmierdzi. 
+ 
+Jacek Woźniak AEH   25:44 
+Coś śmierdzi na tym polega tys. Tylko wtedy teraz rozmowa jest sensowna z tą 
+analizą, kiedy coś jest nieoczywiste, prawda inaczej to jak, no jak się trzeba nauczyć 
+to się uczy, prawda? 
+Na czym tu polega problem? Rozumiemy, że to jest na życzenie te obsługa telefonów 
+i to im się nie należy, jeśli kierownicy nie uważają, że tego potrzebują. No to mówię, 
+ale taka jest prawda. Druga rzecz, którą chciałem przeczyścić, to, że klienci są 
+zadowoleni z poziomu obsługi. Nie ma znaczenia. Mam nadzieję, że rozumiecie 
+dlaczego. 
+To jest nieoczywiste. 
+ 
+Izabela Bonowicz   26:27 
+No jeżeli możemy tutaj dodać 2 zdania, żeby uzupełnić to to ja chętnie usłyszę jak. 
+ 
+Jacek Woźniak AEH   26:34 
+Dobra. 
+To, że klienci są zadowoleni, to sprawa klientów. Zarząd firmy decyduje, jaka jest 
+strategia i jeśli strategią, tak jak w tamtej firmie było jest nie tylko bycie najlepszym w 
+Polsce, ale lepszym niż klienci. W tej chwili chcą to, to jest ich decyzja i ona jest 
+uzasadniona, pili. Jeśli zarząd uważa, że konsultanci mają szczekać, to konsultanci 
+mają szczekać nawet jeśli klienci tego nie chcą. 
+Rozumiemy różnicę, to decyzja strategiczna, jaki jak obsługujemy klienta jest, a 
+klienci tą z niej zadowoleni czy nie, to jest inna para kaloszy. Znaczy możemy 
+zmieniać strategię, jeśli się okazuje, że jest niewłaściwa. Czyli jeśli zarząd uważa, że 
+coś powinno być robione inaczej, to ma być robione inaczej. 
+Pytanie tylko, czy oni umieją się z nami dogadać? Czyli czy to co mówią to jest 
+faktyczny problem, który oni chcą rozwiązać? 
+Co warto zrobić? Warto zrobić przyzwoity naszło. 
+Ee albo dopytać tych konsultantów przy zdarzają się wam sytuacje kiedy no na 
+wrzeszczycie na klienta czy coś zrobicie źle? Widać, że trudno się do tego przyznać, 
+skoro to gołym okiem jest rzadkie, bo jak na krótkim na podsłuchu wyszło to nic się 
+nie dzieje na długim na podsłuchu, kiedy zebrał przesłucha się wiele godzin rozmów, 
+
+
+--- Strona 11 ---
+to rzeczywiście zdarzają się sytuacje, w których konsultant nie wytrzymuje i zaczyna 
+pouczać klienta czy. 
+Na niego dużymi, drukowanymi literami przemawiać jak klient głupi jest prawda? 
+Zdarzają się takie sytuacje i o czym pewnie mówili kierownicy. 
+O jak poucza takiego klienta to zwykle to najmniej w tonie głosu jest 
+niedopuszczalne. 
+Sposób komunikowania. 
+W związku z tym najprawdopodobniej to, o co im chodziło, to jest, że w niektórych 
+sytuacjach rzadkich, ale żeby było gorzej, zwykle równo leżących wszyscy mają ten 
+problem. Dochodzi do tego, że że. 
+Konsultant wychodzi z nerw tak i zachowuje się nie tak jak powinien. 
+Z perspektywy tego, co z tym zrobić? Jak już zidentyfikowaliśmy sytuację i mamy 
+nasłuch pod tytułem na tym polega problem tak, czy niewłaściwych rozmowy byśmy 
+złapali, to można próbować analizować sytuację, dlaczego ten konsultant wyszedł z 
+nerw, prawda? 
+I jak się tego posłucha, to zwykle tak to się dzieje. Znacie analizę berno ską prawda 
+kiedy klient? 
+Pozycji dziecka wchodzi w interakcję. Mam takie głupie problem, ja wiem, że to każdy 
+powinien umieć tam telefonie to poprawić, ale ja nie umiem, bo taki taki pan mógłby 
+mi to wyjaśnić i w takiej, jeśli klient wchodzi z pozycji dziecka, to naturalny sposób 
+zdarza się, że konsultant wchodzi w pozycji dorosłego. Tak, ja Jestem mądry, ja ci to 
+zaraz wytłumaczę, a dołku, prawda? 
+No i klient i tak się toczy interakcja jak on przesadza z tym dorosłym bądź bądź to 
+biedne dziecko jest rzeczywiście matołkiem to tam się da dalej, że dzieją rzeczy 
+niewłaściwe. 
+To się dzieje z perspektywy konsultanta. On nie chce tak działać. On tak działa 
+dlatego, że to klient go prowokuje, a on nie rozumie tej sytuacji na rozum i w związku 
+z tym wchodzi w taką niewłaściwą poziom interakcyjne. 
+W związku z tym perspektywy szkolenia trzeba, żeby oni nauczyli się rozumieć tę 
+trudność sytuacji tę trudną sytuację. 
+No z tym językiem i. 
+Choć ćwiczyć wychodzenie z tej sytuacji, czyli nauczyć się procedury wyjścia do 
+dorosły dorosły, czyli poprawnej interakcji w kol. Senter i jak to się tak będzie robiło 
+to popatrzcie. Zakładamy, że ludzie jeśli pracują niewłaściwie to nie dlatego, że im się 
+nie chce, tylko czegoś nie widzą. 
+
+--- Strona 12 ---
+Nauczyliście to dostrzegać i jeszcze mieli sobie z tym poradzić. To by było dobrze, 
+prawda? 
+Czyli w tę stronę przygotowujemy to szkolenie, które pozwala. 
+Uczącym się nie tyle ćwik krok po kroku jak działać czy te procedury od obsługi 
+klienta? Ile uzyskać nowe rozumienie sytuacji, w której się znajdują rozumieć? 
+Dlaczego ta sytuacja była dla nich trudna, że nie umieli tak, czy świadomie działali 
+niewłaściwie i. 
+Rozumieć inaczej patrzeć na świat, prawda? To jest to, na czym polega zmiana? 
+Wywoła to jest to szkolenie, żeby ten zmianę w ten sposób wywołać. No to nie 
+możemy ich pouczać, bo inaczej, no zabiją prawda, czyli musimy zacier. 
+Prawić ich tym problemem, prawda? I potem możemy sobie ćwiczyć rozmaite 
+sytuacje. Trudne jest klientami. Zł. 
+Związane z tą zabawą innymi słowy. 
+Zrozumienie, na czym polega trudność, wymaga rozmów, myślenia i pomysłów w 
+rezultacie tak, ale część to zrozumienia. To różnica między głosami, prawda? To, że 
+konsultanci te nie widzą tej trudności, to dlatego, że oni nie rozumieją z czego ten ta 
+trudność się bramy. No dobra, czyli analiza potrzeb szkoleniowych jest pewnym 
+badaniem społecznym. 
+Wszystkimi konsekwencjami i musimy zrozumieć różnicę. 
+Osób, które się tam pojawiają, bo bez tego nie zrozumiemy problem. 
+Tyle mamy tutaj cele, poznać język włoski, interakcji w interakcji i wychodzić z tego. 
+Metodykę wychodzenia do właściwych interakcji. No i możemy już teraz planować 
+szkolenie, a ja się oczywiście nie mieszczę w zegarku. 
+Samo szkolenie robimy metodami aktywnymi bazującymi na niejakim Dubaju, który 
+mówi, że uczymy się przez działanie i należy w związku z tym działać, a nie wykładać 
+tak, czyli mamy mocne powiedzenie, że tradycyjne metody wykładowe są bezsensu 
+oraz. 
+Poleca, że dorośli uczą się efektywniej, wtedy, kiedy sami decydują, czego się chcą 
+uczyć, biorą za to odpowiedzialność i i kiedy uczenie polega na rozwiązywaniu 
+problemów dla nich realnych, czyli musimy zaprosić ludzi na szkoleniu 
+korporacyjnym, to rozwiązywania pewnych problemów, które czują jako ich realne 
+problemy z życia. Stąd zbieraliśmy te przykłady sytuacji trudnej. 
+Żeby wokół tych sytuacji trudnych dla nich móc pracować na szkolenie. 
+Problem, który jest w przypadku uczenia dorosłych, to, że to jest zmiana nawyku. 
+Innymi słowy, w tej w normalnej sytuacji oni w jakiś sposób nawykowo już działają, 
+
+--- Strona 13 ---
+bo żyją. 
+W związku z tym mamy rodzaj przełączania, które pow. 
+Jeśli eksport ex katedra i będziemy mówili tak, postępuj to nam to nas zabiją, 
+mówiąc, a co ty tam będziesz mówił, to ja żyję tą pracą, to ja ją wykonuję i i zarabiam 
+w ten sposób już wiele lat. W związku z tym ty. 
+Nie możesz wiedzieć, prawda? Czyli mamy? 
+Opór przed nowym rozwiązaniem, który podważa dotychczasowy sposób działania 
+oraz oczywiście samoocenę. 
+Musimy się liczyć z tym, że to oni sami muszą wymyślić to nowe rozwiązanie, bo jeśli 
+oni sami go nie wymyślą, to go odrzucą, prawda? Stąd pomysł na szkolenia 
+korporacyjne aktywne bazuje na pozytywach, na tym, że ludzie sobie dyskutują na tu 
+i teraz nad zaproponowanymi im do dyskusji rzeczami pod nimi, do sytuacji realnych 
+i na podstawie tych dyskusji tworzą pewne pomysły. 
+Jak lepiej sobie radzi w tej sytuacji? Mam nadzieję, że słyszycie psychodramy prawda? 
+Bo to jest jedna z podstawowych metod, których się do tego używa te tradycyjne 
+metody. 
+Nie grają w tym. 
+Jako metody aktywnych aktywnego szkolenia, bo. 
+Można odrobinkę, ale nie dotyczą życia, prawda? Firmy szkoleniowe są fajne przez 5 
+minut można pooglądać, ale nie o tym jest ten typ szkolenia, o którym tutaj 
+rozmawiamy. No to metody aktywizujące. 
+Od dużego palca podzielmy je sobie na te oparte o działanie, symulacje gry, analizy 
+przypadków. 
+O analizę danych i działanie, czyli senki psychodramy, byśmy powiedzieli po 
+waszemu i. 
+Tam przy learning do tego wrócimy osobno, bo to jest dziwaczna i nieznana wam 
+metoda i na osobistym doświadczeniu stenki zamianą ról, ale autor. 
+Działanie w terenie i bazujące na wysiłku fizycznym takie są grube metody i tyle. 
+Przejdźmy przez nie szybciutko, bo się rozgadałem niepotrzebnie symulacja 
+podstawowa metoda. 
+Zakłada, że działanie w sytuacji szkoleniowej odpowiada z pewnymi uproszczeniami 
+działaniu w sytuacji rzeczywistej i bierzemy nalog do tej realnej trudności i tworzymy 
+jakiś rodzaj struktury, w której ten rozwiązuje się problem. Podobny do sytuacji 
+zwykły. 
+Sposób. 
+
+--- Strona 14 ---
+Pytania tego narzędzia jest taka, że taki, że po wprowadzeniu tej symulacji, czyli 
+opisie reguł, uczestnicy działają sobie w sytuacji symulowanej, znaczy w tej sytuacji 
+sztucznej, tak zdobywając pewne doświadczenie działania w sytuacji sztucznej. 
+Uczeniem uczenie pojawia się dopiero w omówieniu i to nie tak od razu najpierw. 
+Dyskutuje się tak, czyli trener prowadzi dyskusję. 
+Której rozmawia się o tym, co się działo i dlaczego tak się działo, a nie inaczej. 
+Analizują doświadczenie tu i teraz swoje cele, działania i faktyczne rezultaty, które te 
+działania przyniosły dopiero jak zrozumieją, skąd się brały niepowodzenia, bądź 
+powodzenia w trakcie tej rozgrywki. Tej zabawy, sytuacji sztucznej formułuje się 
+zalecenia, co byśmy zrobił inaczej, gdybym grał w to drugi raz oraz jak to się ma do 
+życia, czyli jak wyglądają zalecenia? 
+To sytuacji realnej, tej podobnej do sztucznej. 
+Myślę, że tego typu wyjaśnienie jest wystarczające dla was. 
+Czyli, że jest instrukcja, realizacja w czasie realizacji? 
+To jest czas dla nich, ale jak marnują go za dużo, to możliwe są stopklatki i i jakieś 
+kier. 
+A właściwie flirtowanie, żeby się sami ukierunkowani nieco chcą zrobić dalej. Rolą 
+trenera jest tylko pilnowanie reguł, a a omówieniu musi pilnować, żeby pojawiły się 
+faktycznie wnioski i te wnioski wydobyć i wyakcentował bać tutaj mamy. 
+No wykład to przesada, ale zaakcentowanie kluczowych wniosków. 
+Symulacji jest 1000 rodzajów, oczywiście od najprostszej i nie wiem, czy znacie tak 
+taką zabawę pod tytułem, czy umiesz postępować zgodnie z instrukcją. Ktoś kiedyś 
+was robił w konia? Zabawa polega na tym, że każdy dostaje karteczkę, na której jest 
+napisane w 1:00 i nic nie rób, póki nie doczytasz do końca, a potem różne się. 
+Śmieszne rzeczy pod tytułem wstań, zakladasz, zaśpiewaj, zapisz, a na ostatni punkt z 
+tego nie rób tylko tylko. 
+Zegnij kartkę i schowa. 
+Co się dzieje w takiej sytuacji? No jak to w życiu nikt nie czyta do końca i zaczynają 
+piać, gwizdać i robić te rozmaite rzeczy. Śmieszne prawda, ale ilustruje pewien realny 
+problem z życia i o to chodzi tak, czyli o takie odniesienie do konkretnej trudności, 
+którą w życiu mamy. 
+Istnieje jakiś? 
+Drugi typ symulacji jest znaczne uproszczenie, coś budujemy z klocków czy 
+samolociki. Jakaś praca grupowa, prawda? Przy pomocy narzędzi sztucznych, która 
+jest omawiana potem na pracę grupową, na przykład tak czyli. 
+
+--- Strona 15 ---
+Jest oczywiście jakiś cel postawiony uczestnikom, no żeby to miało sens, ale 
+omówienie będzie dotyczyło nie tego wybudowaliście ładny domek z klocków, tylko 
+tego jak się wam współpracowało i tak dalej i tak dalej. 
+Są też symulacje bardzo otwarte. 
+Gdzie tych reguł jest niewiele i znacie bezludną wyspę? Tak rozbił się statek 
+lądowaliśmy na bezludnej wyspie kropka, tak i tak w akwarium obserwujemy, co oni 
+tam wychodzą, jak ta grupa będzie rozwiązywała, czyli cel jest słabo. Zarysowany 
+reguły są właściwie nie określone. 
+Stopień do określenia tej symulacji jest rozmaitą oczywiście. 
+Zle symulacyjnej mamy dodatkowy element rywalizacyjne oceniający prawda mamy 
+wiele razy rozgrywki realizowaną rozgrywkę, ale wyniki jednej rozgrywki wpływają na 
+drugą i jest to wyraźnie wymierzone, prawda i. 
+Przez ten wpływ. 
+Przez ten efekt dzieje się wpływ, lubię, lubią grać i wygrywać i rywalizacja tutaj dodaje 
+troszkę smaczku. 
+Toby nie powinien być. 
+I nie wpływać na to co co wychodzi, no bo życiu troszkę elementu losowego może 
+być, ale nie za dużo, bo to ma być narzędzie dydaktyczne. 
+I są to symulacje zwykła prawda reguły są skodyfikowane gracze są z motywowani 
+nie tylko chęcią wygrania, ale atrakcyjność tą sami zabaw jedno i drugie oznacza 
+rodzaj zabawy, prawda? 
+I atrakcyjność tej zabawy jest istotna po to, żeby ludzie chcieli, kto się bawić. 
+Czego się uczą? 
+Odpowiedź jest niewiele, naprawdę uzyskuje się dzięki symulacją rodzaj efektu. Aha, 
+czyli takiego zrozumienia mechanizmu, który się. 
+Toczył. 
+Który był celem gry? 
+Ukazanie, jakie jakiegoś mechanizmu zależności między pojęciami czy twierdzeniami 
+o rzeczywistości, jak to tu pięknie jest napisane, stąd ten efekt. Aha, zrozumiałem, że 
+tak jest rodzajem. 
+Przełożenia na na świat, tak? 
+Z tego, co tutaj dzieje się na szkolenie. 
+Czym innym jest aż tak, panie jane, panie janku? 
+ 
+Jan Bańkowski   44:11 
+
+
+--- Strona 16 ---
+Tak ja mam pytanie, a jak na długo zostaje taki efekt? Aha, po takim szkoleniu to taki 
+symulacji. 
+ 
+Jacek Woźniak AEH   44:17 
+Dobre pytanie. 
+Na chwilę będziemy na to odpowiadać naukowo, ale na krótko wy na tak zwane 
+krótką metę, jeśli było rzeczywiście odkrywcze, to zostaje, bo to jest jedno zdanie 
+ówka prawda jest ważne, żeby uwzględniać to, że oni też są wygrać. To są proste 
+myśli, które z tego zostają. 
+I one zwykle są na tyle odkrywcze, że się pamięta pytanie, słuszne oczywiście. 
+O to, czy to jest wiedza, to nie jest wiedza w tym sensie zostaje to jako rodzaj. Aha, 
+rozumiałem, mam poczucie, że odkryłem i jak znajdę się w sytuacji analogicznej w 
+Realu, to wtedy mi się. 
+Wszyscy wierzą, przypomni tylko tyle. 
+W tym sensie to nie jest dobre na narzędzie do uczenia tak proces, postępuj 
+procedura jest mikrofon po kroku, tak, no nie do tego. To narzędzie służy tak tylko 
+służy do takiego rozciągnięcia głowy, żeby. 
+Wydawało się człowiekowi, że lepiej rozumie sytuację i być może naprawdę lepiej 
+rozumieć sytuację realną, prawda? 
+Ale problem z wspomniałem efektu to jest faktyczny problem i mamy na ten temat 
+punkt, do którego chciałbym zdążyć. 
+Analiza przypadków naprawdę chodzi o dyskusję kryteriów decyzyjnych, no i i do 
+tego ona służy. Czyli ludzie podejmują decyzję indywidualnie w małych grupach 
+dyskutują, tak, podejmują decyzje. Potem dyskusja na forum pozwala rozpoznać 
+różne kryteria decyzyjne i tylko o to tutaj chodzi. W przypadku analizy przypadków. 
+Tego działania nie ma dużo action learning obiecałem i to jest ważne. 
+Jednym z zarzutów, które powszechnie podnosi się wobec szkoleń miękkich, który 
+zresztą pan Janek nam tutaj zasygnalizował, to, że nic z tego nie przenosi się na real, 
+czyli ludzie wychodzą ze szkolenia i mówi i mówią, świetnie byśmy się bawili i 
+uczyliśmy się robić samolociki z papieru, prawda? No bo o tym kolorowany coś tam 
+symulowali jako pracę grupową. 
+Pomysłem na to, żeby doszło do przenoszenia na real jest action learning czyli. 
+Dotyka, która zakłada, że to, co się dzieje w sali szkoleniowej, czyli jakiś rodzaj 
+przygotowania. 
+Działania realnego. 
+
+
+--- Strona 17 ---
+Pod z pomocą ludzi i trenera, że w następnym kroku te o działanie realne jest 
+wdrożone. 
+W Realu. 
+Dlaczego ludzie nie wdrażają działanie w Realu mimo że tak świetnie im szło? W sali 
+szkoleniowej powstali szkoleniowej i nie boli tutaj się nic złego nie stanie, nikt nie 
+powie, nie, nie wyleją nas pracy, jeśli się nie uda, prawda? W Realu istnieje prawdziwe 
+obciążenie kosztami niewłaściwej decyzji i w związku z tym jeden z powodów, dla 
+którego nie przenosi się rzeczy, spali do Realu jest to. 
+Lęk przed tym. 
+Obciążeniem, prawda? Jeśli w sali szkoleniowej przygotujemy dość bezpieczne 
+działanie, to może się go uda wdrożyć w Realu, chociaż częściowo. 
+Warunkiem, żeby to miało sens, jest powrót do sali szkoleniowej, w której to sali 
+szkoleniowej analizujemy wspólnie. To ci się udało wdrożyć, czego nie wdrożyły i 
+dlaczego, co trzeba być zrobić jeszcze, żeby się to udało wdrożyć i planujemy 
+następny krok, czyli działanie w Realu i kolejne. 
+Są analizę w sali szkoleniowej wspólną na temat tego, co ci się udało. Coś się nie 
+udało, prawda? 
+Czyli założeniem tej metodyki jest wielokrotność szkolenia przeplatanego działaniem 
+w Realu, które jest przygotowywane w sali szkoleniowej. 
+To przygotowywanie może być różne od mniej lub bardziej dyrektyw nego mówienia 
+najlepiej to tak zrobić. Zwykle to się robi oczywiście faceita cynie, że to grupa radzik. 
+Jak czy pomaga wymyśleć dlaczego to poszło źle, a trener tylko face lituje tę dyskusję 
+grupową, czyli etapy prac między spotkaniami są wyznaczone albo przez Plan 
+uczenia, ale zwykle przez jakieś naturalne etapy realnego projektu, który się dzieje. 
+Taka metodyka powracania pozwala zdobyć doświadczenie realnym projekcie i 
+omawiać go w bezpiecznej sytuacji, prawda i doskonalić koszty porażek są 
+ograniczone przez wsparcie w trakcie planowania. Prawda, czyli zakłada się, że 
+przygotowane przez mądrych ludzi wspólnie działanie. 
+Nie spowoduje, że go wyleją z roboty. 
+Tak wygląda ta metodyka. 
+On przeczenia, jak gdyby działań szkoleniowych z działaniami realnymi zalety 
+pomaga próbować, że rozwija praktyczne, no i warianty. 
+Kiedy no takie projekty po szkoleniowe dodatkową informacją zwrotną, planowanie 
+po kroku rozmaitych wariantach to się robi i to się nazywa. Action learning nie ma to 
+polskiego terminu. Jest to uznana metodyka uczenia łącząca pracę z praktyką, 
+
+--- Strona 18 ---
+prawda? 
+Co się daje pokolenia scenki to rozumiecie, co to jest prawda? Typowa psychodrama 
+ochrona głównego aktora w trakcie omówienia. Przepraszam, że w tym spieszyłam, 
+ale widać się rozgadałem. 
+To możenie scenki, no to i trudność senki polega na tym, że. 
+Pokazujemy swoje faktyczne wartości, prawda? Wcielamy się w człowieka, mimo że 
+mamy pewien opis. 
+Ograniczeń czy pis pejsów, który się wcielamy. 
+To potem to, co się dzieje między ludźmi, dzieje się naprawdę tak, a nie tylko w 
+symulowanej rzeczywistości. 
+Analiza tego na komunikację na niespełnione zamiary. Tak, to jest to to, co się dzieje, 
+że w analizie trener ma pilnować bezpieczeństwa aktorów, czyli zaczynamy od 
+pozytywów. 
+Czyli główny aktor mówi, co mu się udało. Partner mówi tą, co się głównemu 
+aktorowi udało. 
+Sala mówi coś o aktorowi udało, a dopiero potem zastanawiamy się, co mógł zrobić 
+inaczej i co by to mogło przynieść. 
+Wzmocnienie oczywiste centki są w otwartych scenariuszach. 
+Na sali dorosłych, menadżerów dwudziesto osobowych mamy jak w banku. Jakże jak 
+zrobimy kółko ćwiczenia odmawiania, to ktoś okaże się mieć problem z 
+powiedzeniem nie, nie zrobię tego. 
+Tutaj mamy dość prostą instrukcję, tak asertywną, jak powinien wyglądać formuła. 
+Odmawiania w związku z tym jest to rodzaj ćwiczenia tej formuły, którą 
+wprowadzamy dopiero, jak się okaże, że jest potrzebna tak, czyli jak się okaże, że ktoś 
+nie ma z tym kłopot. 
+Cenka pod tytułem spóźnił się twój podwładny. Siódmy raz porozmawiaj z nim, żeby 
+tego więcej nie robił. Mamy lekko zarysowany ograniczenia i sobie grają. 
+Ograniczenia mogą być zarysowane na kilku stronkach stronach, tak jak jest studiach 
+negocjacyjnych, ale wtedy jeśli to jest idea analiza przypadku wymagająca czytania i 
+rozumienia i policzenia to omówi. 
+Nie, nie może być na czystą komunikację, musi być też jakimś odniesieniem do teorii, 
+która. 
+Tu się gruntuje tak na. 
+I wykorzystywana jest w tej konkretnej rozmowie. Mocno chciałem powiedzieć, że 
+scenki niczego się nie uczą, żebyśmy tutaj mieli jasność, po jednym nie ćwiczą 
+
+--- Strona 19 ---
+umiejętności po jednym z. 
+Rodzajów scenki jest scenka z zamianą ról, prawda, czyli jak kierownik mówi, że ma 
+kłopoty, spóźniający mi się podwładnymi, to prosimy, żeby zagrał spóźniając tego się 
+podwładnego i ktoś go t. 
+Traktuję jak w roli kierownika, żeby odczuł tak, co to znaczy. 
+Jak się nakręca ta spirala? Dyskusja? 
+Outdoor być może nie znacie, a jak znacie to posłuchajcie. 
+Jerzy się, że ludzie. 
+I znacznie mało sprawni tutaj urzędnicy korporacyjni, jeśli się zmęczą, to lepiej 
+pamiętają wydarzenie. Lepiej pamiętają treści nauczone raz mniej się kontrolują. W 
+związku z tym można wywołać sytuację, które nie pojawiłyby się w normalnej sali 
+szkoleniowej. 
+W praktyce to jest oczywiście. 
+To są oczywiście ćwiczenia symulacyjne symulacje, gdzie mała grupa realizuje jakieś 
+zadania i i potem się to mawia na treści szkoleniowe jak zwykłą symulację, ale czyli na 
+pracę grupową przywództwo komunikacją, udzielaniem wsparcia, ale to dlaczego to 
+robimy poza przyjemnością chodzenia po świeżym powietrzu, to jest, że jak się ludzie 
+troszkę pod męczą to pojawiają się atwiej silne emocje i mniej kontrolowane. 
+W życiu się zdarza normalnym, że ktoś kogoś opieprzy brzydkim słowem, kto się nie 
+dzieje nigdy w sali szkoleniowej, bo ludzie się kontrolują. Tutaj możemy o tym 
+porozmawiać, że taki problem istnieje. Jak się z tym czułeś? Dlaczego to nie należy 
+przesadzać z tymi brzydkimi słowy i tak dalej? Czyli mamy jedną okazję do wywołania 
+zachowania, które warto omawiać. 
+Druga rzecz po co to robimy? Mówi się, że silniejsze, silniejsze zapamiętanie, dzięki 
+tym silnym emocjom, które się biorą zmęczenia i poczucia subiektywnego 
+zagrożenia, bo tam się no, pojawiają takie wysokie liny i rozmaite rzeczy, które mają 
+wywołać strach, jeśli wywołają strach, to pojawia się prośba o pomoc, a prośbę o 
+pomoc autentyczną tak wsparcie. 
+Nie da się wywołać w sali, w związku z tym te sytuacje. 
+Służą też szkoleniowy tematu. 
+To było wyjaśnienie, jak to się używa. Szkoleniowo używamy. To oczywiście też 
+integracyjne, motywacyjne jako element historii zespołu, czyli ludzie się bawią tak w 
+bujając się na linach, a a omówienia są pod tytułem. Fajnie było prawda? Na czym 
+polega trudność? Tak bardziej takie mięciutkie i króciutkie, a jest to głównie zabawa. 
+Autor używamy. 
+
+--- Strona 20 ---
+Interwencja konsultingowych jak jest konflikt w zespole trepem? Na ogół to ułatwi się 
+go otwiera w sytuacji aut drogowej, a potem przepracowuje już palić. Jak jest łatwe 
+trenerzy, trenerzy, ale nas czeka ewaluacja. 
+Bo to jest prawdziwy problem w tej metody w tej metodyce mięciutkiej, która 
+niczego nie uczy naprawdę. 
+Czyli śmy sprzedawać piwo? Wyobraźmy sobie, że przed szkoleniem sprzedawali 400 
+skrzynek piwa. W ciągu tygodnia poszli na szkolenie i sprzedają 500 rynek. W ciągu 
+tygodnia. Dobrze szkolenie czy złe? 
+No wiem, że głupie pytanie, ale powiedzcie. 
+ 
+Małgorzata Grono   57:39 
+Pytanie, jakie były założenia, o ile miało wzrosnąć? 
+ 
+Jacek Woźniak AEH   57:41 
+No mieli sprzedawać więcej piwa pamiętam. 
+One w tej miękkiej metodyce nie ma założenia o 50%, podnosimy efektywność, nie 
+da się tak. 
+Ma być lepiej. 
+ 
+Małgorzata Grono   57:55 
+No to jak sprzedają 5 to jest lepiej. 
+ 
+Izabela Bonowicz   57:57 
+No to jest lepiej, to dobrze. 
+ 
+Jacek Woźniak AEH   57:59 
+Właśnie na tym polega hak, który znaczy pułapka, w którą was wrzucam grupa. 
+Nie szkolona sprzedawała przed szkoleniem też 400. Nic nie nie mieli, a teraz 
+sprzedają 600 w tydzień. 
+To co do czego ten absurdalny przykład do dąży, bo mam nadzieję, że wszyscy 
+rozumiecie, że umiejętności są nieważne. To sprzedawaniu piwa, ważne jest, czy są 
+mecze i czy jest pogoda i czy piwo jest knajpie, nad czym w tej w sklepie to co jest 
+istotne to w przypadku. 
+Oddziaływania na realne wydarzenia i grupowe. 
+Nie działa tylko szkolenie, tylko zawsze działa tło, prawda? Czyli mamy. 
+
+
+--- Strona 21 ---
+Jeśli post wykazał ini set, to te 500 skrzynek. 
+Mogło wynikać ze szkolenia albo zmiany w otoczeniu. 
+Mecz akurat jest w tym tygodniu i więcej piwa się sprzedaje, prawda? Czyli 
+potrzebujemy grupy kontroli. 
+ 
+Małgorzata Grono   59:03 
+Albo wprowadzenie do kibiców. 
+ 
+Jacek Woźniak AEH   59:06 
+Tak. 
+Potrzebujemy grupy kontroli. 
+ 
+Małgorzata Grono   59:07 
+Albo wprowadzenie. 
+ 
+Jacek Woźniak AEH   59:11 
+Potrzebujemy grupę kontrolną, a nie tylko obserwowanie grupy szkolonej, żeby 
+praktycznie ocenić, czy szkolenie coś zmieniło w rzeczywistości, prawda? I to jest 
+pierwsza uwaga, którą warto zapamiętać jako efekt. Aha. 
+Druga uwaga to jest w jakich obszarach zmiana występuje no i niejaki kilpatrick 
+prowadził coś, co nazwał 4. 
+Poziomami oceny efektów szkolenia to faktycznie było 4 różnymi obszarami, na które 
+szkolenie może wpłynąć. 
+I ten język się używa w związku z tym należy się nauczyć. 
+Pierwszy obszar, na który szkolenie może wpłynąć to jest opinia ludzi o szkolenie. 
+Opinie ludzi o szkoleniu zbieramy zwykle ankietą, na zakończenie której pytamy. 
+Fajne było szkolenie, dużo się nauczyłeś tak tak tak, prawda? 
+Tę opinię możemy zbierać. 
+Są tak dyskusja. 
+Plusów minusów dowolnie. 
+Lena reakcji, czyli zmiany opinii o szkoleniu po szkoleniu. 
+Nie dowodzi i tego na temat tego, czy się czegoś nauczyli, prawda? 
+Rozumiemy tak, to jest to oczywi związku z tym drugi poziom oceny efektów 
+szkolenia to jest ocena. 
+Ty się czegoś nauczyli, no i zwykle to się robi jakimś testem na zakończenie wiedzy, a 
+
+
+--- Strona 22 ---
+jeśli ma być przyrod, to robimy jeszcze pretekst przed szkoleniem i mamy różnicę 
+jako przyrost. 
+Trzeci poziom zmian, które szkolenie ma może wywołać, to jest zmiany sytuacji 
+realnej, czyli w pracy po szkoleniu. 
+W jaki sposób możemy to wiedzieć? No najlepiej by było, gdybyśmy ich obserwowali 
+tak, zakładając, że szkolenie dotyczy takich rzeczy, jak się zachowują, czy zachowują 
+się zgodnie z tym, jak jak żeśmy ich uczyli. 
+Można próbować obserwować nie ciągle tylko tajemniczym klientem, jak się 
+zachowują w piątek wieczorem. No a można pytać ludzi, którzy powinni to wiedzieć, 
+czyli kierowników, czy jest postęp zachowują się inaczej? 
+I wreszcie partii poziom, na które szkolenie ma oddziaływać to jest poziom 
+wskaźników organizacyjnych, czyli czy sprzedają więcej piwa? W rezultacie tego 
+wszystkiego, że się zachowują po nowemu, że się czegoś nauczyli. 
+Na fajnym szkoleniu. 
+O który efekt chodzi o organizację? 
+ 
+Małgorzata Grono   1:02:10 
+Pewnie czy sprzedali więcej. 
+ 
+Jan Bańkowski   1:02:11 
+Czwarty. 
+ 
+Jacek Woźniak AEH   1:02:13 
+Piwa tylko ten prawda z perspektywy organizacji chodzi tylko o efekt poziomu 
+czwartego, prawda? 
+Wszystko inne nie gra, tak w sensie nie jest organizacji do szczęścia potrzebne. 
+Ich Patryk mówi Maciej mierzyć 4 poziomy, ponieważ. 
+Jeśli się okaże, że. 
+Ponieważ. 
+Badanie reakcji mówi, że oni Filip się chcieli zastosować, czyli jest miarą nie. 
+Zadowolenia tylko chęci wdrożenia rzeczy w życie, a badanie nauki mierzy to, że 
+umieli. 
+Te 2 rzeczy robimy w sali łatwe, tanie można to robić, nie szkodzi. 
+Jeśli chcieli i umieli, i. 
+Stwierdziliśmy, że stosują, czyli obserwacje pokazały, że się zachowują po nowemu, to 
+
+
+--- Strona 23 ---
+jeśli nie sprzedaje się więcej piwa, to nie dlatego, że oni nie sprzedają więcej piwa, 
+tylko działa jakiś czynnik w tle, który blokuje sprzedaż piwa. Pogoda się zepsuła. 
+Czyli mierzymy 4 poziomy po to, żeby móc się obronić, jeśli efekt organizacyjny. 
+Nic się nie zmieni. 
+Mierzymy 4 poziomy po to mówi kilpatrick, żeby kieł pomóc. 
+Przyznać do sprzedaży piwa, jeśli jest wzrost, czyli. 
+Zmotywowali śmy i nauczyliśmy, zastosowali, sprzedają więcej piwa, czyli cała ta 
+metodyka służy argumentacji za tym, że szkolenie przyniosło efekt pożądany i tylko 
+tyle, czyli jest to język do uzasadniania tak, że. 
+Należy tak należy. 
+Za szkolenie. 
+Pomogło organizacji zarabiać pieniądze mniej więcej tak to się mówi. Problem, który 
+jest w Realu jest taki, że nikt nie mierzy 4 poziomów, mimo że kilpatrick mówił 50 lat 
+temu, 70 już pięćdziesiąty dziewiąty. 
+Takie to wierzyć. 
+Ile mierzy się poziom pierwszy? 
+Ankietę po szkoleniu, bo to łatwe czasem się mierzy drugi, szczególnie jeśli to było 
+szkolenie techniczne, czyli mieli się nauczyć jakiś procedury dodatkowo. 
+Poziom trzeci mierzy się rzadko, a sporadycznie poziom czwarty. Tak wyglądają dane 
+na temat tego, jak się faktycznie tej metodyki używa. 
+I perspektywy nas uczonych to jest skandal i jakie to wyjaśnić, dlaczego tak jest? 
+Jeden ze sposobów wyjaśnienia jest taki, to ctery rzeczy niezwiązane znaczenia co 
+mierzy. 
+Drugi poziom to jest ten drugie wyjaśnienie, to jest to, co tutaj państwu 
+zaprezentowałem. Innymi słowy, że te 2 rzeczy pierwsze mierzone w sali są 
+niezbędnym krokiem do tego, żeby pojawił się efekt trzeciego rzędu jest łańcuch 
+oddziaływania. To, że oni się inaczej zachowują w pracy, powoduje, że powstaje 
+więcej piwa dodanego, czyli temy się powołać na łańcuch przyczynowo skutkowy. 
+Oddziaływania efektów szkolenia, że to jest to to taki Patryk uważam. 
+Faktycznie niektóre książki tak mówią moim zdaniem tekst i Patryka lita literalnie był 
+słabszy. To znaczy słabszy, mądrzejszy, no bo wszyscy wiedzą, że sprzedaż piwa 
+zależy od czynników zewnętrznych. Prawda, czyli kirkpatrick faktycznie pisał, chodzi o 
+to, że możemy przekonać decydentów, że to myśmy sprzedali to piwo, a nie zmiana 
+pogody, czyli łańcuch oddziaływania ma znaczenie perswazyjne. 
+Tak idzie te to, co mówią na ten temat szkoleniowcy, ale psychologowie są dziwaczni 
+
+--- Strona 24 ---
+i jak ta analizy stały się standardowym narzędziem psychologicznym. 
+Syna, ale to niejaki profesor linger wymyślił, że zbada czy przypadkiem nie jest tak, że 
+bo to rozsądne by było, że prawda się poziom pierwszy dlatego, że. 
+Pytanie poziomu trzeciego jest drogi, a naprawdę uczciwie rzecz biorąc wszyscy 
+rozumiemy, że maksimum tego, na co szkolenie jest w stanie płynąć to na w szkole 
+na poziom trzeci, prawda? No bo to ile się piwa? Sprzedaż zależy od pogody, a nie 
+tylko od tego, że oni się dobrze zachowują na dobre ich zachowanie możemy mieć 
+jakiś wpływ przy pomocy szkolenia na to, co zachowanie przyniesie, wpływa kontekst 
+plus dobre zachowanie oczywiście. 
+W związku z tym, że rozsądnie by było znaczy, że szkoleniowcy byliby mądrzy, gdyby 
+mierzyli poziom pierwszy dlatego, że tanio da się to zrobić, a poziom trzeci z tego 
+wynika automatem ty istnieje korelacja. 
+Próbował to zrobić i wyszło, że tak nie jest, czyli że nie ma tej korelacji pomiędzy. 
+Ankietami i wynikiem ankiet, a transferem w związku z tym pojawiła się moda na 
+mówienie brzydkich słów na temat ankiet, że to nie jest smail ****, bo tam się często 
+używa buziek jako. 
+Zadowolenia tylko small **** ****. 
+Możecie spotkać w książkach powiedzenie, że to jest bez sensu. 
+Oczywiście perspektywy szkoleniowców to była obraza w związku z tym minęło 10 
+lat, pojawiło się więcej prac i faceci od szkoleń zaprosili, a i gera, żeby procedura była 
+ta sama do towarzystwa i zrobili Jeszcze raz to samo badanko tylko na większej puli 
+artykułów. No i wyszło, że jest tak jak trzeba, poziom pierwszy jest lepszym 
+prognostykiem. 
+Transferu niższy poziom drugi. 
+Innymi słowy, stan wiedzy naukowej z tego od dwutysięcznego roku był taki, że 
+aligner może miał rację, czyli szkoleniowcy. Dlatego wierzą ankietę, że to prognozuje 
+transfer. 
+Mam nadzieję, że rozumiecie, że to wszystko jest żart naukowy. Po co zbieramy 
+ankiety po szkoleniu? 
+Jaki jest sens zbierania ankiet po szkoleniu? No bo rozumiecie, że to jest kant, który 
+nam tu kilpatrick proponuje oszukiwanie tego zarządu, prawda? 
+To w takim razie szkoleniowcy robią kiedy podszkolenie. 
+ 
+Jan Bańkowski   1:09:42 
+Żeby mieć dowód, że się odbyło? 
+
+
+--- Strona 25 ---
+ 
+Jacek Woźniak AEH   1:09:45 
+No dobra, jeden pomysł, tak rozumiemy, że ludzie byli na szkoleniu, więc jakiś rodzaj 
+dowodu istnieje. 
+ 
+Małgorzata Grono   1:09:54 
+No to żeby udowodnić, że to? 
+ 
+Paulina Warejko   1:09:54 
+Sprawdzają opinie o szkoleniu. 
+ 
+Jacek Woźniak AEH   1:09:57 
+Ta opinia. 
+ 
+Małgorzata Grono   1:10:00 
+Po to, żeby robić następne szkolenia w innych firmach. 
+ 
+Jacek Woźniak AEH   1:10:05 
+Koniecznie innej firmy opinie potrzebują po to, żeby poprawić szkolenie, czyli to jest 
+informacja zwrotna dla trenera należy to robić, bo to jak pytamy, który fragment ci 
+się podobał, który ci się nie podobał, czy w ogóle jest dobrze i mamy standardową 
+opinię, czyli wiemy, jak typowo szkolenie jest oceniane tej ankiecie. No to wiemy, czy 
+poszło dobrze czy źle, czyli z perspektywy po co to się robi? 
+To jest sensowne działanie, ale ono służy. Trener rowi do przygotowania następnego 
+szkolenia, żeby nie popełniać tych samych błędów. 
+Po co robimy egzaminy? Co nas obchodzi, czy w piątek po południu ktoś pamięta 
+jakieś rzeczy? 
+Schować, bo tam jest napisane. 
+ 
+Paulina Warejko   1:10:56 
+Sprawdzamy wiedzę po szkoleniu. 
+ 
+Jacek Woźniak AEH   1:10:58 
+Ale przecież to bzdura jest, mam nadzieję, że rozumiecie to. 
+To nie ma znaczenia, czy ktoś w piątek po południu coś pamięta. 
+
+
+--- Strona 26 ---
+Tak samo jak nie ma znaczenia, czy po wykładzie wszystko pamiętacie. 
+Bo i tak zapomnicie. 
+Po co to się robi? 
+ 
+Paulina Warejko   1:11:23 
+Możesz mieć oficjalne wyniki. 
+ 
+Jacek Woźniak AEH   1:11:23 
+To jest być może nie. 
+Ale to wszyscy w nosie mają w Realu jesteśmy tak prawdziwej świecie. 
+Wiemy, że to ta dana nic nie znaczy natychmiast zapomną, tak. 
+To czy pamiętają w piątek po południu nie ma znaczenia. 
+No dobra, to widać, że jest o czym rozmawiać. Wynik testu to są chwilowe 
+zapamiętanie treści w związku z tym nie ma sensu tak zbierać w tej danej. 
+Chyba, że zbieramy ją nie po to, żeby sprawdzić się nauczyli tylko żeby utrwalić 
+pewne treści, czyli egzamin końcowy jest narzędziem uczenia utrwalania, a nie 
+kontroli tego czy umieją, bo zapamiętanie w piątek po południu nie ma znaczenia. 
+Byli tak, przygotowujemy ten egzamin, żeby. 
+Po pierwsze. 
+Kluczowe rzeczy powtórzyć po drugiej na tym polega te ważny moment. 
+Nie chodzi o to, żeby zrobić egzamin i już tylko żeby zrobić powtórzenie tak, czyli po 
+egzaminie wyjaśniamy, jakie są poprawne odpowiedzi w przypadku edukacji 
+uniwersyteckiej. Zakładamy, że państwo to sobie wyjaśniają między sobą, czyli trwala 
+się kluczowe rzeczy i do tego to służy, prawda? Informacja zwrotna trenera co słabo 
+zostało zapamiętane, też się przyda. Czyli to są rzeczy, które. 
+Tą sensowne, ale nie do tego, do czego się ich używa. Z perspektywy kirkpatricka z 
+transferem. 
+Zwykle jest tak, że jeśli to badamy przez tajemniczego klienta, to to jest kompletna 
+fikcja, prawda? Tajemniczy klient raz spada w tygodniu na 5 minut i wypadkową 
+rzecz. 
+Natomiast fakt istnienia tajemniczego klienta jest ważny dlaczego? Bo mówi ludziom, 
+że te zachowania są walne brata uwagę. 
+Na to, że trzeba ich przestrzegać i motywuje do tego, żeby ich przestrzegać. 
+Czyli pomiar transferu zwykłą metodą naprawdę? 
+Zwraca uwagę na konieczność wdrożenia tych rzeczy, które były na szkoleniu, czyli 
+
+
+--- Strona 27 ---
+jest narzędziem motywacyjnym, a nie kontrolującym, bo wartość kontrolna jest 
+żadna, no zawsze. 
+Cześć komuś czasem się nie uda, prawda? Jak to w życiu? 
+Pomaga oczywiście rozpoznać bariery dla transferu, czyli czy coś nie blokuje? Czyli 
+jak tajemniczy klient widzi, że coś nie gra? No to rozmawiają. Dlaczego tak się dzieje? 
+Może kierownik zabronili tak tak. 
+Wynik organizacyjny to też rozpoznawanie barier. No bo czy jakieś inne rzeczy nie 
+działają? 
+I zwraca uwagę zarządu na dodatkowe działania, które trzeba wdrożyć, aby utrwalić 
+te treści, które mieliśmy. 
+I z perspektywy modelu model jest sensowny, używa się go do troszkę innych rzeczy 
+niż trzeba. 
+Twarde dobrze, ale chyba się nie uda to zostawmy to. No dobra, to szybciutko mamy 
+3 minuty istnieje. Pomyśli pan, że do każdego działania organizacyjnego trzeba 
+obliczyć, czy ono zapłaciło za siebie i to się nazywa britten o Investment, czyli zwrot z 
+inwestycji, jaką żeśmy ponieśli. 
+Spedycją mają być ma być szkolenie, co oznacza koszty bezpośrednie rozmaitych 
+typów, przygotowanie, przeprowadzenie atrakcje, dodatkowe, koszty pośrednie 
+rozmaitych typów, które ponosimy i nieobecność pracy. Mam nadzieję dla wszystkich 
+jest oczywiste, jest podstawowym kosztem szkolenia. 
+Stąd organizacje dążą do skracania szkoleń, ponieważ te wszystkie koszty i całe piwo, 
+które oni wypiją, to jest pikuś w porównaniu z tym, ile kosztuje nieobecność w pracy, 
+chyba że nie, że szkolimy ludzi, którzy pracują za miskę ryżu, prawda? 
+Dodał zasady, jak mamy w 10 prezesów na sali, każdy z nich zarabia milion. To to, że 
+on przez 2 dni nie pracuje, kosztuje firmę nieskończoność, prawda? 
+Ale te koszty umiemy liczyć, to jest łatwe. To, co jest trudne, to policzenie zysków. 
+Standardowo przyjmuje się bez żadnego rozsądnego uzasadnienia, że przy 
+szkoleniach sprzedażowych przyjmuje się przyrost sprzedaży, czyli zysk z 3 miesięcy, 
+a nie z 30 lat. No bo można powiedzieć, potem się zaciera. Czy inne rzeczy działają? 
+W przypadku szkoleń innego typu, podstawowym odniesieniem do tego skąd wziąć 
+zysk, to jest spadek rotacji, a rotacja jest łatwa do wyliczenia ile kosztuje no bo 
+rekrutacja no bo w szkolenie wstępne, bo adaptacja czyli mamy jakąś liczbę. Zwykle 
+jest tak, że jeśli ludzie są szkoleni. 
+Cyklem szkoleniowym to zwykle w tym okresie spada. Fluktuacja przestają odchodzić, 
+bo coś się ciekawego dzieje i ten koszt czy ten spadek da się przeliczyć na złotówki, 
+
+--- Strona 28 ---
+ponieważ ze szkolenia ma być złotówkach, prawda? 
+Zarządzanie jest nauką o liczbach, mamy dzielić złotówki przez złotówki, żeby 
+powiedzieć, że. 
+Zapłaciliśmy mniej za szkolenie niż żeśmy zarobili, czyli, że to jest większe od Jedynki. 
+Do obrony dobrostan klienta to wiemy przeliczać na udział w rynku to, że. 
+Wskaźnik zadowolenia klienta ten wskaźnik marketing stale zbiera, można się do 
+niego odwołać. 
+Noś to łatwe. 
+I jakoś możemy próbować te te. 
+Zyski ze szkolenia, czatować i w związku z tym uzasadniać, że organizacja w ten 
+sposób zarobiła pieniądze, a drugi sposób to niestety dopiero w grudniu, bo zegar 
+nas dogonił. 
+Ja bym w związku z tym na tym przerwał. Przepraszam, że nie dokończyłem, ale 
+chciałbym, ale nie skończę patrząc na slajdy pij, zostawmy to na grudzień, chyba, że 
+są jakieś pytania o uwagi komentarze na tuiteraz. 
+Nie słyszę, dziękuję w takim razie i zapraszam do przysyłania prac tylko w wordzie, 
+żebym mógł na tym mazać, bo mi się wtedy lepiej czyta i szybkie informacje zwrotna 
+powstaje dzięki dzięki. 
+ 
+Izabela Bonowicz   1:18:48 
+Dziękujemy do widzenia. 
+ 
+Elżbieta Szymańska   1:18:49 
+Dziękujemy do widzenia. 
+ 
+Małgorzata Grono   1:18:49 
+Dziękujemy do widzenia. 
+ 
+Jan Bańkowski   1:18:50 
+Dziękujemy do widzenia. 
+ 
+Maciej Dziemiński   1:18:52 
+Dziękuję. 
+
+
+--- Strona 29 ---
+ 
+Katarzyna Mastalerz   1:18:52 
+Widzenia. 
+ 
+Mateusz Gręda   1:18:52 
+Do widzenia. 
+ 
+Jacek Woźniak AEH zatrzymano transkrypcję 
+

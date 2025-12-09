@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wykład 2: Rekrutacja Internetowa - Mapa Myśli</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+        
+        :root {
+            --bg-primary: #0a0e17;
+            --bg-secondary: #111827;
+            --bg-card: #1a2332;
+            --accent-cyan: #06b6d4;
+            --accent-emerald: #10b981;
+            --accent-amber: #f59e0b;
+            --accent-rose: #f43f5e;
+            --accent-violet: #8b5cf6;
+            --accent-blue: #3b82f6;
+            --text-primary: #f1f5f9;
+            --text-secondary: #94a3b8;
+            --text-muted: #64748b;
+            --border-color: #334155;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Crimson Text', Georgia, serif;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            line-height: 1.7;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        
+        header {
+            text-align: center;
+            padding: 3rem 0;
+            background: linear-gradient(135deg, rgba(6, 182, 212, 0.1), rgba(139, 92, 246, 0.1));
+            border-bottom: 1px solid var(--border-color);
+            margin-bottom: 3rem;
+        }
+        
+        h1 {
+            font-size: 2.8rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, var(--accent-cyan), var(--accent-violet));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 0.5rem;
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            color: var(--text-secondary);
+            font-style: italic;
+        }
+        
+        .mind-map-section {
+            background: var(--bg-card);
+            border-radius: 16px;
+            padding: 2rem;
+            border: 1px solid var(--border-color);
+            position: relative;
+            overflow: hidden;
+            margin-bottom: 2rem;
+        }
+        
+        .mind-map-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 4px;
+            height: 100%;
+            background: linear-gradient(180deg, var(--accent-cyan), var(--accent-emerald));
+        }
+        
+        .section-title {
+            font-size: 1.6rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+        
+        .section-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.3rem;
+            background: rgba(6, 182, 212, 0.2);
+        }
+        
+        .tree {
+            padding-left: 1rem;
+        }
+        
+        .branch {
+            position: relative;
+            padding-left: 2rem;
+            margin-bottom: 1rem;
+        }
+        
+        .branch::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 1.5rem;
+            height: 100%;
+            border-left: 2px solid var(--border-color);
+            border-bottom: 2px solid var(--border-color);
+            border-radius: 0 0 0 8px;
+        }
+        
+        .branch:last-child::before {
+            height: 1rem;
+        }
+        
+        .branch-title {
+            font-weight: 600;
+            font-size: 1.1rem;
+            color: var(--accent-cyan);
+            margin-bottom: 0.5rem;
+        }
+        
+        .sub-branches {
+            margin-top: 0.75rem;
+            padding-left: 1rem;
+        }
+        
+        .sub-branch {
+            position: relative;
+            padding-left: 1.5rem;
+            margin-bottom: 0.5rem;
+            color: var(--text-secondary);
+        }
+        
+        .sub-branch::before {
+            content: '◆';
+            position: absolute;
+            left: 0;
+            color: var(--accent-amber);
+            font-size: 0.6rem;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: var(--text-muted);
+            border-top: 1px solid var(--border-color);
+            margin-top: 4rem;
+        }
+        
+        @media (max-width: 768px) {
+            h1 { font-size: 2rem; }
+            .container { padding: 1rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>🌐 Wykład 2: Rekrutacja Internetowa</h1>
+            <p class="subtitle">Nowoczesne metody rekrutacji • Prof. Jacek Woźniak</p>
+        </div>
+    </header>
+    
+    <div class="container">
+
+        <div class="mind-map-section">
+            <h2 class="section-title">
+                <span class="section-icon">🌐</span>
+                STRUKTURA WYKŁAD 2
+            </h2>
+            
+            <div class="tree">
+
+                <div class="branch">
+                    <div class="branch-title">1. 🌍 Ewolucja E-rekrutacji (Web 1.0 → 4.0)</div>
+                    <div class="sub-branches">
+                        <div class="sub-branch">Web 1.0: Ogłoszenia online, wortale, zakładka 'Kariera'</div>
+                        <div class="sub-branch">Korzyści: -80% kosztów, 1/3 czasu, więcej info (testimonials, filmy)</div>
+                        <div class="sub-branch">Wady: 3/4 kandydatów nie może skorzystać z info, 30% rezygnuje</div>
+                        <div class="sub-branch">Web 2.0: Przeszukiwanie social media (LinkedIn, FB), weryfikacja CV</div>
+                        <div class="sub-branch">46% firm w USA używa, 35% odrzuciło kandydata na podstawie social media</div>
+                        <div class="sub-branch">Web 3.0: Budowanie społeczności, Employer Branding, grywalizacja</div>
+                        <div class="sub-branch">Ambasadorzy marki, CSR, work-life balance, EVP</div>
+                        <div class="sub-branch">Web 4.0: Crowdsourcing, Programy Poleceń, boty rekrutacyjne</div>
+                        <div class="sub-branch">Boty 24/7, automatyczne feedbacki, crowdsourcing rekrutacyjny</div>
+                    </div>
+                </div>
+
+                <div class="branch">
+                    <div class="branch-title">2. 🔍 Direct Search (Head-hunting)</div>
+                    <div class="sub-branches">
+                        <div class="sub-branch">Aktywne poszukiwanie kandydatów pasywnych (nie szukających pracy)</div>
+                        <div class="sub-branch">Etapy: rozpoznanie → identyfikacja → weryfikacja → uwodzenie</div>
+                        <div class="sub-branch">Narzędzia: stowarzyszenia, kongresy, listy dyskusyjne, analiza treści</div>
+                        <div class="sub-branch">Kłusownictwo (poaching): pojedyncze osoby od konkurenta/dostawcy/klienta</div>
+                        <div class="sub-branch">Wyłuskiwanie (talent raiding): całe zespoły (spadek motywacji pozostałych)</div>
+                        <div class="sub-branch">Rekrutacja spoza branży: rzadka, tylko dla kompetencji przenaszalnych</div>
+                        <div class="sub-branch">Web 3.0: automatyczne przeszukiwanie semantyczne (w zalążkach)</div>
+                    </div>
+                </div>
+
+                <div class="branch">
+                    <div class="branch-title">3. 📣 Marketing Personalny</div>
+                    <div class="sub-branches">
+                        <div class="sub-branch">Pracownik = klient wewnętrzny firmy</div>
+                        <div class="sub-branch">Wewnętrzny: zadowolenie obecnych pracowników</div>
+                        <div class="sub-branch">Zewnętrzny: zadowolenie potencjalnych pracowników</div>
+                        <div class="sub-branch">Segmentacja grup docelowych (studenci, specjaliści, menedżerowie)</div>
+                    </div>
+                </div>
+
+                <div class="branch">
+                    <div class="branch-title">4. 🏆 Employer Branding (EB)</div>
+                    <div class="sub-branches">
+                        <div class="sub-branch">Budowanie wizerunku 'pracodawcy z wyboru'</div>
+                        <div class="sub-branch">EVP (Employee Value Proposition) = unikalna obietnica wartości</div>
+                        <div class="sub-branch">EVP musi być: unikalne, odpowiednie, przekonywujące</div>
+                        <div class="sub-branch">Nośniki: strona www, social media, testimonials, ambasadorzy</div>
+                    </div>
+                </div>
+
+                <div class="branch">
+                    <div class="branch-title">5. 🎮 Grywalizacja (Gamification)</div>
+                    <div class="sub-branches">
+                        <div class="sub-branch">Mechanizmy gier → cele biznesowe</div>
+                        <div class="sub-branch">Typy: BLAP (punkty, poziomy), losowanie, scenariusze</div>
+                        <div class="sub-branch">Przykład: American Army, Deloitte China office tour</div>
+                        <div class="sub-branch">99% młodych Amerykanów gra w gry - to ich naturalny język!</div>
+                    </div>
+                </div>
+
+                <div class="branch">
+                    <div class="branch-title">6. 👥 Crowdsourcing & PPP</div>
+                    <div class="sub-branches">
+                        <div class="sub-branch">PPP = Pracownicze Programy Poleceń</div>
+                        <div class="sub-branch">28% zatrudnień z poleceń (najwyższa jakość!)</div>
+                        <div class="sub-branch">Nagrody: 500-5000$ za zatrudnionego kandydata</div>
+                        <div class="sub-branch">Crowdsourcing: nagroda dla każdego za skuteczne polecenie</div>
+                        <div class="sub-branch">47% z poleceń pracuje >3 lata vs 14% z wortali</div>
+                        <div class="sub-branch">Średnio 29 dni do zatrudnienia (vs 55 z wortali)</div>
+                    </div>
+                </div>
+
+                <div class="branch">
+                    <div class="branch-title">7. 📊 Źródła Rekrutacji - Statystyki</div>
+                    <div class="sub-branches">
+                        <div class="sub-branch">USA (CareerXroads 2012): Polecenia 28%, Wortale 20%, Zakładka 'Kariera' 10%</div>
+                        <div class="sub-branch">Polska (2000): Ogłoszenia prasowe 76%, Informacje ustne 53%, Urzędy pracy 39%</div>
+                        <div class="sub-branch">Wortale w Polsce (2012): 3-4 mln użytkowników (20% internautów)</div>
+                        <div class="sub-branch">Największe portale: Pracuj.pl, Wirtualna Polska, Gazeta.pl</div>
+                        <div class="sub-branch">Social media: 80% firm używa, 46% publikuje oferty, 42% weryfikuje kandydatów</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <p>Mapa myśli stworzona na podstawie wykładu Prof. Jacka Woźniaka • Uniwersytet VIZJA w Warszawie</p>
+        <p style="margin-top: 0.5rem; font-size: 0.9rem;">Psychologia przedsiębiorczości i zarządzania • 2024/2025</p>
+    </footer>
+
+        <!-- ============================================ -->
+        <!-- SZCZEGÓŁOWE WYJAŚNIENIA KAŻDEGO KONCEPTU -->
+        <!-- ============================================ -->
+        <section class="detailed-explanations-section">
+            <div class="mind-map-section">
+                <h2 class="section-title">
+                    <span class="section-icon">📚</span>
+                    Szczegółowe Wyjaśnienia Każdego Konceptu
+                </h2>
+                <p style="text-align: center; color: var(--text-secondary); margin-bottom: 2rem;">
+                    Każdy koncept wyjaśniony krok po kroku używając technik: Metafor, Jak dla 5-latka, Technika Feynmana
+                </p>
+
+            <div class="explanation-card">
+                <div class="card-header">
+                    <div class="card-number" style="background: rgba(6, 182, 212, 0.2); color: var(--accent-cyan);">01</div>
+                    <h3 class="card-title">Ewolucja E-rekrutacji: Web 1.0 → 4.0</h3>
+                    <span class="technique-badge badge-5yo">Jak dla 5-latka</span>
+                </div>
+                
+                <div class="explanation-content">
+                    <p class="definition-text"><strong>Rekrutacja internetowa przeszła przez 4 etapy ewolucji, każdy wykorzystujący internet w coraz bardziej zaawansowany sposób.</strong></p>
+                    
+                    <div class="metaphor-box">
+                        <h4>🎭 Metafora: Jak szukanie przyjaciół</h4>
+                        <p><strong>Web 1.0:</strong> Wywiesisz kartkę 'Szukam przyjaciela' na tablicy ogłoszeń.<br><strong>Web 2.0:</strong> Sprawdzasz Facebook znajomych znajomych, szukając kogoś fajnego.<br><strong>Web 3.0:</strong> Organizujesz super imprezy, żeby ludzie CHCIELI być Twoim przyjacielem.<br><strong>Web 4.0:</strong> Prosisz obecnych przyjaciół, żeby polecili Ci swoich znajomych (i dajesz im cukierka za każdego fajnego!).</p>
+                    </div>
+                    
+                    <div class="five-yo-box">
+                        <h4>👶 Jak dla 5-latka</h4>
+                        <p>🔵 <strong>Web 1.0:</strong> Firma krzyczy 'Szukamy pracownika!' w internecie - jak na plakacie.<br>🟢 <strong>Web 2.0:</strong> Firma podgląda, co ludzie piszą na Facebooku, żeby znaleźć fajnych.<br>🟡 <strong>Web 3.0:</strong> Firma staje się tak super, że wszyscy CHCĄ tam pracować (jak najfajniejsze przedszkole!).<br>🔴 <strong>Web 4.0:</strong> Firma mówi: 'Jeśli powiesz nam o fajnym koledze, dostaniesz nagrodę!'</p>
+                    </div>
+                    
+                    <div class="feynman-box">
+                        <h4>🧠 Technika Feynmana - Krok po kroku</h4>
+                        <ol style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li><strong>Web 1.0 (1990s-2000s):</strong> Ogłoszenia online analogiczne do prasowych. Portale pracy (wortale), zakładka 'Kariera'. Korzyści: -80% kosztów, 1/3 czasu. Wady: 3/4 kandydatów nie może skorzystać z info, 30% rezygnuje po odwiedzeniu strony.</li>
+                            <li><strong>Web 2.0 (2000s-2010s):</strong> Przeszukiwanie social media (LinkedIn, FB), weryfikacja CV. 46% firm w USA używa, 35% odrzuciło kandydata na podstawie social media. Kandydaci uważają za nie fair.</li>
+                            <li><strong>Web 3.0 (2010s-):</strong> Budowanie społeczności, Employer Branding, grywalizacja. Ambasadorzy marki, CSR, work-life balance, EVP. Cel: być pracodawcą z wyboru.</li>
+                            <li><strong>Web 4.0 (2010s-):</strong> Crowdsourcing, Programy Poleceń, boty rekrutacyjne. Boty 24/7, automatyczne feedbacki. Nagrody za polecenia. Automatyczne przeszukiwanie semantyczne (w zalążkach).</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="key-points">
+                        <h4>🎯 Kluczowe punkty do zapamiętania</h4>
+                        <ul style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li>Web 1.0 = pasywne ogłoszenia (jak w gazecie)</li>
+                            <li>Web 2.0 = aktywne przeszukiwanie social media</li>
+                            <li>Web 3.0 = budowanie marki pracodawcy (Employer Branding)</li>
+                            <li>Web 4.0 = crowdsourcing i programy poleceń</li>
+                            <li>Korzyści Web 1.0: -80% kosztów, 1/3 czasu</li>
+                            <li>Wady Web 1.0: 3/4 kandydatów nie może skorzystać, 30% rezygnuje</li>
+                            <li>Web 2.0: 46% firm używa, 35% odrzuciło kandydata</li>
+                            <li>Web 3.0: ambasadorzy marki, CSR, EVP</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="explanation-card">
+                <div class="card-header">
+                    <div class="card-number" style="background: rgba(6, 182, 212, 0.2); color: var(--accent-cyan);">02</div>
+                    <h3 class="card-title">Direct Search (Head-hunting)</h3>
+                    <span class="technique-badge badge-metaphor">Metafora</span>
+                </div>
+                
+                <div class="explanation-content">
+                    <p class="definition-text"><strong>Direct search to aktywne poszukiwanie kandydatów pasywnych (nie szukających pracy) poprzez bezpośredni kontakt head-huntera z osobą posiadającą pożądane kompetencje.</strong></p>
+                    
+                    <div class="metaphor-box">
+                        <h4>🎭 Metafora: Head-hunting jak łowienie ryb</h4>
+                        <p>Wyobraź sobie, że jesteś wędkarzem. <strong>Tradycyjna rekrutacja</strong> to jak zarzucanie wędki i czekanie, aż ryba się złapie (kandydaci sami aplikują).<br><br><strong>Direct search</strong> to jak nurkowanie i aktywne szukanie najlepszej ryby w oceanie (head-hunter sam znajduje i kontaktuje kandydata).<br><br><strong>Kłusownictwo (poaching):</strong> Zabierasz rybę z czyjegoś akwarium (od konkurenta).<br><br><strong>Wyłuskiwanie (talent raiding):</strong> Zabierasz całe stado ryb (cały zespół).</p>
+                    </div>
+                    
+                    <div class="five-yo-box">
+                        <h4>👶 Jak dla 5-latka</h4>
+                        <p>Wyobraź sobie, że szukasz najlepszego kolegi do zabawy! 🎮<br><br><strong>Tradycyjna rekrutacja:</strong> Czekasz, aż ktoś przyjdzie i powie: 'Chcę się z Tobą bawić!'<br><br><strong>Direct search:</strong> Sam idziesz i szukasz najlepszego kolegi w całym przedszkolu, a potem mówisz: 'Chodź, pobawimy się razem!'<br><br><strong>Kłusownictwo:</strong> Zabierasz kolegę z innej grupy (od konkurenta)<br><br><strong>Wyłuskiwanie:</strong> Zabierasz całą grupę kolegów!</p>
+                    </div>
+                    
+                    <div class="feynman-box">
+                        <h4>🧠 Technika Feynmana - Krok po kroku</h4>
+                        <ol style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li><strong>Krok 1: Cel</strong> - Ożywianie kandydatów biernych (nie szukających pracy). Dla kandydatów o rzadkich umiejętnościach i doświadczeniu.</li>
+                            <li><strong>Krok 2: Etapy</strong> - Rozpoznanie (stowarzyszenia, kongresy) → Identyfikacja (analiza treści, rekomendacje) → Weryfikacja (analiza internetowa) → Uwodzenie (spotkania, negocjacje).</li>
+                            <li><strong>Krok 3: Narzędzia</strong> - Członkowstwo w stowarzyszeniach, udział w kongresach, listy dyskusyjne, analiza treści internetowych (wytworów kandydata i o nim).</li>
+                            <li><strong>Krok 4: Kłusownictwo (poaching)</strong> - Pozyskiwanie pojedynczej osoby zatrudnionej gdzie indziej na podobnym stanowisku (od konkurenta, dostawcy, klienta). Konsekwencja: wzrost dbałości o rozwój wśród pozostałych.</li>
+                            <li><strong>Krok 5: Wyłuskiwanie (talent raiding)</strong> - Pozyskiwanie całych zespołów (od konkurenta). Konsekwencja: spadek motywacji do rozwoju wśród pozostałych pracowników.</li>
+                            <li><strong>Krok 6: Rekrutacja spoza branży</strong> - Rzadka, możliwa tylko dla kompetencji przenaszalnych (np. finansiści, prezesi).</li>
+                            <li><strong>Krok 7: Web 3.0</strong> - Automatyczne przeszukiwanie semantyczne (w zalążkach). Wymaga interpretacji semantyki, obecnie bazuje na słowach kluczowych.</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="key-points">
+                        <h4>🎯 Kluczowe punkty do zapamiętania</h4>
+                        <ul style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li>Aktywne poszukiwanie kandydatów pasywnych</li>
+                            <li>Etapy: rozpoznanie → identyfikacja → weryfikacja → uwodzenie</li>
+                            <li>Narzędzia: stowarzyszenia, kongresy, listy dyskusyjne, analiza treści</li>
+                            <li>Kłusownictwo (poaching): pojedyncze osoby od konkurenta</li>
+                            <li>Wyłuskiwanie (talent raiding): całe zespoły</li>
+                            <li>Rekrutacja spoza branży: rzadka, tylko dla kompetencji przenaszalnych</li>
+                            <li>Web 3.0: automatyczne przeszukiwanie semantyczne (w zalążkach)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="explanation-card">
+                <div class="card-header">
+                    <div class="card-number" style="background: rgba(6, 182, 212, 0.2); color: var(--accent-cyan);">03</div>
+                    <h3 class="card-title">Grywalizacja (Gamification)</h3>
+                    <span class="technique-badge badge-metaphor">Metafora</span>
+                </div>
+                
+                <div class="explanation-content">
+                    <p class="definition-text"><strong>Grywalizacja to użycie mechanizmów z gier w kontekście nie-growym, np. w rekrutacji. Punkty, poziomy, nagrody, rywalizacja - to wszystko sprawia, że nudne zadania stają się angażujące!</strong></p>
+                    
+                    <div class="metaphor-box">
+                        <h4>🎭 Metafora: Życie jak gra wideo</h4>
+                        <p>Pamiętasz, jak w grze zbierasz monety, odblokowujesz poziomy i dostajesz medale? <strong>Grywalizacja robi to samo w prawdziwym życiu!</strong><br><br>Wyobraź sobie rekrutację jako grę: wypełniasz profil (+10 punktów), rozwiązujesz test (+50 punktów), zdobywasz odznakę 'Kandydat miesiąca'. Nagle wypełnianie nudnego CV staje się ekscytującą przygodą! 🎮</p>
+                    </div>
+                    
+                    <div class="five-yo-box">
+                        <h4>👶 Jak dla 5-latka</h4>
+                        <p>Wiesz, jak w grze Super Mario zbierasz gwiazdki i monety, żeby przejść poziom? 🌟<br><br><strong>Grywalizacja to gdy firma robi z pracy taką grę!</strong> Za każde dobre zadanie dostajesz punkty, za dużo punktów dostajesz nagrodę. Praca staje się jak zabawa!</p>
+                    </div>
+                    
+                    <div class="feynman-box">
+                        <h4>🧠 Technika Feynmana - Krok po kroku</h4>
+                        <ol style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li><strong>Krok 1: Definicja</strong> - Zastosowanie mechanizmów znanych z gier rozrywkowych do osiągania celów innego rodzaju (zwykle ekonomicznych). Bazuje na przyjemności z pokonywania wyzwań, rywalizacji, współpracy.</li>
+                            <li><strong>Krok 2: Typy grywalizacji</strong> - BLAP (badges, levels, achievements, points) - zbieranie punktów i osiągnięć. Losowanie - duża nagroda losowana wśród zasłużonych. Scenariusze - sytuacje wymagające decyzji. Eksploracja - odkrywanie nieznanego świata.</li>
+                            <li><strong>Krok 3: Przykłady</strong> - American Army (2011): punktowanie w systemach Poleceń Pracowniczych. Deloitte China: wirtualne zwiedzanie biura z zielonymi punktami (informacje o benefitach).</li>
+                            <li><strong>Krok 4: Statystyki</strong> - 99% młodych Amerykanów gra w gry - to ich naturalny język! W 2010 99% Amerykanów deklaruje że gra w gry komputerowe. Wydatki konsumentów w USA na gry przekroczyły wydatki na muzykę (2007).</li>
+                            <li><strong>Krok 5: Crowdsourcing + Grywalizacja</strong> - Przykład: digitalizowanie Fińskiej Biblioteki Narodowej. Gra z walutą w postaci błędnie zdigitalizowanych słów przyciągnęła 55 tys. osób. 'Lep lepieje' firmy Żywiec: 700 tys. lepiejów w 56 dni.</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="key-points">
+                        <h4>🎯 Kluczowe punkty do zapamiętania</h4>
+                        <ul style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li>Typy: BLAP (punkty, poziomy), losowanie, scenariusze, eksploracja</li>
+                            <li>99% młodych Amerykanów gra w gry - to ich naturalny język</li>
+                            <li>Przykłady: American Army, Deloitte China virtual office tour</li>
+                            <li>Bazuje na przyjemności z pokonywania wyzwań</li>
+                            <li>Crowdsourcing + grywalizacja: digitalizowanie biblioteki, lepieje Żywca</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="explanation-card">
+                <div class="card-header">
+                    <div class="card-number" style="background: rgba(6, 182, 212, 0.2); color: var(--accent-cyan);">04</div>
+                    <h3 class="card-title">Programy Poleceń Pracowniczych (PPP)</h3>
+                    <span class="technique-badge badge-5yo">Jak dla 5-latka</span>
+                </div>
+                
+                <div class="explanation-content">
+                    <p class="definition-text"><strong>PPP to system, w którym obecni pracownicy polecają swoich znajomych do pracy i dostają za to nagrodę. To najbardziej skuteczne źródło rekrutacji!</strong></p>
+                    
+                    <div class="metaphor-box">
+                        <h4>🎭 Metafora: PPP jak polecanie restauracji</h4>
+                        <p>Kiedy przyjaciel mówi 'Ta restauracja jest super!', ufasz mu bardziej niż reklamie, prawda? Bo przyjaciel już tam był i wie, jak jest naprawdę.<br><br><strong>PPP działa tak samo:</strong> pracownik zna firmę od środka i poleca ją tylko osobom, które naprawdę będą pasować. A firma nagradza go za dobre polecenie!</p>
+                    </div>
+                    
+                    <div class="five-yo-box">
+                        <h4>👶 Jak dla 5-latka</h4>
+                        <p>Wyobraź sobie, że Twoje przedszkole mówi: 'Jeśli przyprowadzisz fajnego kolegę, dostaniesz naklejkę!' 🌟<br><br>Ty znasz swoich kolegów najlepiej, więc wiesz, który będzie fajnie się bawił w przedszkolu. <strong>To właśnie są Programy Poleceń!</strong> Pracownicy znają swoich znajomych i polecają tych, którzy będą dobrze pracować.</p>
+                    </div>
+                    
+                    <div class="feynman-box">
+                        <h4>🧠 Technika Feynmana - Krok po kroku</h4>
+                        <ol style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li><strong>Krok 1: Definicja</strong> - Pracownik, który polecił kandydata, po jego zatrudnieniu otrzymuje nagrodę (pieniężną lub niepieniężną). To rozwinięcie tradycyjnego narzędzia rekrutacyjnego.</li>
+                            <li><strong>Krok 2: Statystyki skuteczności</strong> - 28% zatrudnień pochodzi z poleceń (dane USA, CareerXroads 2012). 47% z poleceń pracuje >3 lata vs 14% z wortali. Średnio 29 dni do zatrudnienia (vs 55 z wortali).</li>
+                            <li><strong>Krok 3: Skala konwersji</strong> - PPP mają najwyższą skalę konwersji aplikacji w zatrudnienie. Średnio wśród wszystkich aplikacji poleceni stanowią 7%, ale wśród zatrudnionych już 40%.</li>
+                            <li><strong>Krok 4: Nagrody</strong> - Typowe: 500-5000$ po zatrudnieniu poleconego. 69% firm daje 1-5 tys$, pozostali: losowanie nagrody rzeczowej (54%), nagroda z logo firmy (27%), dni wolne (15%).</li>
+                            <li><strong>Krok 5: Przykłady</strong> - Nielsen: 500$ lub 250$ (w zależności od stanowiska). Hiring Bounty (RPA): 1000$ za informatyków. Poczta Polska (2017): 600 zł w 3 ratach. Talentuno (Polska, 2019): 40 zł/cv, 100 zł/cv przy wywiadzie, max 2 tys. po zatrudnieniu.</li>
+                            <li><strong>Krok 6: Rekordziści</strong> - AmTrust (78%), Intel (71%), SG Construction (70%), Quicken Loans (68%), Rackspace Hosting (66%). Armia USA: awans za polecenie znajomego, nawet przed szkoleniem rekruckim!</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="key-points">
+                        <h4>🎯 Kluczowe punkty do zapamiętania</h4>
+                        <ul style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li>28% zatrudnień pochodzi z poleceń (dane USA)</li>
+                            <li>Kandydaci z poleceń pracują dłużej (47% > 3 lata vs 14% z wortali)</li>
+                            <li>Typowe nagrody: 500-5000$ po zatrudnieniu poleconego</li>
+                            <li>Poleceni przez dobrych pracowników są lepsi niż poleceni przez przeciętnych</li>
+                            <li>Średnio 29 dni do zatrudnienia (vs 55 z wortali)</li>
+                            <li>88% firm PPP to główny sposób pozyskiwania pracowników</li>
+                            <li>Najwyższa skala konwersji: 7% aplikacji → 40% zatrudnionych</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="explanation-card">
+                <div class="card-header">
+                    <div class="card-number" style="background: rgba(6, 182, 212, 0.2); color: var(--accent-cyan);">05</div>
+                    <h3 class="card-title">Crowdsourcing w Rekrutacji</h3>
+                    <span class="technique-badge badge-feynman">Technika Feynmana</span>
+                </div>
+                
+                <div class="explanation-content">
+                    <p class="definition-text"><strong>Crowdsourcing to wykorzystanie mocy tłumu (crowd) do rozwiązywania problemów rekrutacyjnych - od znajdowania kandydatów po ocenę ich kompetencji.</strong></p>
+                    
+                    <div class="metaphor-box">
+                        <h4>🎭 Metafora: Crowdsourcing jak zbiórka pieniędzy</h4>
+                        <p>Wyobraź sobie, że potrzebujesz 1000 zł. Zamiast prosić jednego bogatego wuja, prosisz 1000 znajomych o 1 zł każdego. Każdy daje mało, ale razem masz dużo!<br><br><strong>Crowdsourcing działa tak samo:</strong> zamiast jedna osoba (rekruter) szuka kandydatów, prosisz całą społeczność - każdy może polecić kogoś, a razem znajdziecie najlepszych!</p>
+                    </div>
+                    
+                    <div class="five-yo-box">
+                        <h4>👶 Jak dla 5-latka</h4>
+                        <p>Wyobraź sobie, że szukasz zabawek! 🧸<br><br><strong>Normalnie:</strong> Szukasz sam w jednym pokoju.<br><br><strong>Crowdsourcing:</strong> Prosisz wszystkich kolegów: 'Kto widział fajną zabawkę?' Każdy mówi coś innego, a Ty masz dużo pomysłów!<br><br><strong>To właśnie jest crowdsourcing!</strong> Wiele osób pomaga zamiast jedna.</p>
+                    </div>
+                    
+                    <div class="feynman-box">
+                        <h4>🧠 Technika Feynmana - Krok po kroku</h4>
+                        <ol style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li><strong>Krok 1: Definicja</strong> - Crowdsourcing to wykorzystanie mocy tłumu (crowd) do rozwiązywania problemów. W rekrutacji: znajdowanie kandydatów, ocena kompetencji, weryfikacja informacji.</li>
+                            <li><strong>Krok 2: Przykłady w rekrutacji</strong> - Programy poleceń pracowniczych (PPP), konkursy rekrutacyjne, ocena kandydatów przez społeczność, weryfikacja kompetencji przez ekspertów.</li>
+                            <li><strong>Krok 3: Korzyści</strong> - Szeroka sieć kontaktów, niższe koszty, szybsze znalezienie kandydatów, weryfikacja przez wielu ludzi, zaangażowanie społeczności.</li>
+                            <li><strong>Krok 4: Ryzyka</strong> - Jakość rekomendacji zależy od jakości tłumu, możliwe skrzywienia, trudność w zarządzaniu dużą liczbą uczestników.</li>
+                            <li><strong>Krok 5: Grywalizacja + Crowdsourcing</strong> - Przykład: digitalizowanie Fińskiej Biblioteki Narodowej. Gra z walutą w postaci błędnie zdigitalizowanych słów przyciągnęła 55 tys. osób. 'Lep lepieje' firmy Żywiec: 700 tys. lepiejów w 56 dni.</li>
+                            <li><strong>Krok 6: Web 4.0</strong> - Crowdsourcing jest kluczowym elementem Web 4.0 - wykorzystanie mocy społeczności do rekrutacji i oceny kandydatów.</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="key-points">
+                        <h4>🎯 Kluczowe punkty do zapamiętania</h4>
+                        <ul style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li>Wykorzystanie mocy tłumu do rekrutacji</li>
+                            <li>Przykłady: PPP, konkursy, ocena przez społeczność</li>
+                            <li>Korzyści: szeroka sieć, niższe koszty, szybsze znalezienie</li>
+                            <li>Ryzyka: jakość zależy od tłumu, możliwe skrzywienia</li>
+                            <li>Grywalizacja + crowdsourcing: digitalizowanie biblioteki, lepieje</li>
+                            <li>Kluczowy element Web 4.0</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="explanation-card">
+                <div class="card-header">
+                    <div class="card-number" style="background: rgba(6, 182, 212, 0.2); color: var(--accent-cyan);">06</div>
+                    <h3 class="card-title">Employer Branding (EB)</h3>
+                    <span class="technique-badge badge-metaphor">Metafora</span>
+                </div>
+                
+                <div class="explanation-content">
+                    <p class="definition-text"><strong>Employer Branding to budowanie i zarządzanie wizerunkiem firmy jako pracodawcy. To marka pracodawcy, która przyciąga najlepszych kandydatów.</strong></p>
+                    
+                    <div class="metaphor-box">
+                        <h4>🎭 Metafora: EB jak marka samochodu</h4>
+                        <p>Wyobraź sobie markę samochodu. Mercedes = luksus, Volvo = bezpieczeństwo, Tesla = innowacyjność. Ludzie wybierają markę, bo wiedzą, czego się spodziewać.<br><br><strong>Employer Branding działa tak samo:</strong> Google = innowacyjność i wolność, Apple = design i perfekcjonizm. Kandydaci wybierają pracodawcę na podstawie marki, którą firma buduje!</p>
+                    </div>
+                    
+                    <div class="five-yo-box">
+                        <h4>👶 Jak dla 5-latka</h4>
+                        <p>Wyobraź sobie, że jesteś przedszkolem! 🏫<br><br>Jedno przedszkole mówi: 'U nas jest super zabawa i dużo zabawek!'<br>Drugie mówi: 'U nas jest cicho i spokojnie.'<br><br>Dzieci wybierają to, które im pasuje! <strong>To właśnie jest Employer Branding!</strong> Firma mówi, jaka jest, żeby przyciągnąć właściwych ludzi.</p>
+                    </div>
+                    
+                    <div class="feynman-box">
+                        <h4>🧠 Technika Feynmana - Krok po kroku</h4>
+                        <ol style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li><strong>Krok 1: Definicja</strong> - Employer Branding to budowanie i zarządzanie wizerunkiem firmy jako pracodawcy. To marka pracodawcy, która przyciąga najlepszych kandydatów i zatrzymuje obecnych pracowników.</li>
+                            <li><strong>Krok 2: Elementy EB</strong> - EVP (Employee Value Proposition), kultura organizacyjna, wartości, benefitów, możliwości rozwoju, work-life balance, CSR (Corporate Social Responsibility).</li>
+                            <li><strong>Krok 3: Kanały komunikacji</strong> - Strona kariera, social media, ambasadorzy marki, eventy, CSR, programy rozwojowe, opinie pracowników.</li>
+                            <li><strong>Krok 4: Cel</strong> - Być pracodawcą z wyboru, nie z konieczności. Przyciągnąć właściwych kandydatów, którzy pasują do kultury i wartości firmy.</li>
+                            <li><strong>Krok 5: Web 3.0</strong> - Employer Branding jest kluczowym elementem Web 3.0 - budowanie społeczności wokół marki pracodawcy, nie tylko ogłoszenia o pracę.</li>
+                            <li><strong>Krok 6: ROI</strong> - Lepsze dopasowanie kandydatów, niższa rotacja, wyższa produktywność, niższe koszty rekrutacji, łatwiejsze pozyskiwanie talentów.</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="key-points">
+                        <h4>🎯 Kluczowe punkty do zapamiętania</h4>
+                        <ul style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li>Budowanie marki pracodawcy</li>
+                            <li>Elementy: EVP, kultura, wartości, benefitów, CSR</li>
+                            <li>Kanały: strona kariera, social media, ambasadorzy, eventy</li>
+                            <li>Cel: być pracodawcą z wyboru</li>
+                            <li>Kluczowy element Web 3.0</li>
+                            <li>ROI: lepsze dopasowanie, niższa rotacja, wyższa produktywność</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            </div>
+        </section>
+
+        <!-- ============================================ -->
+        <!-- SZCZEGÓŁOWE WYJAŚNIENIA KAŻDEGO KONCEPTU -->
+        <!-- ============================================ -->
+        <section class="detailed-explanations-section">
+            <div class="mind-map-section">
+                <h2 class="section-title">
+                    <span class="section-icon">📚</span>
+                    Szczegółowe Wyjaśnienia Każdego Konceptu
+                </h2>
+                <p style="text-align: center; color: var(--text-secondary); margin-bottom: 2rem;">
+                    Każdy koncept wyjaśniony krok po kroku używając technik: Metafor, Jak dla 5-latka, Technika Feynmana
+                </p>
+
+            <div class="explanation-card">
+                <div class="card-header">
+                    <div class="card-number" style="background: rgba(6, 182, 212, 0.2); color: var(--accent-cyan);">01</div>
+                    <h3 class="card-title">Ewolucja E-rekrutacji: Web 1.0 → 4.0</h3>
+                    <span class="technique-badge badge-5yo">Jak dla 5-latka</span>
+                </div>
+                
+                <div class="explanation-content">
+                    <p class="definition-text"><strong>Rekrutacja internetowa przeszła przez 4 etapy ewolucji, każdy wykorzystujący internet w coraz bardziej zaawansowany sposób.</strong></p>
+                    
+                    <div class="metaphor-box">
+                        <h4>🎭 Metafora: Jak szukanie przyjaciół</h4>
+                        <p><strong>Web 1.0:</strong> Wywiesisz kartkę 'Szukam przyjaciela' na tablicy ogłoszeń.<br><strong>Web 2.0:</strong> Sprawdzasz Facebook znajomych znajomych, szukając kogoś fajnego.<br><strong>Web 3.0:</strong> Organizujesz super imprezy, żeby ludzie CHCIELI być Twoim przyjacielem.<br><strong>Web 4.0:</strong> Prosisz obecnych przyjaciół, żeby polecili Ci swoich znajomych (i dajesz im cukierka za każdego fajnego!).</p>
+                    </div>
+                    
+                    <div class="five-yo-box">
+                        <h4>👶 Jak dla 5-latka</h4>
+                        <p>🔵 <strong>Web 1.0:</strong> Firma krzyczy 'Szukamy pracownika!' w internecie - jak na plakacie.<br>🟢 <strong>Web 2.0:</strong> Firma podgląda, co ludzie piszą na Facebooku, żeby znaleźć fajnych.<br>🟡 <strong>Web 3.0:</strong> Firma staje się tak super, że wszyscy CHCĄ tam pracować (jak najfajniejsze przedszkole!).<br>🔴 <strong>Web 4.0:</strong> Firma mówi: 'Jeśli powiesz nam o fajnym koledze, dostaniesz nagrodę!'</p>
+                    </div>
+                    
+                    <div class="feynman-box">
+                        <h4>🧠 Technika Feynmana - Krok po kroku</h4>
+                        <ol style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li><strong>Web 1.0 (1990s-2000s):</strong> Ogłoszenia online analogiczne do prasowych. Portale pracy (wortale), zakładka 'Kariera'. Korzyści: -80% kosztów, 1/3 czasu. Wady: 3/4 kandydatów nie może skorzystać z info, 30% rezygnuje po odwiedzeniu strony.</li>
+                            <li><strong>Web 2.0 (2000s-2010s):</strong> Przeszukiwanie social media (LinkedIn, FB), weryfikacja CV. 46% firm w USA używa, 35% odrzuciło kandydata na podstawie social media. Kandydaci uważają za nie fair.</li>
+                            <li><strong>Web 3.0 (2010s-):</strong> Budowanie społeczności, Employer Branding, grywalizacja. Ambasadorzy marki, CSR, work-life balance, EVP. Cel: być pracodawcą z wyboru.</li>
+                            <li><strong>Web 4.0 (2010s-):</strong> Crowdsourcing, Programy Poleceń, boty rekrutacyjne. Boty 24/7, automatyczne feedbacki. Nagrody za polecenia. Automatyczne przeszukiwanie semantyczne (w zalążkach).</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="key-points">
+                        <h4>🎯 Kluczowe punkty do zapamiętania</h4>
+                        <ul style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li>Web 1.0 = pasywne ogłoszenia (jak w gazecie)</li>
+                            <li>Web 2.0 = aktywne przeszukiwanie social media</li>
+                            <li>Web 3.0 = budowanie marki pracodawcy (Employer Branding)</li>
+                            <li>Web 4.0 = crowdsourcing i programy poleceń</li>
+                            <li>Korzyści Web 1.0: -80% kosztów, 1/3 czasu</li>
+                            <li>Wady Web 1.0: 3/4 kandydatów nie może skorzystać, 30% rezygnuje</li>
+                            <li>Web 2.0: 46% firm używa, 35% odrzuciło kandydata</li>
+                            <li>Web 3.0: ambasadorzy marki, CSR, EVP</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="explanation-card">
+                <div class="card-header">
+                    <div class="card-number" style="background: rgba(6, 182, 212, 0.2); color: var(--accent-cyan);">02</div>
+                    <h3 class="card-title">Direct Search (Head-hunting)</h3>
+                    <span class="technique-badge badge-metaphor">Metafora</span>
+                </div>
+                
+                <div class="explanation-content">
+                    <p class="definition-text"><strong>Direct search to aktywne poszukiwanie kandydatów pasywnych (nie szukających pracy) poprzez bezpośredni kontakt head-huntera z osobą posiadającą pożądane kompetencje.</strong></p>
+                    
+                    <div class="metaphor-box">
+                        <h4>🎭 Metafora: Head-hunting jak łowienie ryb</h4>
+                        <p>Wyobraź sobie, że jesteś wędkarzem. <strong>Tradycyjna rekrutacja</strong> to jak zarzucanie wędki i czekanie, aż ryba się złapie (kandydaci sami aplikują).<br><br><strong>Direct search</strong> to jak nurkowanie i aktywne szukanie najlepszej ryby w oceanie (head-hunter sam znajduje i kontaktuje kandydata).<br><br><strong>Kłusownictwo (poaching):</strong> Zabierasz rybę z czyjegoś akwarium (od konkurenta).<br><br><strong>Wyłuskiwanie (talent raiding):</strong> Zabierasz całe stado ryb (cały zespół).</p>
+                    </div>
+                    
+                    <div class="five-yo-box">
+                        <h4>👶 Jak dla 5-latka</h4>
+                        <p>Wyobraź sobie, że szukasz najlepszego kolegi do zabawy! 🎮<br><br><strong>Tradycyjna rekrutacja:</strong> Czekasz, aż ktoś przyjdzie i powie: 'Chcę się z Tobą bawić!'<br><br><strong>Direct search:</strong> Sam idziesz i szukasz najlepszego kolegi w całym przedszkolu, a potem mówisz: 'Chodź, pobawimy się razem!'<br><br><strong>Kłusownictwo:</strong> Zabierasz kolegę z innej grupy (od konkurenta)<br><br><strong>Wyłuskiwanie:</strong> Zabierasz całą grupę kolegów!</p>
+                    </div>
+                    
+                    <div class="feynman-box">
+                        <h4>🧠 Technika Feynmana - Krok po kroku</h4>
+                        <ol style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li><strong>Krok 1: Cel</strong> - Ożywianie kandydatów biernych (nie szukających pracy). Dla kandydatów o rzadkich umiejętnościach i doświadczeniu.</li>
+                            <li><strong>Krok 2: Etapy</strong> - Rozpoznanie (stowarzyszenia, kongresy) → Identyfikacja (analiza treści, rekomendacje) → Weryfikacja (analiza internetowa) → Uwodzenie (spotkania, negocjacje).</li>
+                            <li><strong>Krok 3: Narzędzia</strong> - Członkowstwo w stowarzyszeniach, udział w kongresach, listy dyskusyjne, analiza treści internetowych (wytworów kandydata i o nim).</li>
+                            <li><strong>Krok 4: Kłusownictwo (poaching)</strong> - Pozyskiwanie pojedynczej osoby zatrudnionej gdzie indziej na podobnym stanowisku (od konkurenta, dostawcy, klienta). Konsekwencja: wzrost dbałości o rozwój wśród pozostałych.</li>
+                            <li><strong>Krok 5: Wyłuskiwanie (talent raiding)</strong> - Pozyskiwanie całych zespołów (od konkurenta). Konsekwencja: spadek motywacji do rozwoju wśród pozostałych pracowników.</li>
+                            <li><strong>Krok 6: Rekrutacja spoza branży</strong> - Rzadka, możliwa tylko dla kompetencji przenaszalnych (np. finansiści, prezesi).</li>
+                            <li><strong>Krok 7: Web 3.0</strong> - Automatyczne przeszukiwanie semantyczne (w zalążkach). Wymaga interpretacji semantyki, obecnie bazuje na słowach kluczowych.</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="key-points">
+                        <h4>🎯 Kluczowe punkty do zapamiętania</h4>
+                        <ul style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li>Aktywne poszukiwanie kandydatów pasywnych</li>
+                            <li>Etapy: rozpoznanie → identyfikacja → weryfikacja → uwodzenie</li>
+                            <li>Narzędzia: stowarzyszenia, kongresy, listy dyskusyjne, analiza treści</li>
+                            <li>Kłusownictwo (poaching): pojedyncze osoby od konkurenta</li>
+                            <li>Wyłuskiwanie (talent raiding): całe zespoły</li>
+                            <li>Rekrutacja spoza branży: rzadka, tylko dla kompetencji przenaszalnych</li>
+                            <li>Web 3.0: automatyczne przeszukiwanie semantyczne (w zalążkach)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="explanation-card">
+                <div class="card-header">
+                    <div class="card-number" style="background: rgba(6, 182, 212, 0.2); color: var(--accent-cyan);">03</div>
+                    <h3 class="card-title">Grywalizacja (Gamification)</h3>
+                    <span class="technique-badge badge-metaphor">Metafora</span>
+                </div>
+                
+                <div class="explanation-content">
+                    <p class="definition-text"><strong>Grywalizacja to użycie mechanizmów z gier w kontekście nie-growym, np. w rekrutacji. Punkty, poziomy, nagrody, rywalizacja - to wszystko sprawia, że nudne zadania stają się angażujące!</strong></p>
+                    
+                    <div class="metaphor-box">
+                        <h4>🎭 Metafora: Życie jak gra wideo</h4>
+                        <p>Pamiętasz, jak w grze zbierasz monety, odblokowujesz poziomy i dostajesz medale? <strong>Grywalizacja robi to samo w prawdziwym życiu!</strong><br><br>Wyobraź sobie rekrutację jako grę: wypełniasz profil (+10 punktów), rozwiązujesz test (+50 punktów), zdobywasz odznakę 'Kandydat miesiąca'. Nagle wypełnianie nudnego CV staje się ekscytującą przygodą! 🎮</p>
+                    </div>
+                    
+                    <div class="five-yo-box">
+                        <h4>👶 Jak dla 5-latka</h4>
+                        <p>Wiesz, jak w grze Super Mario zbierasz gwiazdki i monety, żeby przejść poziom? 🌟<br><br><strong>Grywalizacja to gdy firma robi z pracy taką grę!</strong> Za każde dobre zadanie dostajesz punkty, za dużo punktów dostajesz nagrodę. Praca staje się jak zabawa!</p>
+                    </div>
+                    
+                    <div class="feynman-box">
+                        <h4>🧠 Technika Feynmana - Krok po kroku</h4>
+                        <ol style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li><strong>Krok 1: Definicja</strong> - Zastosowanie mechanizmów znanych z gier rozrywkowych do osiągania celów innego rodzaju (zwykle ekonomicznych). Bazuje na przyjemności z pokonywania wyzwań, rywalizacji, współpracy.</li>
+                            <li><strong>Krok 2: Typy grywalizacji</strong> - BLAP (badges, levels, achievements, points) - zbieranie punktów i osiągnięć. Losowanie - duża nagroda losowana wśród zasłużonych. Scenariusze - sytuacje wymagające decyzji. Eksploracja - odkrywanie nieznanego świata.</li>
+                            <li><strong>Krok 3: Przykłady</strong> - American Army (2011): punktowanie w systemach Poleceń Pracowniczych. Deloitte China: wirtualne zwiedzanie biura z zielonymi punktami (informacje o benefitach).</li>
+                            <li><strong>Krok 4: Statystyki</strong> - 99% młodych Amerykanów gra w gry - to ich naturalny język! W 2010 99% Amerykanów deklaruje że gra w gry komputerowe. Wydatki konsumentów w USA na gry przekroczyły wydatki na muzykę (2007).</li>
+                            <li><strong>Krok 5: Crowdsourcing + Grywalizacja</strong> - Przykład: digitalizowanie Fińskiej Biblioteki Narodowej. Gra z walutą w postaci błędnie zdigitalizowanych słów przyciągnęła 55 tys. osób. 'Lep lepieje' firmy Żywiec: 700 tys. lepiejów w 56 dni.</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="key-points">
+                        <h4>🎯 Kluczowe punkty do zapamiętania</h4>
+                        <ul style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li>Typy: BLAP (punkty, poziomy), losowanie, scenariusze, eksploracja</li>
+                            <li>99% młodych Amerykanów gra w gry - to ich naturalny język</li>
+                            <li>Przykłady: American Army, Deloitte China virtual office tour</li>
+                            <li>Bazuje na przyjemności z pokonywania wyzwań</li>
+                            <li>Crowdsourcing + grywalizacja: digitalizowanie biblioteki, lepieje Żywca</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="explanation-card">
+                <div class="card-header">
+                    <div class="card-number" style="background: rgba(6, 182, 212, 0.2); color: var(--accent-cyan);">04</div>
+                    <h3 class="card-title">Programy Poleceń Pracowniczych (PPP)</h3>
+                    <span class="technique-badge badge-5yo">Jak dla 5-latka</span>
+                </div>
+                
+                <div class="explanation-content">
+                    <p class="definition-text"><strong>PPP to system, w którym obecni pracownicy polecają swoich znajomych do pracy i dostają za to nagrodę. To najbardziej skuteczne źródło rekrutacji!</strong></p>
+                    
+                    <div class="metaphor-box">
+                        <h4>🎭 Metafora: PPP jak polecanie restauracji</h4>
+                        <p>Kiedy przyjaciel mówi 'Ta restauracja jest super!', ufasz mu bardziej niż reklamie, prawda? Bo przyjaciel już tam był i wie, jak jest naprawdę.<br><br><strong>PPP działa tak samo:</strong> pracownik zna firmę od środka i poleca ją tylko osobom, które naprawdę będą pasować. A firma nagradza go za dobre polecenie!</p>
+                    </div>
+                    
+                    <div class="five-yo-box">
+                        <h4>👶 Jak dla 5-latka</h4>
+                        <p>Wyobraź sobie, że Twoje przedszkole mówi: 'Jeśli przyprowadzisz fajnego kolegę, dostaniesz naklejkę!' 🌟<br><br>Ty znasz swoich kolegów najlepiej, więc wiesz, który będzie fajnie się bawił w przedszkolu. <strong>To właśnie są Programy Poleceń!</strong> Pracownicy znają swoich znajomych i polecają tych, którzy będą dobrze pracować.</p>
+                    </div>
+                    
+                    <div class="feynman-box">
+                        <h4>🧠 Technika Feynmana - Krok po kroku</h4>
+                        <ol style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li><strong>Krok 1: Definicja</strong> - Pracownik, który polecił kandydata, po jego zatrudnieniu otrzymuje nagrodę (pieniężną lub niepieniężną). To rozwinięcie tradycyjnego narzędzia rekrutacyjnego.</li>
+                            <li><strong>Krok 2: Statystyki skuteczności</strong> - 28% zatrudnień pochodzi z poleceń (dane USA, CareerXroads 2012). 47% z poleceń pracuje >3 lata vs 14% z wortali. Średnio 29 dni do zatrudnienia (vs 55 z wortali).</li>
+                            <li><strong>Krok 3: Skala konwersji</strong> - PPP mają najwyższą skalę konwersji aplikacji w zatrudnienie. Średnio wśród wszystkich aplikacji poleceni stanowią 7%, ale wśród zatrudnionych już 40%.</li>
+                            <li><strong>Krok 4: Nagrody</strong> - Typowe: 500-5000$ po zatrudnieniu poleconego. 69% firm daje 1-5 tys$, pozostali: losowanie nagrody rzeczowej (54%), nagroda z logo firmy (27%), dni wolne (15%).</li>
+                            <li><strong>Krok 5: Przykłady</strong> - Nielsen: 500$ lub 250$ (w zależności od stanowiska). Hiring Bounty (RPA): 1000$ za informatyków. Poczta Polska (2017): 600 zł w 3 ratach. Talentuno (Polska, 2019): 40 zł/cv, 100 zł/cv przy wywiadzie, max 2 tys. po zatrudnieniu.</li>
+                            <li><strong>Krok 6: Rekordziści</strong> - AmTrust (78%), Intel (71%), SG Construction (70%), Quicken Loans (68%), Rackspace Hosting (66%). Armia USA: awans za polecenie znajomego, nawet przed szkoleniem rekruckim!</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="key-points">
+                        <h4>🎯 Kluczowe punkty do zapamiętania</h4>
+                        <ul style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li>28% zatrudnień pochodzi z poleceń (dane USA)</li>
+                            <li>Kandydaci z poleceń pracują dłużej (47% > 3 lata vs 14% z wortali)</li>
+                            <li>Typowe nagrody: 500-5000$ po zatrudnieniu poleconego</li>
+                            <li>Poleceni przez dobrych pracowników są lepsi niż poleceni przez przeciętnych</li>
+                            <li>Średnio 29 dni do zatrudnienia (vs 55 z wortali)</li>
+                            <li>88% firm PPP to główny sposób pozyskiwania pracowników</li>
+                            <li>Najwyższa skala konwersji: 7% aplikacji → 40% zatrudnionych</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="explanation-card">
+                <div class="card-header">
+                    <div class="card-number" style="background: rgba(6, 182, 212, 0.2); color: var(--accent-cyan);">05</div>
+                    <h3 class="card-title">Crowdsourcing w Rekrutacji</h3>
+                    <span class="technique-badge badge-feynman">Technika Feynmana</span>
+                </div>
+                
+                <div class="explanation-content">
+                    <p class="definition-text"><strong>Crowdsourcing to wykorzystanie mocy tłumu (crowd) do rozwiązywania problemów rekrutacyjnych - od znajdowania kandydatów po ocenę ich kompetencji.</strong></p>
+                    
+                    <div class="metaphor-box">
+                        <h4>🎭 Metafora: Crowdsourcing jak zbiórka pieniędzy</h4>
+                        <p>Wyobraź sobie, że potrzebujesz 1000 zł. Zamiast prosić jednego bogatego wuja, prosisz 1000 znajomych o 1 zł każdego. Każdy daje mało, ale razem masz dużo!<br><br><strong>Crowdsourcing działa tak samo:</strong> zamiast jedna osoba (rekruter) szuka kandydatów, prosisz całą społeczność - każdy może polecić kogoś, a razem znajdziecie najlepszych!</p>
+                    </div>
+                    
+                    <div class="five-yo-box">
+                        <h4>👶 Jak dla 5-latka</h4>
+                        <p>Wyobraź sobie, że szukasz zabawek! 🧸<br><br><strong>Normalnie:</strong> Szukasz sam w jednym pokoju.<br><br><strong>Crowdsourcing:</strong> Prosisz wszystkich kolegów: 'Kto widział fajną zabawkę?' Każdy mówi coś innego, a Ty masz dużo pomysłów!<br><br><strong>To właśnie jest crowdsourcing!</strong> Wiele osób pomaga zamiast jedna.</p>
+                    </div>
+                    
+                    <div class="feynman-box">
+                        <h4>🧠 Technika Feynmana - Krok po kroku</h4>
+                        <ol style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li><strong>Krok 1: Definicja</strong> - Crowdsourcing to wykorzystanie mocy tłumu (crowd) do rozwiązywania problemów. W rekrutacji: znajdowanie kandydatów, ocena kompetencji, weryfikacja informacji.</li>
+                            <li><strong>Krok 2: Przykłady w rekrutacji</strong> - Programy poleceń pracowniczych (PPP), konkursy rekrutacyjne, ocena kandydatów przez społeczność, weryfikacja kompetencji przez ekspertów.</li>
+                            <li><strong>Krok 3: Korzyści</strong> - Szeroka sieć kontaktów, niższe koszty, szybsze znalezienie kandydatów, weryfikacja przez wielu ludzi, zaangażowanie społeczności.</li>
+                            <li><strong>Krok 4: Ryzyka</strong> - Jakość rekomendacji zależy od jakości tłumu, możliwe skrzywienia, trudność w zarządzaniu dużą liczbą uczestników.</li>
+                            <li><strong>Krok 5: Grywalizacja + Crowdsourcing</strong> - Przykład: digitalizowanie Fińskiej Biblioteki Narodowej. Gra z walutą w postaci błędnie zdigitalizowanych słów przyciągnęła 55 tys. osób. 'Lep lepieje' firmy Żywiec: 700 tys. lepiejów w 56 dni.</li>
+                            <li><strong>Krok 6: Web 4.0</strong> - Crowdsourcing jest kluczowym elementem Web 4.0 - wykorzystanie mocy społeczności do rekrutacji i oceny kandydatów.</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="key-points">
+                        <h4>🎯 Kluczowe punkty do zapamiętania</h4>
+                        <ul style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li>Wykorzystanie mocy tłumu do rekrutacji</li>
+                            <li>Przykłady: PPP, konkursy, ocena przez społeczność</li>
+                            <li>Korzyści: szeroka sieć, niższe koszty, szybsze znalezienie</li>
+                            <li>Ryzyka: jakość zależy od tłumu, możliwe skrzywienia</li>
+                            <li>Grywalizacja + crowdsourcing: digitalizowanie biblioteki, lepieje</li>
+                            <li>Kluczowy element Web 4.0</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="explanation-card">
+                <div class="card-header">
+                    <div class="card-number" style="background: rgba(6, 182, 212, 0.2); color: var(--accent-cyan);">06</div>
+                    <h3 class="card-title">Employer Branding (EB)</h3>
+                    <span class="technique-badge badge-metaphor">Metafora</span>
+                </div>
+                
+                <div class="explanation-content">
+                    <p class="definition-text"><strong>Employer Branding to budowanie i zarządzanie wizerunkiem firmy jako pracodawcy. To marka pracodawcy, która przyciąga najlepszych kandydatów.</strong></p>
+                    
+                    <div class="metaphor-box">
+                        <h4>🎭 Metafora: EB jak marka samochodu</h4>
+                        <p>Wyobraź sobie markę samochodu. Mercedes = luksus, Volvo = bezpieczeństwo, Tesla = innowacyjność. Ludzie wybierają markę, bo wiedzą, czego się spodziewać.<br><br><strong>Employer Branding działa tak samo:</strong> Google = innowacyjność i wolność, Apple = design i perfekcjonizm. Kandydaci wybierają pracodawcę na podstawie marki, którą firma buduje!</p>
+                    </div>
+                    
+                    <div class="five-yo-box">
+                        <h4>👶 Jak dla 5-latka</h4>
+                        <p>Wyobraź sobie, że jesteś przedszkolem! 🏫<br><br>Jedno przedszkole mówi: 'U nas jest super zabawa i dużo zabawek!'<br>Drugie mówi: 'U nas jest cicho i spokojnie.'<br><br>Dzieci wybierają to, które im pasuje! <strong>To właśnie jest Employer Branding!</strong> Firma mówi, jaka jest, żeby przyciągnąć właściwych ludzi.</p>
+                    </div>
+                    
+                    <div class="feynman-box">
+                        <h4>🧠 Technika Feynmana - Krok po kroku</h4>
+                        <ol style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li><strong>Krok 1: Definicja</strong> - Employer Branding to budowanie i zarządzanie wizerunkiem firmy jako pracodawcy. To marka pracodawcy, która przyciąga najlepszych kandydatów i zatrzymuje obecnych pracowników.</li>
+                            <li><strong>Krok 2: Elementy EB</strong> - EVP (Employee Value Proposition), kultura organizacyjna, wartości, benefitów, możliwości rozwoju, work-life balance, CSR (Corporate Social Responsibility).</li>
+                            <li><strong>Krok 3: Kanały komunikacji</strong> - Strona kariera, social media, ambasadorzy marki, eventy, CSR, programy rozwojowe, opinie pracowników.</li>
+                            <li><strong>Krok 4: Cel</strong> - Być pracodawcą z wyboru, nie z konieczności. Przyciągnąć właściwych kandydatów, którzy pasują do kultury i wartości firmy.</li>
+                            <li><strong>Krok 5: Web 3.0</strong> - Employer Branding jest kluczowym elementem Web 3.0 - budowanie społeczności wokół marki pracodawcy, nie tylko ogłoszenia o pracę.</li>
+                            <li><strong>Krok 6: ROI</strong> - Lepsze dopasowanie kandydatów, niższa rotacja, wyższa produktywność, niższe koszty rekrutacji, łatwiejsze pozyskiwanie talentów.</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="key-points">
+                        <h4>🎯 Kluczowe punkty do zapamiętania</h4>
+                        <ul style="padding-left: 1.5rem; margin-top: 0.75rem;">
+                            <li>Budowanie marki pracodawcy</li>
+                            <li>Elementy: EVP, kultura, wartości, benefitów, CSR</li>
+                            <li>Kanały: strona kariera, social media, ambasadorzy, eventy</li>
+                            <li>Cel: być pracodawcą z wyboru</li>
+                            <li>Kluczowy element Web 3.0</li>
+                            <li>ROI: lepsze dopasowanie, niższa rotacja, wyższa produktywność</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            </div>
+        </section>
+</body>
+</html>
